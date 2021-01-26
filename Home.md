@@ -36,6 +36,6 @@ Define default size
 
 The function **Define default size** gives you the possibility to change the default size for the standard primitives (cube/cylinder/sphere/tube).
 
-![define default size](./images/size.jpg)
+![define default size](https://github.com/5axes/Calibration-Shapes/images/size.jpg)
 
 Using [Trimesh](https://github.com/mikedh/trimesh) function for simple shapes [creation](https://github.com/mikedh/trimesh/blob/master/trimesh/creation.py).
