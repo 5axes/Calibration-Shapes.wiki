@@ -2,20 +2,20 @@
 
 This plugin adds a menu to create some simple shapes to the scene (cube, cylinder, sphere, tube) used most of the time to create some fast test parts. The default size for all these shapes is 20 mm.
 
-![menu Extensions Calibration Shapes](../images/menu.jpg)
+![menu Extensions Calibration Shapes](https://github.com/5axes/Calibration-Shapes/images/menu.jpg)
 
 Calibration part
 --
 
 You can also load standard test  / calibration  part :
-- [Calibration Cube XYZ](./models/CalibrationCube.stl)
-- [PLA TempTower 220 - 180°C](./models/TempTower.stl)
-- [Retract Test part](./models/RetractTest.stl)
-- [Retract Tower](./models/RetractTower.stl)
-- [Bridge Spiral test](./models/BridgeTest.stl)
-- [Thin Wall Test](./models/ThinWall.stl)
-- [Overhang Test](./models/Overhang.stl)
-- [Flow Test](./models/FlowTest.stl)
+- [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/models/CalibrationCube.stl)
+- [PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/models/TempTower.stl)
+- [Retract Test part](https://github.com/5axes/Calibration-Shapes/models/RetractTest.stl)
+- [Retract Tower](https://github.com/5axes/Calibration-Shapes/models/RetractTower.stl)
+- [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/models/BridgeTest.stl)
+- [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/models/ThinWall.stl)
+- [Overhang Test](https://github.com/5axes/Calibration-Shapes/models/Overhang.stl)
+- [Flow Test](https://github.com/5axes/Calibration-Shapes/models/FlowTest.stl)
 
 All the parts have been designed via OpenSCAD. OpenSCAD can be downloaded [here](http://www.openscad.org/downloads.html)
 
@@ -24,9 +24,9 @@ Postprocessing Scripts
 
 Several postprocessing Scripts are included into the plugin to help the user to generate automaticaly the differents Towers.
 
-- [RetractTower.py](../resources/RetractTower.py)
-- [SpeedTower.py](../resources/SpeedTower.py)
-- [TempFanTower.py](../resources/TempFanTower.py)
+- [RetractTower.py](https://github.com/5axes/Calibration-Shapes/resources/RetractTower.py)
+- [SpeedTower.py](https://github.com/5axes/Calibration-Shapes/resources/SpeedTower.py)
+- [TempFanTower.py](https://github.com/5axes/Calibration-Shapes/resources/TempFanTower.py)
 
 These scripts can be copied into the scripts directory via the function **Copy Scripts**
 
