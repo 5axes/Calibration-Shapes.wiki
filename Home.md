@@ -31,6 +31,14 @@ Several postprocessing Scripts are included into the plugin to help the user to 
 
 These scripts can be copied into the scripts directory via the function **Copy Scripts**
 
+Standard test part
+--
+
+- A cube
+- A cylinder
+- A sphere
+- A tube
+
 
 Define default size
 --
