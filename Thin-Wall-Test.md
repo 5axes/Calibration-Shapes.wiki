@@ -1,0 +1,1 @@
+- [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/ThinWall.stl)
