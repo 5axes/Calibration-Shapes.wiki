@@ -2,20 +2,20 @@
 
 This plugin adds a menu to create some simple shapes to the scene (cube, cylinder, sphere, tube) used most of the time to create some fast test parts. The default size for all these shapes is 20 mm.
 
-![menu Extensions Calibration Shapes](https://github.com/5axes/Calibration-Shapes/images/menu.jpg)
+![menu Extensions Calibration Shapes](https://github.com/5axes/Calibration-Shapes/tree/master/images/menu.jpg)
 
 Calibration part
 --
 
 You can also load standard test  / calibration  part :
-- [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/models/CalibrationCube.stl)
-- [PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/models/TempTower.stl)
-- [Retract Test part](https://github.com/5axes/Calibration-Shapes/models/RetractTest.stl)
-- [Retract Tower](https://github.com/5axes/Calibration-Shapes/models/RetractTower.stl)
-- [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/models/BridgeTest.stl)
-- [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/models/ThinWall.stl)
-- [Overhang Test](https://github.com/5axes/Calibration-Shapes/models/Overhang.stl)
-- [Flow Test](https://github.com/5axes/Calibration-Shapes/models/FlowTest.stl)
+- [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/tree/masters/models/CalibrationCube.stl)
+- [PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/tree/master/models/TempTower.stl)
+- [Retract Test part](https://github.com/5axes/Calibration-Shapes/tree/master/models/RetractTest.stl)
+- [Retract Tower](https://github.com/5axes/Calibration-Shapes/tree/master/models/RetractTower.stl)
+- [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/tree/master/models/BridgeTest.stl)
+- [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/tree/master/models/ThinWall.stl)
+- [Overhang Test](https://github.com/5axes/Calibration-Shapes/tree/master/models/Overhang.stl)
+- [Flow Test](https://github.com/5axes/Calibration-Shapes/tree/master/models/FlowTest.stl)
 
 All the parts have been designed via OpenSCAD. OpenSCAD can be downloaded [here](http://www.openscad.org/downloads.html)
 
@@ -36,6 +36,6 @@ Define default size
 
 The function **Define default size** gives you the possibility to change the default size for the standard primitives (cube/cylinder/sphere/tube).
 
-![define default size](https://github.com/5axes/Calibration-Shapes/images/size.jpg)
+![define default size](https://github.com/5axes/Calibration-Shapes/tree/master/images/size.jpg)
 
 Using [Trimesh](https://github.com/mikedh/trimesh) function for simple shapes [creation](https://github.com/mikedh/trimesh/blob/master/trimesh/creation.py).
