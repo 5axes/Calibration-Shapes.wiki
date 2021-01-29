@@ -3,10 +3,20 @@
 This model allow you to print a calibration cube (The name can be a source of error. More than a calibration, it is a calibration control which is made with this model.)  It's useful to see if your printer is accurate and calibrate some settings. 
 
 ## Dimensional accuracy
-You have to print two cubes, with different sizes. If the dimensional inaccuracy scale with the size of the cubes, then it's the steps/mm of your steppers that needs some adjustments (note: if it's the case, you should also adjust the flow, and maybe redo some calibrations if the change is big). If it doesn't scale, you can correct it by adjusting your xy compensation (slicing tab).
+You have to print two cubes, with different sizes. If the dimensional inaccuracy scale with the size of the cubes, then it's the steps/mm of your steppers that needs some adjustments (note: if it's the case, you should also adjust the flow, and maybe redo some calibrations if the change is important). If it doesn't scale, you can correct it by adjusting your *Horizontal Expansion*.
 
 ## Infill/perimeter overlap
 This test is about to see if the pattern of the infill can be seen on the perimeters. Try to reduce it as low as you can but check the top solid fill, as it can create artifacts if it's too low. 
+
+## Materail Flow
+This test is about to see if a distance can be seen between Wall line count. If you don't have a good overlap of the lines , it's certainly a problem with your *Flow*. 
+
+## Ringing 
+Ringing (sometimes called "ghosting") is an effect where ripples appear on otherwise flat surfaces near small details on that surface. The ripples start occurring just after printing the small details. As the vibrations are caused by accelerating the print head, the improvements can be achived by reducing those accelerations.
+
+- Reducing the maximum printing speed reduces the duration of the accelerations.
+- Reducing the acceleration rate directly reduces the acceleration and will reduce the strength of the vibrations.
+
 
 Notes
 -
