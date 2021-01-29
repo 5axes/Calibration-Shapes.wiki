@@ -1,25 +1,13 @@
 # -[Home](https://github.com/5axes/Calibration-Shapes/wiki)
-
-# -[Test Part](https://github.com/5axes/Calibration-Shapes/wiki/Test-Part)
-
-# -[Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
-
-ABS TempTower 250 210°C
-
-Bridge Spiral test
-
-Calibration Shapes
-
-Flow Test
-
-Overhang Test
-
-PLA TempTower 220 180°C
-
-Postprocessing scripts
-
-Retract Test part
-
-Retract Tower
-
-Thin Wall Test
+##  -[Postprocessing scripts](https://github.com/5axes/Calibration-Shapes/wiki/Postprocessing-scripts)
+## -[Test Part](https://github.com/5axes/Calibration-Shapes/wiki/Test-Part)
+###  -[Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
+###  -[ABS TempTower 250 210°C](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
+###  -[Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
+###  -[Calibration Shapes](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
+###  -[Flow Test](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
+###  -[Overhang Test](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
+###  -[PLA TempTower 220 180°C](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
+###  -[Retract Test part](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
+###  -[Retract Tower](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
+###  -[Thin Wall Test](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
