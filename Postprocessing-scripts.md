@@ -15,6 +15,12 @@ SpeedTower.py
 -----
 Description:  postprocessing-script to easily define a Speed Tower.
 
+Two options :
+
+    - Speed   :  Speed variation
+	
+    - Acceleration  :  Acceleration variation
+
 ![SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/speedtower.jpg)
 
 
