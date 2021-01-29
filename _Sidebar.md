@@ -1,6 +1,6 @@
 [Home](https://github.com/5axes/Calibration-Shapes/wiki)
 
-[Test Part](https://github.com/5axes/Calibration-Shapes/wiki/Test_Part)
+[Test Part](https://github.com/5axes/Calibration-Shapes/wiki/Test Part)
 
 Calibration Cube XYZ
 
