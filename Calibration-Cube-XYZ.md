@@ -12,5 +12,5 @@ Notes
 -
 Default size of the standard cube is 20mm.
 
-Licence for the standard calibration cube: CC BY-SA 3.0, iDig3Dprinting [https://www.thingiverse.com/thing:1278865](https://www.thingiverse.com/thing:1278865)
+Licence for the standard calibration cube: [CC BY-SA 3.0](https://github.com/5axes/Calibration-Shapes/blob/master/models/LICENSE.md), iDig3Dprinting [https://www.thingiverse.com/thing:1278865](https://www.thingiverse.com/thing:1278865)
 
