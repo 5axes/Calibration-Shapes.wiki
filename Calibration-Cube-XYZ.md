@@ -8,7 +8,7 @@ You have to print two cubes, with different sizes. If the dimensional inaccuracy
 ## Infill/perimeter overlap
 This test is perform to see if the pattern of the infill can be seen on the perimeters. Try to reduce it as low as you can but check the *Top surface skin*, as it can create artifacts if it's too low (Also knows as Pillowing). 
 
-## Materail Flow
+## Material Flow
 This test is about to see if a distance can be seen between Wall line count. If you don't have a good overlap of the lines , it's certainly a problem with your *Flow*. 
 
 ## Ringing 
