@@ -1,5 +1,4 @@
 # [Home](https://github.com/5axes/Calibration-Shapes/wiki)
-## [Calibration Shapes](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Shapes)
 ## [Postprocessing scripts](https://github.com/5axes/Calibration-Shapes/wiki/Postprocessing-scripts)
 ## [Test Part](https://github.com/5axes/Calibration-Shapes/wiki/Test-Part)
 ### [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
