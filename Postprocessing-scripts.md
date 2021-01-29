@@ -11,6 +11,18 @@ After the next start the scripts must be visible in the Postprocessing scripts.
 ![Adding script](https://github.com/5axes/Calibration-Shapes/blob/master/images/plugins.jpg)
 
 
+TempFanTower.py
+-----
+
+Description:  postprocessing-script to easily use an temptower and not use 10 changeAtZ-scripts
+
+ The default values are for this temptower PLA model [PLA TempTower 220 - 180°C](./models/TempTowerPLA.stl)
+
+- Possibility to define also a Fan Tower , Fan percentage speed indicate with semi-colon as seprator
+
+![TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/tempfan.jpg)
+
+
 SpeedTower.py
 -----
 Description:  postprocessing-script to easily define a Speed Tower.
@@ -22,18 +34,6 @@ Two options :
     - Acceleration  :  Acceleration variation
 
 ![SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/speedtower.jpg)
-
-
-TempFanTower.py
------
-
-Description:  postprocessing-script to easily use an temptower and not use 10 changeAtZ-scripts
-
- The default values are for this temptower PLA model [PLA TempTower 220 - 180°C](./models/TempTowerPLA.stl)
-
-- Possibility to define also a Fan Tower , Fan percentage speed indicate with semi-colon as seprator
-
-![TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/tempfan.jpg)
 
 
 RetractTower.py
