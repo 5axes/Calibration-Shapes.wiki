@@ -33,6 +33,8 @@ Two options :
 	
     - Acceleration  :  Acceleration variation
 
+    - Junction Deviation :  Junction Deviation variation
+
 ![SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/speedtower.jpg)
 
 
