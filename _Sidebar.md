@@ -11,3 +11,4 @@
 ### [Retract Test part](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Test-part)
 ### [Retract Tower](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Tower)
 ### [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/wiki/Thin-Wall-Test)
+### [Tolerance Test](https://github.com/5axes/Calibration-Shapes/wiki/Tolerance)
