@@ -29,11 +29,11 @@ Description:  postprocessing-script to easily define a Speed Tower.
 
 Three options :
 
-    - Speed   :  Speed variation
-	
-    - Acceleration  :  Acceleration variation
+           - Jerk   :  Speed variation (M204 S) 
 
-    - Junction Deviation :  Junction Deviation variation
+           - Acceleration :  Acceleration variation (M205 X Y) 
+
+           - Junction Deviation :  Junction Deviation variation (M205 J) 
 
 ![SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/speedtower.jpg)
 
