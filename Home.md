@@ -18,6 +18,7 @@ You can also load standard test  / calibration  part :
 - [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/ThinWall.stl)
 - [Overhang Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Overhang.stl)
 - [Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/FlowTest.stl)
+- [Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Tolerance.stl)
 
 All the parts have been designed via OpenSCAD. OpenSCAD can be downloaded [here](http://www.openscad.org/downloads.html)
 
