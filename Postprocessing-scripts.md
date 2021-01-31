@@ -27,7 +27,7 @@ SpeedTower.py
 -----
 Description:  postprocessing-script to easily define a Speed Tower.
 
-Two options :
+Three options :
 
     - Speed   :  Speed variation
 	
