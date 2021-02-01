@@ -28,3 +28,9 @@ Settings in the script for a Layer Height : 0.16 (Initial Layer Height : 0.2)
      - Enable Bridge Settings : True
 
 **Printing Time = 1h50mn**
+
+
+## Results
+The goal is to choose the highest temperature possible that doesn't produce artifacts.
+
+First, you have to analyse the tower. Each floor has the according to the temperature written on it.
