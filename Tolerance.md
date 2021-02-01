@@ -3,7 +3,8 @@
 ![Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/Tolerance.jpg)
 
 Pin diameter = 8 mm
-Tolerance
+
+**Tolerance**
 
      - 0.2
      - 0.3
