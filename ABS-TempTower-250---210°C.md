@@ -1,3 +1,5 @@
+This part is used to print a tower, printed with a different temperature setting for each floor. To help you to change these temperatures a postprocessing script is provided in this Plugin to easily define this tower.
+
 [ABS TempTower 250 - 210°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerABS.stl)
 
 ![ABS TempTower 250 - 210°C](https://github.com/5axes/Calibration-Shapes/blob/master/images/TempTowerABS.jpg)
