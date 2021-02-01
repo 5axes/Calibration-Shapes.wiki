@@ -4,8 +4,6 @@ This model allow you to print a calibration cube (The name can be a source of er
 
 ![CalibrationCube](https://github.com/5axes/Calibration-Shapes/blob/master/images/CalibrationCube.jpg)
 
-Notes
--
 Default size of the standard cube is 20mm.
 
 Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode), iDig3Dprinting [https://www.thingiverse.com/thing:1278865](https://www.thingiverse.com/thing:1278865)
@@ -21,7 +19,7 @@ Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommon
      - Infill Density : 8%
 
 
-**Printing Time = 1h15mn**
+**Printing Time = 30mn**
 
 ### Dimensional accuracy
 You have to print two cubes, with different sizes. If the dimensional inaccuracy scale with the size of the cubes, then it's the steps/mm of your steppers that needs some adjustments (note: if it's the case, you should also adjust the flow, and maybe redo some calibrations if the change is important). If it doesn't scale, you can correct it by adjusting your *Horizontal Expansion*.
