@@ -18,8 +18,8 @@ Thichness
      - Line Width : 0.4
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
-     - **Fill Gaps Between Walls : Everywhere**
-     - **Print Thin Walls : True**
+     - Fill Gaps Between Walls : Everywhere
+     - Print Thin Walls : True
 
 
 **Printing Time = 7mn**
