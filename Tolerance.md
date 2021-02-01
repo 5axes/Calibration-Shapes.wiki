@@ -1,3 +1,5 @@
+Test part to analyse the best offset to use in the conception of your parts.
+
 [Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Tolerance.stl)
 
 ![Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/Tolerance.jpg)
