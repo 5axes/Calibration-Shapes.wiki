@@ -1,3 +1,5 @@
+This part is used to print a tower, printed with a different temperature setting for each floor. To help you to change these temperatures a postprocessing script is provided in this Plugin to easily define this tower.
+
 [PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA.stl)
 
 ![PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/images/TempTowerPLA.jpg)
