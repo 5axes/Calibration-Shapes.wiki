@@ -5,7 +5,7 @@ You need to calibrate first the rectract distance, then you can tune the speed e
 
 [Retract Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/RetractTower.stl)
 
-
+![Retract Tower](https://github.com/5axes/Calibration-Shapes/blob/master/images/RetractTower.jpg)
 
 
 Associated Postprocessing Script
