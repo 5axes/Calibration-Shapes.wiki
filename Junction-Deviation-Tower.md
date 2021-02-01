@@ -1,7 +1,7 @@
 [Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/JunctionDeviationTower.stl)
 
 ![Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/images/JunctionDeviationTower.jpg)
-
+![Junction Deviation Tower Cura](https://github.com/5axes/Calibration-Shapes/blob/master/images/JunctionDeviationTowerCura.jpg)
 
 Associated Postprocessing Script
 --
