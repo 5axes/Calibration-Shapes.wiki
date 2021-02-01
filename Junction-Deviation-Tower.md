@@ -8,6 +8,7 @@ Associated Postprocessing Script
 
 [RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/RetractTower.py)
 
+![Reglage Script Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_JunctionDeviationTower.jpg)
 
 ## Printing Conditions
      - Nozzle Size : 0.4
