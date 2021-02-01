@@ -1,5 +1,4 @@
-
-Then there is a simple overhang test. 
+This is a simple overhang test. 
 
 [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/blob/master/models/BridgeTest.stl)
 
