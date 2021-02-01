@@ -7,6 +7,10 @@ Associated Postprocessing Script
 
 [TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/TempFanTower.py)
 
+Settings in the script for a Layer Height : 0.16 (Initial Layer Height : 0.2)
+
+![Settings Script TempTower PLA](https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_TempTowerPLA.jpg)
+
 
 ## Printing Conditions
      - Nozzle Size : 0.4
