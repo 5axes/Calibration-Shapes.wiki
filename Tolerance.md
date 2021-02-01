@@ -21,4 +21,4 @@ Tolerance
      - Infill Density : 8%
 
 
-     **Printing Time = 1h15mn**
+**Printing Time = 1h15mn**
