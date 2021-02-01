@@ -1,4 +1,6 @@
 
+Then there is a simple overhang test. 
+
 [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/blob/master/models/BridgeTest.stl)
 
 ![Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/blob/master/images/BridgeTest.jpg)
@@ -12,5 +14,7 @@
      - Top/Bottom Thickness : 0.8 mm
      - Enable Bridge Settings : True
 
-
 **Printing Time = 45mn**
+
+##Instructions
+Print and observe the overhangs. This is up to you to figure how to improve the overhangs.
