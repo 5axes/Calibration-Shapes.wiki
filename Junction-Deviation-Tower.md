@@ -8,6 +8,8 @@ Associated Postprocessing Script
 
 [RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/RetractTower.py)
 
+Settings in the script for a Layer Height : 0.2
+
 ![Reglage Script Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_JunctionDeviationTower.jpg)
 
 ## Printing Conditions
