@@ -3,7 +3,7 @@
 ![PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/images/TempTowerPLA.jpg)
 
 
-Based on a design proposed by stoempie, freely adapted by 5@xes  2020. Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode), [https://www.thingiverse.com/thing:2493504](https://www.thingiverse.com/thing:2493504)
+Based on a design proposed by stoempie, freely adapted by 5@xes  2020. Licence for the TempTower : [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode), [https://www.thingiverse.com/thing:2493504](https://www.thingiverse.com/thing:2493504)
 
 
 Associated Postprocessing Script
