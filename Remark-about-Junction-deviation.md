@@ -14,6 +14,6 @@ Cura is the only slicer that supports acceleration and jerk settings based on th
 
 However, if you use common J.D. factors (0.01 - 0.03) to achieve decent surface quality and recalculate the jerk for travel moves using common values and the converted J.D. formula, you will get values like 10-15 mm/s cornering speed which is not enough and produces stringing. To prove that, I printed stringing test files using the same G-Code but with and without Junction Deviation enabled. The results speak for themselves.
 
-![Issue with Junction Deviation in Marlin](https://preview.redd.it/4wgm69ffi2z31.jpg)
+![Issue with Junction Deviation in Marlin](https://preview.redd.it/4wgm69ffi2z31.jpg?width=4032&format=pjpg&auto=webp&s=fc2182bea9a37fd28e7ccabd8365aa44727ffa92)
 
 To deactivate J.D. you need to comment out #define CLASSIC_JERK in Configuration.h
