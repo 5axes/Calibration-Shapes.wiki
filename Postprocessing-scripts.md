@@ -16,7 +16,7 @@ TempFanTower.py
 
 Description:  postprocessing-script to easily use an temptower and not use 10 changeAtZ-scripts
 
- The default values are for this temptower PLA model [PLA TempTower 220 - 180°C](./models/TempTowerPLA.stl)
+ The default values are for this temptower PLA model [PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA.stl)
 
 - Possibility to define also a Fan Tower , Fan percentage speed indicate with semi-colon as seprator
 
