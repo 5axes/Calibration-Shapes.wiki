@@ -4,11 +4,11 @@ In Marlin 2.0 Junction Deviation is enabled by default. Junction Deviation is an
 
 For optimal printing you want to use:
 
-**low ** acceleration and jerk (~ 500 mm/s2 ; 5 mm/s) on outer walls to minimize artifacts like ghosting
+**low** acceleration and jerk (~ 500 mm/s2 ; 5 mm/s) on outer walls to minimize artifacts like ghosting
 
-**medium ** acceleration and jerk (~ 1000-2000 mm/s2 ; 10-15 mm/s) on inner walls and infill to optimize printing time
+**medium** acceleration and jerk (~ 1000-2000 mm/s2 ; 10-15 mm/s) on inner walls and infill to optimize printing time
 
-**high ** acceleration and jerk (~ 3000+ mm/s2 ; 30+ mm/s) on travel moves to reduce stringing
+**high** acceleration and jerk (~ 3000+ mm/s2 ; 30+ mm/s) on travel moves to reduce stringing
 
 Cura is the only slicer that supports acceleration and jerk settings based on this situation and that's why I highly recommend using Cura.
 
