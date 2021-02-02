@@ -1,4 +1,4 @@
-Source of this remark : [here_is_why_you_should_disable_junction_deviation](https://www.reddit.com/r/3Dprinting/comments/dx8bdb/here_is_why_you_should_disable_junction_deviation/) 
+Source of this remark : [here_is_why_you_should_disable_junction_deviation](https://www.reddit.com/r/3Dprinting/comments/dx8bdb/here_is_why_you_should_disable_junction_deviation/)   Author [ThePetroleum](https://www.reddit.com/user/ThePetroleum/)
 
 In Marlin 2.0 Junction Deviation is enabled by default. Junction Deviation is an algorithm that calculates the cornering speed dependent on acceleration setting, corner angle and the Junction Deviation factor. It replaces classic a.k.a. archaic jerk which was only dependent on corner angle. The benefit of J.D. is that you set the factor only once and it calculates the corresponding corner speeds (jerk) based on your acceleration settings for each situation in a related ratio so you don't have to deal with all those jerk settings anymore. But that's also the huge disadvantage.
 
