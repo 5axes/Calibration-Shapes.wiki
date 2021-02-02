@@ -1,5 +1,5 @@
 
-You can add files to this repository via a pull request, but there are a couple of rules that should be enforced:
+You can add files to this repository via a pull request, but there are a couple of rules that should be enforced :
 
 * The model must be provided as an OpenSCAD project : [OpenSCAD](http://www.openscad.org/)
 * The printing time must be around 2 hours maximum as these parts should be used as basic calibration models.
