@@ -1,3 +1,5 @@
+Sample part and Postprocessing script used to calibrate the [Junction Deviation Marlin(]https://marlinfw.org/docs/gcode/M205.html) Option.
+
 [Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/JunctionDeviationTower.stl)
 
 ![Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/images/JunctionDeviationTower.jpg)
@@ -24,3 +26,7 @@ Settings in the script for a Layer Height : 0.2
 
 
 **Printing Time = 1h**
+
+Note : 
+--
+Remark about [Junction Deviation](./Remark_JD.md)
