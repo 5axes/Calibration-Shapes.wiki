@@ -29,4 +29,4 @@ Settings in the script for a Layer Height : 0.2
 
 Note : 
 --
-Remark about [Junction Deviation](./Remark_JD.md)
+Remark about [Junction Deviation](./Remark Junction Deviation)
