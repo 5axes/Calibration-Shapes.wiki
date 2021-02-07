@@ -11,6 +11,7 @@ You can also load standard test  / calibration  part :
 - [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/blob/master/models/CalibrationCube.stl)
 - [PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA.stl)
 - [ABS TempTower 250 - 210°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerABS.stl)
+- [PETG TempTower 260 - 230°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPETG.stl)
 - [Retract Test part](https://github.com/5axes/Calibration-Shapes/blob/master/models/RetractTest.stl)
 - [Retract Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/RetractTower.stl)
 - [Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/JunctionDeviationTower.stl)
@@ -19,6 +20,7 @@ You can also load standard test  / calibration  part :
 - [Overhang Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Overhang.stl)
 - [Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/FlowTest.stl)
 - [Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Tolerance.stl)
+- [MultiCube Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/MultiCube.stl)
 
 All the parts have been designed via OpenSCAD. OpenSCAD can be downloaded [here](http://www.openscad.org/downloads.html)
 
@@ -38,7 +40,6 @@ Standard test part
 
 - A cube
 - A cylinder
-- A sphere
 - A tube
 
 
