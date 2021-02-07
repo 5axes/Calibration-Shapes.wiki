@@ -4,6 +4,7 @@
 ### [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
 ### [PLA TempTower 220 180°C](https://github.com/5axes/Calibration-Shapes/wiki/PLA-TempTower-220---180°C)
 ### [ABS TempTower 250 210°C](https://github.com/5axes/Calibration-Shapes/wiki/ABS-TempTower-250---210°C)
+### [PETG TempTower 260 230°C](https://github.com/5axes/Calibration-Shapes/wiki/PETG-TempTower-260---230°C)
 ### [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/wiki/Bridge-Spiral-test)
 ### [Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/wiki/Junction-Deviation-Tower)
 ### [Flow Test](https://github.com/5axes/Calibration-Shapes/wiki/Flow-Test)
@@ -12,3 +13,4 @@
 ### [Retract Tower](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Tower)
 ### [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/wiki/Thin-Wall-Test)
 ### [Tolerance Test](https://github.com/5axes/Calibration-Shapes/wiki/Tolerance)
+### [MultiCube Test](https://github.com/5axes/Calibration-Shapes/wiki/MultiCube)
