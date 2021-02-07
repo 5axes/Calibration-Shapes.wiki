@@ -25,7 +25,7 @@ Settings in the script for a Layer Height : 0.16 (Initial Layer Height : 0.2)
      - Top/Bottom Thickness : 0.8 mm
      - Enable Bridge Settings : True
 
-**Printing Time = 1h50mn**
+**Printing Time = 1h30mn**
 
 
 ## Results
