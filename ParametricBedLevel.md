@@ -1,9 +1,9 @@
 Test part to test Bed level calibration.
 The initial part Size ( 100x100 ) is scaled to the current bed level size.
 
-[MultiCube Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/ParametricBedLevel.stl)
+[Parametric Bed Level test](https://github.com/5axes/Calibration-Shapes/blob/master/models/ParametricBedLevel.stl)
 
-![MultiCube Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/ParametricBedLevel.jpg)
+![Parametric Bed Level test](https://github.com/5axes/Calibration-Shapes/blob/master/images/ParametricBedLevel.jpg)
 
 
 ### Printing Conditions
