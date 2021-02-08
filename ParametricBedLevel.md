@@ -12,7 +12,7 @@ The initial part Size ( 100x100 ) is scaled to the current bed level size.
      - Line Width : 0.4
      - Wall Line Count : 3
      - Fill Gaps Between Walls : Nowhere
-     - **Build Plate Adhesion Type : None**
+     **- Build Plate Adhesion Type : None**
      - Initial Layer Speed : 20 mm/s
      - Outer Before Inner Walls: True
 
