@@ -17,4 +17,4 @@ The initial part Size ( 100x100 ) is scaled to the current bed level size.
      - Outer Before Inner Walls: True
 
 
-**Printing Time = 12 mn**
+**Printing Time = 12 mn** (Depends of the bed Size)
