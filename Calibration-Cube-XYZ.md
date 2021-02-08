@@ -1,6 +1,6 @@
 [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/blob/master/models/CalibrationCube.stl)
 
-This model allow you to print a calibration cube (The name can be a source of error. More than a calibration, it is a calibration control which is made with this model.)  It's useful to see if your printer is accurate and calibrate some settings. 
+This model allow you to print a calibration cube (The name can be a source of error. More than a calibration, it's a calibration control which is made with this model.)  It's useful to see if your printer is accurate and calibrate some settings. 
 
 ![CalibrationCube](https://github.com/5axes/Calibration-Shapes/blob/master/images/CalibrationCube.jpg)
 
@@ -25,7 +25,7 @@ Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommon
 You have to print two cubes, with different sizes. If the dimensional inaccuracy scale with the size of the cubes, then it's the steps/mm of your steppers that needs some adjustments (note: if it's the case, you should also adjust the flow, and maybe redo some calibrations if the change is important). If it doesn't scale, you can correct it by adjusting your *Horizontal Expansion*.
 
 ### Infill/perimeter overlap
-This test is perform to see if the pattern of the infill can be seen on the perimeters. Try to reduce it as low as you can but check the *Top surface skin*, as it can create artifacts if it's too low (Also knows as Pillowing). 
+This test is perform to see if the pattern of the infill can be seen on the perimeters. Try to reduce it as low as you can by changing Wall Line count and Top/Bottom Thickness. *Top/Bottom Thicknes*, can create artifacts if it's too low (Also knows as Pillowing). 
 
 ## Material Flow
 This test is about to see if a distance can be seen between Wall line count. If you don't have a good overlap of the lines , it's certainly a problem with your *Flow*. 
