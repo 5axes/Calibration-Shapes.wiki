@@ -51,3 +51,8 @@ Two options :
 
 ![RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/retract-tower.jpg)
 
+
+Note
+--
+
+After the use of the Postprocessing scripts, don't forget to remove it for your next project !
