@@ -37,7 +37,8 @@ Several postprocessing Scripts are included into the plugin to help the user to 
 - [SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/SpeedTower.py)
 - [TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/TempFanTower.py)
 
-These scripts can be copied into the scripts directory via the function **Copy Scripts**
+These scripts can be copied into the scripts directory via the function **Copy Scripts**. 
+**After you have copied the scripts, you must restart Cura to see the scripts in the postprocessing scripts list.**
 
 Standard test part
 --
