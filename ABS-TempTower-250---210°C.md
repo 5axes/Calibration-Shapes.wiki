@@ -35,4 +35,4 @@ After the use of the Postprocessing Script, don't forget to remove it for your n
 ## Results
 The goal is to choose the highest temperature possible that doesn't produce artifacts.
 
-First, you have to analyse the tower. Each floor has the according to the temperature written on it.
+First, you have to analyse the tower. Each floor has the according temperature written on it.
