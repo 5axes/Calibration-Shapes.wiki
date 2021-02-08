@@ -12,7 +12,7 @@ Test part for multi measurement for calibration.
      - Line Width : 0.4
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
-     - Infill Density : 12%
+     - Infill Density : 8%
      - Fill Gaps Between Walls : Nowhere
 
 
