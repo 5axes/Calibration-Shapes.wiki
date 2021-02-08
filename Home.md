@@ -1,6 +1,6 @@
 # Calibration Shapes
 
-This plugin adds a menu to create some simple shapes to the scene (cube, cylinder, tube) used most of the time to create some fast test parts. The default size for all these shapes is 20 mm. It also offer the possibility to add Standard calibration models.
+This plugin adds a menu in the Cura extensions to create some simple shapes to the scene (cube, cylinder, tube) used most of the time to create some fast test parts. The default size for all these shapes is 20 mm. It also offer the possibility to add standard calibration models.
 
 ![menu Extensions Calibration Shapes](https://github.com/5axes/Calibration-Shapes/blob/master/images/menu.jpg)
 
