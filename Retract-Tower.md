@@ -15,7 +15,7 @@ Associated Postprocessing Script
 
 Settings in the script for a Layer Height : 0.2
 
-![Reglage Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_RetractTower.jpg)
+![Settings Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_RetractTower.jpg)
 
 ### Note
 
