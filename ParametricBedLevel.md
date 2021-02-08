@@ -14,6 +14,7 @@ The initial part Size ( 100x100 ) is scaled to the current bed level size.
      - Fill Gaps Between Walls : Nowhere
      - Build Plate Adhesion Type : None
      - Initial Layer Speed : 20 mm/s
+     - Outer Before Inner Walls: True
 
 
 **Printing Time = 12 mn**
