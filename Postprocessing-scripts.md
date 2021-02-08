@@ -14,9 +14,9 @@ After the next start the scripts must be visible in the Postprocessing scripts l
 TempFanTower.py
 -----
 
-Description:  postprocessing-script to easily use an temptower and not use 10 changeAtZ-scripts
+Description:  postprocessing-script to easily define an Temptower and not use 10 changeAtZ-scripts
 
- The default values are for this temptower PLA model [PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA.stl)
+ The default values are for this temptower PLA model [PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA.stl) . (With a layer height of 0.16 mm)
 
 - Possibility to define also a Fan Tower , Fan percentage speed indicate with semi-colon as seprator
 
