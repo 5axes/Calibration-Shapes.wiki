@@ -17,6 +17,9 @@ Settings in the script for a Layer Height : 0.16 (Initial Layer Height : 0.2)
 
 ![Settings Script TempTower PLA](https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_TempTowerPLA.jpg)
 
+### Note
+
+After the use of the Postprocessing Script, don't forget to remove it for your next project !
 
 ## Printing Conditions
      - Nozzle Size : 0.4
@@ -34,3 +37,5 @@ Settings in the script for a Layer Height : 0.16 (Initial Layer Height : 0.2)
 The goal is to choose the highest temperature possible that doesn't produce artifacts.
 
 First, you have to analyse the tower. Each floor has the according to the temperature written on it.
+
+
