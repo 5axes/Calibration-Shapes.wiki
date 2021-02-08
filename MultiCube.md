@@ -20,4 +20,10 @@ Test part for multi measurement for calibration.
 
 ### Dimensional accuracy
 
+Use calipers to measure the dimensions of each block and the depth of each level.
+
 If the dimensional inaccuracy scale with the different part of the cube, then it's the steps/mm of your steppers that needs some adjustments (note: if it's the case, you should also adjust the flow, and maybe redo some calibrations if the change is important). If it doesn't scale, you can correct it by adjusting your *Horizontal Expansion*.
+
+
+### Base Layer Heigh
+If your base layer is too low, then that will affect the first few layers of your print. by measuring the first level height you will be able to quantify the Z offset you must add to your bed leveling.
