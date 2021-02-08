@@ -16,4 +16,4 @@ Test part for multi measurement for calibration.
      - Fill Gaps Between Walls : Nowhere
 
 
-**Printing Time = 25 mn**
+**Printing Time = 1h30 mn**
