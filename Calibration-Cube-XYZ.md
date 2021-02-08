@@ -22,7 +22,7 @@ Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommon
 **Printing Time = 30mn**
 
 ### Dimensional accuracy
-You have to print two cubes, with different sizes. If the dimensional inaccuracy scale with the size of the cubes, then it's the steps/mm of your steppers that needs some adjustments (note: if it's the case, you should also adjust the flow, and maybe redo some calibrations if the change is important). If it doesn't scale, you can correct it by adjusting your *Horizontal Expansion*.
+Normal, you have to print two cubes, with different sizes. If the dimensional inaccuracy scale with the size of the cubes, then it's the steps/mm of your steppers that needs some adjustments (note: if it's the case, you should also adjust the flow, and maybe redo some calibrations if the change is important). If it doesn't scale, you can correct it by adjusting your *Horizontal Expansion*.
 
 ### Infill/perimeter overlap
 This test is perform to see if the pattern of the infill can be seen on the perimeters. Try to reduce it as low as you can by changing Wall Line count and Top/Bottom Thickness. *Top/Bottom Thicknes*, can create artifacts if it's too low (Also knows as Pillowing). 
