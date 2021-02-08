@@ -6,7 +6,7 @@ Several postprocessing Scripts are included into the plugin to help the user to 
 
 These scripts can be copied into the scripts directory via the function **Copy Scripts**
 
-After the next start the scripts must be visible in the Postprocessing scripts.
+After the next start the scripts must be visible in the Postprocessing scripts list.
 
 ![Adding script](https://github.com/5axes/Calibration-Shapes/blob/master/images/plugins.jpg)
 
