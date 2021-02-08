@@ -51,3 +51,9 @@ The function **Define default size** gives you the possibility to change the def
 ![define default size](https://github.com/5axes/Calibration-Shapes/blob/master/images/size.jpg)
 
 Using [Trimesh](https://github.com/mikedh/trimesh) function for simple shapes [creation](https://github.com/mikedh/trimesh/blob/master/trimesh/creation.py).
+
+Help
+--
+
+This function should normaly redirect you on this Wiki.
+
