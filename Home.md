@@ -1,6 +1,6 @@
 # Calibration Shapes
 
-This plugin adds a menu to create some simple shapes to the scene (cube, cylinder, sphere, tube) used most of the time to create some fast test parts. The default size for all these shapes is 20 mm.
+This plugin adds a menu to create some simple shapes to the scene (cube, cylinder, tube) used most of the time to create some fast test parts. The default size for all these shapes is 20 mm. It also offer the possibility to add Standard calibration models.
 
 ![menu Extensions Calibration Shapes](https://github.com/5axes/Calibration-Shapes/blob/master/images/menu.jpg)
 
@@ -50,7 +50,7 @@ Standard test part
 Define default size
 --
 
-The function **Define default size** gives you the possibility to change the default size for the standard primitives (cube/cylinder/sphere/tube).
+The function **Define default size** gives you the possibility to change the default size for the standard primitives (cube/cylinder/tube).
 
 ![define default size](https://github.com/5axes/Calibration-Shapes/blob/master/images/size.jpg)
 
