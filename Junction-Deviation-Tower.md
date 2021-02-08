@@ -12,7 +12,12 @@ Associated Postprocessing Script
 
 Settings in the script for a Layer Height : 0.2
 
-![Reglage Script Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_JunctionDeviationTower.jpg)
+![Settings Script Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_JunctionDeviationTower.jpg)
+
+### Note
+
+After the use of the Postprocessing Script, don't forget to remove it for your next project !
+
 
 ## Printing Conditions
      - Nozzle Size : 0.4
