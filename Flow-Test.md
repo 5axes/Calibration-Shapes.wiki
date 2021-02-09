@@ -1,6 +1,6 @@
 If your flow rate is well calibrated, your top and bottom layers should look great. But there are some time where you might find signs of over extrusion or under extrusions on your 3D printed models.
 
-This issue can be mitigated by changing the flow rate of your bottom or top layer flow rate.
+This issue can be mitigated by changing the global Flow rate or specifically the flow rate of your bottom or top layer flow rate. This part have beeen design as a Trolley token, like that every part can be used and not throw away after these test.
 
 [Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/FlowTest.stl)
 
