@@ -18,3 +18,7 @@ The initial part Size ( 100x100 ) is scaled to the current bed level size.
 
 
 **Printing Time = 12 mn** (Depends of the bed Size)
+
+## Instructions
+
+Print the test part. After printing, check that the quality of the first layer is consistent throughout the build plate and that the plastic will adhere well to your building plate.
