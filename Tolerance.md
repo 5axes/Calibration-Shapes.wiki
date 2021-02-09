@@ -30,4 +30,4 @@ Pin diameter = 8 mm
 
 ## Instructions
 
-Print the test part. After printing test that the pins can be removed easily. Those that cannot be easily removed will show you how much tolerance to add to your assemblies. If you think these values are too large, you can use the horizontal expansion parameter to reduce the offset.  In this case we recommend to use the [Calibration Cube](./CalibrationCube) or [MultiCube](./MultiCube) test piece to set this parameter.
+Print the test part. After printing test that the pins can be removed easily. Those that cannot be easily removed will show you how much tolerance to add to your assemblies. If you think these values are too large, you can use the **Horizontal Expansion** parameter to reduce the offset.  In this case we recommend to use the [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ) or [MultiCube](https://github.com/5axes/Calibration-Shapes/wiki//MultiCube) test piece to set this parameter.
