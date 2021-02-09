@@ -20,4 +20,4 @@ This issue can be mitigated by changing the flow rate of your bottom or top laye
 
 ## Instructions
 
-Print the test part. After the print is finished, check the quality of your top and bottom layers. If they are over-extruded, you need to lower to the top layer flow rate in Cura.
+Print the test part. After the print is finished, check the quality of your top and bottom layers. If they are over-extruded or under-extruded, you need to adjust the flow or the top layer flow rate in Cura.
