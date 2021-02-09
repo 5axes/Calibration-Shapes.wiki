@@ -26,3 +26,8 @@ Pin diameter = 8 mm
 
 
 **Printing Time = 1h ~ 1h15mn**
+
+
+## Instructions
+
+Print the test part. After printing test that the pins can be removed easily. Those that cannot be easily removed will show you how much tolerance to add to your assemblies. If you think these values are too large, you can use the horizontal expansion parameter to reduce the offset.  In this case we recommend to use the [Calibration Cube](./CalibrationCube) or [MultiCube](./MultiCube) test piece to set this parameter.
