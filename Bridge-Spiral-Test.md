@@ -1,8 +1,10 @@
-This is a simple overhang test. 
+This is an elegant Bridge test. The initial design has been slightly modified to add the distance from the bridge on each branch.
 
 [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/blob/master/models/BridgeTest.stl)
 
 ![Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/blob/master/images/BridgeTest.jpg)
+
+Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode), Neon22 [https://www.thingiverse.com/thing:912248](https://www.thingiverse.com/thing:912248)
 
 ### Printing Conditions
      - Nozzle Size : 0.4
