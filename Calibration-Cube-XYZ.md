@@ -22,18 +22,17 @@ Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommon
 **Printing Time = 30mn**
 
 ### Dimensional accuracy
-Normal, you have to print two cubes, with different sizes. If the dimensional inaccuracy scale with the size of the cubes, then it's the steps/mm of your steppers that needs some adjustments (note: if it's the case, you should also adjust the flow, and maybe redo some calibrations if the change is important). If it doesn't scale, you can correct it by adjusting your *Horizontal Expansion*.
+Normaly, you have to print two cubes, with different sizes. If the dimensional inaccuracy scale with the size of the cubes, then it's the steps/mm of your steppers that needs some adjustments (note: if it's the case, you should also adjust the flow, and maybe redo some calibrations if the change is important). If it doesn't scale, you can correct it by adjusting your *Horizontal Expansion*.
 
 ### Infill/perimeter overlap
-This test is perform to see if the pattern of the infill can be seen on the perimeters. Try to reduce it as low as you can by changing Wall Line count and Top/Bottom Thickness. *Top/Bottom Thicknes*, can create artifacts if it's too low (Also knows as Pillowing). 
+This test is perform to see if the pattern of the infill can be seen on the perimeters. Try to reduce it as low as you can by changing *Wall Line count* and *Top/Bottom Thickness*. *Top/Bottom Thicknes*, can create artifacts if it's too low (Also knows as Pillowing). 
 
 ### Material Flow
 This test is about to see if a distance can be seen between Wall lines. If you don't have a good overlap of the lines , it's certainly a problem with your *Flow*. 
 
 ### Ringing 
-Ringing (sometimes called "ghosting") is an effect where ripples appear on otherwise flat surfaces near small details on that surface. The ripples start occurring just after printing the small details. As the vibrations are caused by accelerating the print head, the improvements can be achived by reducing those accelerations.
+Ringing (sometimes called "ghosting") is an effect where ripples appear on vertical surfaces, near small details on these surfaces. The ripples start occurring just after printing the small details. As the vibrations are caused by accelerating the print head, the improvements can be achived by reducing those accelerations.
 
 - Reducing the maximum printing speed reduces the duration of the accelerations.
-- Reducing the acceleration rate directly reduces the acceleration and will reduce the strength of the vibrations.
-
+- Reducing the reduction of the acceleration speed directly reduces the acceleration and reduces the magnitude of the vibrations.
 
