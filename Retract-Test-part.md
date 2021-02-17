@@ -17,7 +17,7 @@ Test part used to test the retract settings.
 
 **Printing Time = 7mn**
 
-##Instructions
+## Instructions
 
 Print the part and check if you have some strings on your part. If it's the case try to use the retract tower to find the right settings. You could alos try to change in CURA directly  the parameters to find the best settings to suppress this strings. The most important parameters you should check in your slicer to minimize the stringing are the following:
 
