@@ -16,3 +16,17 @@ Test part used to test the retract settings.
 
 
 **Printing Time = 7mn**
+
+##Instructions
+
+Print the part and check if you have some strings on your part. If it's the case try to use the retract tower to find the right settings. You could alos try to change in CURA directly  the parameters to find the best settings to suppress this strings. The most important parameters you should check in your slicer to minimize the stringing are the following:
+
+- Temperature
+- Retraction distance
+- Retraction speed
+
+Temperature is a vital factor and probably one of the 5 most important settings in your profile. If you have a lot of stringing you are almost certainly melting at too high a temperature. Remember that all materials have a range of temperatures in which they can be printed, so try lowering the temperature and bringing it closer to the lower limit recommended by the manufacturer. If you are already using a very low temperature and still have stringing, check the following points.
+
+While it is not possible to “suck” plastic out of the nozzle, as no negative pressure can be created, it is possible to minimize the pressure on the nozzle by pulling the filament out of the hot zone of our hotend. The shrinkage distance is very dependent on our printer, as both the melter and extruder and the type of extrusion (direct or bowden) must be considered. Most bowden printers perform well with a shrinkage value between 3mm and 6mm, and direct extrusion printers between 0.5mm and 2mm.
+
+The speed of retraction is another important factor, as the higher the speed the lower the stringing. This speed will depend on the motor of our extruder and also on the type of extrusion. Generally values between 40 mm/s and 60 mm/s usually work.
