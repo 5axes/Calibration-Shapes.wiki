@@ -6,7 +6,7 @@
 
 **Thichness**
 
-Thickness of the 4 fin walls
+Thickness of the 4 thin walls
  
    - 0.35 mm
    - 0.5 mm
