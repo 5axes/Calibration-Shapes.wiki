@@ -19,12 +19,13 @@ Licence for the Customizable Bridge test : [CC BY-SA 3.0](https://creativecommon
 
 ## Instructions
 
-Print and observe the overhangs. Cura provides a number of ways with which to improve bridging. First of all check if the option **Enable bridge settings** is enabled. 
+Print and observe the overhangs. Cura offers a number of ways to improve bridge crossings. First, check if the **Enable bridge settings** option is enabled.
 
-When configuring bridging to reduce sagging, consider the following adjustments:
-* Reducing the **printing temperature** makes the thermoplastic more viscose, causing it to sag less.
-* Reducing the **layer height** or the **line width** reduces the pressure with which the material is pushed out the nozzle. This by itself reduces sagging, but these lines also have a smaller heat capacity, making the fans on the print head more effective at cooling.
-* Reducing the **print speed** reduces the pressure with which the material is pushed out the nozzle too. In this case the thermal capacity does not get reduced, but the fans will be blowing on the material longer, which also increases their effectiveness and reduces sagging. If the bridge settings are enabled, the printing speed of bridges can be adjusted separately. Reducing the **printing speed of bridging walls** is effective at improving sloping overhangs. Reducing the **printing speed of bridging skin**  is effective at reducing sagging in completely horizontal overhang areas. There is also a variant of this that adjusts the **speed for overhanging walls**. This setting will kick in even if the surface is not completely horizontal, allowing specific overhang printing speed for sloping walls only.
-* Reducing the **flow rate** is similar to reducing the line width. This will reduce the pressure with which the material is pushed out as well as the thermal capacity, allowing the material to solidify faster. This setting can be adjusted as well for just the bridging areas, separately for the **bridge wall material flow** or the **bridge skin material flow**. Reducing the flow for large areas tends to produce gaps in the surface and a ragged look as well though, so visually the overhang might still look bad if this is adjusted. However the dimensional accuracy should be improved.
-* Increase the **fan speed** to cool the material faster. This solidifies the material faster, preventing it from drooping down.
-* Print the walls from **inside to out**. This will allow the outer wall to lean on top of the adjacent inner wall, which prevents it from falling down. This is most effective with a small **line width**.
+When configuring the bridge to reduce deflection, you can tune these different settings :
+
+* Reducing the *printing temperature* makes the thermoplastic more viscous, which reduces sag.
+* Reducing the *layer height* or *line width* reduces the pressure with which the material is pushed out of the nozzle. This in itself reduces the sag further by extruding less material, making cooling more efficient.
+* The reduction of the *flow* is similar to the reduction the line width. This will reduce the pressure and the amount of melting plastic, allowing the material to solidify faster. This setting can also be adjusted only for the bridge areas, separately for the material flow of the bridge walls or the material flow of the bridge skin. 
+* Reducing the printing speed also reduces the pressure with which the material is pushed out of the nozzle. It should also be noted that the fans blow on the material longer, which also increases their efficiency and reduces sagging. If the bridge settings are activated, the printing speed of the bridges can be set separately. Reducing the printing speed of bridge walls is effective for improving sloped overhangs.
+* Increase the fan speed to cool down the material faster. This solidifies the material faster, preventing it from sagging.
+* And finaly printing the walls from *inside to out*. This will allow the outer wall to press against the adjacent inner wall, preventing it from falling off.
