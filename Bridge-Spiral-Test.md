@@ -21,7 +21,7 @@ Licence for the Customizable Bridge test : [CC BY-SA 3.0](https://creativecommon
 
 Print and observe the overhangs. Cura offers a number of ways to improve bridge crossings. First, check if the **Enable bridge settings** option is enabled.
 
-When configuring the bridge to reduce deflection, you can tune these different settings :
+When configuring the bridge parameter to reduce deflection, you can tune these different settings :
 
 * Reducing the *printing temperature* makes the thermoplastic more viscous, which reduces sag.
 * Reducing the *layer height* or *line width* reduces the pressure with which the material is pushed out of the nozzle. This in itself reduces the sag further by extruding less material, making cooling more efficient.
