@@ -15,7 +15,25 @@ Associated Postprocessing Script
 
 Settings in the script for a Layer Height : 0.2
 
-![Settings Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_RetractTower.jpg)
+- Change Layer Offset : 4
+- Change Layer : 38
+- Display Details on LCD : True (Will add some M117 intsruction to dispaly the current modified value)
+
+
+### Settings for Distance (restract)
+![Settings Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/RetractTowerDistance.jpg)
+
+- Starting Value : 1 mm
+- Value Incerement : 1 mm
+
+### Settings for Speed
+
+- Starting Value : 10 mm/s
+- Value Incerement : 10 mm/s
+
+![Settings Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/RetractTowerSpeed.jpg)
+
+
 
 ### Note
 
