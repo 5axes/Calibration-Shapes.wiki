@@ -27,9 +27,12 @@ Licence for the Calibration Multi Extruder: [CC BY-SA 3.0](https://creativecommo
 **Printing Time = 7mn**
 
 
+### Instructions
+
+Two neighbouring paratmetrize-able combs where the center teeth are aligned. The one's teeth has an offset of *2mm* the others' teeth offset is *2.2mm* (same principle as the caliper). With that comb I can immediately spot the offset within a rage of *+/-2mm* by finding the teeth that perfectly match. Ideally its the two in the center.
 
 
-## Arguments OpenScad File
+### Arguments OpenScad File
 
 * teeth_count number of teeth
 * tooth_width width of one single tooth
