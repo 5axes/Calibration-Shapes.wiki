@@ -19,11 +19,22 @@ Description:  postprocessing-script to easily define an Temptower and not use 10
 
 ![TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/tempfan.jpg)
 
+Note : The option *Fan Tower* should not be used with the Tower sample part of this plugin.
 
+# Instructions
+Add the STL PLA Tower 220-180°C to the build plate.
 ![PLA Tower 220-180°C](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/platower-stl.jpg)
 
+Then add the Temp tower Script. Select in the list the **TempFanTowerScript**
 
+![Add script](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/add_script.jpg)
+
+The PLA model have been designed to test a temperature variation from 220°C to 180°C.
 ![TempFanTower settings](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/tempfantower.jpg)
+
+In the script you must set :
+- Starting Temperature : 220°C
+- Temperature Increment : -5°C
 
 
 ![Change Layer Offset](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/TempFanLayer5.jpg)
