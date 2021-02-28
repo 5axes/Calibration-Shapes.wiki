@@ -24,12 +24,14 @@ Settings in the script for a Layer Height : 0.2
 - Display Details on LCD : True (Will add some M117 intsruction to dispaly the current modified value)
 
 
-### Settings for Distance (retract)
+### Setting for Distance (retract)
 
 
 #### Bowden Extruder type
 - Starting Value : 1 mm
 - Value Increment : 1 mm
+
+![Setting distance](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/retract-distance.jpg)
 
 #### Direct drive Extruder type
 - Starting Value : 0.25 mm
@@ -45,6 +47,8 @@ Settings in the script for a Layer Height : 0.2
 #### Bowden Extruder type
 - Starting Value : 10 mm/s
 - Value Increment : 10 mm/s
+
+![Setting speed](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/retract-speed.jpg)
 
 #### Direct drive Extruder type
 - Starting Value : 5 mm/s
