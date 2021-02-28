@@ -1,9 +1,13 @@
-[Calibration Multi Extruder Red](https://github.com/5axes/Calibration-Shapes/blob/master/models/CalibrationMultiExtruderRed.stl)
-[Calibration Multi Extruder White](https://github.com/5axes/Calibration-Shapes/blob/master/models/CalibrationMultiExtruderWhite.stl)
+[Calibration Multi Extruder Red](https://github.com/5axes/Calibration-Shapes/blob/master/models/nozzle-to-nozzle-xy-offset-calibration-pattern-a.stl)
+[Calibration Multi Extruder White](https://github.com/5axes/Calibration-Shapes/blob/master/models/nozzle-to-nozzle-xy-offset-calibration-pattern-b.stl)
 
 This model allow you to print a Calibration Multi Extruder part used to calibrate the X & Y Offset between 2 Extruder
 
-![CalibrationCube](https://github.com/5axes/Calibration-Shapes/blob/master/images/ExtruderOffsetCalibration.jpg)
+![nozzle-to-nozzle-xy-offset-calibration-pattern](https://github.com/5axes/Calibration-Shapes/blob/master/images/ExtruderOffsetCalibration.png)
+
+Author : [rubienr](https://github.com/rubienr)
+Original file : [nozzle-to-nozzle-xy-offset-calibration-pattern.scad](https://github.com/rubienr/cad/blob/master/creality-ender-5-plus/printer-test-objects/nozzle-to-nozzle-offset-calibration-pattern/nozzle-to-nozzle-xy-offset-calibration-pattern.scad)
+Initial demand : [rubienr](https://github.com/rubienr)
 
 Licence for the Calibration Multi Extruder: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode)
 
@@ -17,4 +21,20 @@ Licence for the Calibration Multi Extruder: [CC BY-SA 3.0](https://creativecommo
      - Infill Density : 8%
 
 
-**Printing Time = 27mn**
+**Printing Time = 7mn**
+
+
+
+
+## Arguments OpenScad File
+
+* teeth_count number of teeth
+* tooth_width width of one single tooth
+* tooth_height height of teeth / comb
+* tooth_length length of one single tooth
+* teeth_gap space in between teeth
+* comb_clearance comb to comb distance
+* base_height comb base (optional), set to 0 to disable
+* render_mode 0 ... all, 1 for nozzle 1, 2 for nozzle 2
+
+![nozzle-to-nozzle-xy-offset-calibration-pattern OpenScad Script](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/nozzle-to-nozzle-xy-offset-calibration-pattern-openscad.png)
