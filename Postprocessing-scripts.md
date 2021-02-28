@@ -45,9 +45,9 @@ Description:  postprocessing-script to easily create a Retract Tower
 
 Two options :
 
-    - Speed   :  Speed variation
+    - Speed    :  Speed variation
 	
-    - Retract :  Distance retract variation
+    - Distance :  Distance retract variation
 
 ![RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/retract-tower.jpg)
 
