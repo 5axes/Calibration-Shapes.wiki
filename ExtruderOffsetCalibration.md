@@ -9,7 +9,7 @@ Author : [rubienr](https://github.com/rubienr)
 
 Original file : [nozzle-to-nozzle-xy-offset-calibration-pattern.scad](https://github.com/rubienr/cad/blob/master/creality-ender-5-plus/printer-test-objects/nozzle-to-nozzle-offset-calibration-pattern/nozzle-to-nozzle-xy-offset-calibration-pattern.scad)
 
-Initial demand : [rubienr](https://github.com/rubienr)
+Initial demand : [issues#15](https://github.com/5axes/Calibration-Shapes/issues/15)
 
 
 Licence for the Calibration Multi Extruder: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode)
