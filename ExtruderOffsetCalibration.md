@@ -1,7 +1,8 @@
-[Calibration Multi Extruder Red](https://github.com/5axes/Calibration-Shapes/blob/master/models/nozzle-to-nozzle-xy-offset-calibration-pattern-a.stl)
-[Calibration Multi Extruder White](https://github.com/5axes/Calibration-Shapes/blob/master/models/nozzle-to-nozzle-xy-offset-calibration-pattern-b.stl)
+[Calibration Multi Extruder N°1](https://github.com/5axes/Calibration-Shapes/blob/master/models/nozzle-to-nozzle-xy-offset-calibration-pattern-a.stl)
 
-This model allow you to print a Calibration Multi Extruder part used to calibrate the X & Y Offset between 2 Extruder
+[Calibration Multi Extruder N°2](https://github.com/5axes/Calibration-Shapes/blob/master/models/nozzle-to-nozzle-xy-offset-calibration-pattern-b.stl)
+
+This model allow you to print a Calibration Multi Extruder part used to calibrate the X & Y Offset between 2 Extruder.
 
 ![nozzle-to-nozzle-xy-offset-calibration-pattern](https://github.com/5axes/Calibration-Shapes/blob/master/images/ExtruderOffsetCalibration.png)
 
