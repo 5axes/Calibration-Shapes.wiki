@@ -1,6 +1,6 @@
 [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/blob/master/models/CalibrationCube.stl)
 
-This model allow you to print a calibration cube (The name can be a source of error. More than a calibration, it's a calibration control which is made with this model.)  It's useful to see if your printer is accurate and calibrate some settings. 
+This model allow you to print a calibration cube (The name can be a source of error. More than a calibration, it's a control which is perform with this model.)  It's useful to see if your printer is accurate and calibrate some settings. 
 
 ![CalibrationCube](https://github.com/5axes/Calibration-Shapes/blob/master/images/CalibrationCube.jpg)
 
