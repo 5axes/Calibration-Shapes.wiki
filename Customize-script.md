@@ -23,6 +23,7 @@ Note : The option *Fan Tower* should not be used with the Tower sample part of t
 
 # Instructions
 Add the STL PLA Tower 220-180°C to the build plate.
+
 ![PLA Tower 220-180°C](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/platower-stl.jpg)
 
 Then add the Temp tower Script. Select in the list the **TempFanTowerScript**
