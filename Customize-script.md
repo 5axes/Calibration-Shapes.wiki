@@ -30,6 +30,11 @@ Then add the Temp tower Script. Select in the list the **TempFanTowerScript**
 ![Add script](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/add_script.jpg)
 
 The PLA model have been designed to test a temperature variation from 220°C to 180°C.
+
+![TempFanTower settings](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/platower.jpg)
+
+Set the script parameter according to the Tower geometry design.
+
 ![TempFanTower settings](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/tempfantower.jpg)
 
 In the script you must set :
