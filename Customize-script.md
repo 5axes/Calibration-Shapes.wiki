@@ -17,7 +17,7 @@ Description:  postprocessing-script to easily define an Temptower and not use 10
 
 - Possibility to define also a Fan Tower , Fan percentage speed indicate with semi-colon as seprator
 
-![TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/tempfan.jpg)
+![TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/tempfantower.jpg)
 
 Note : The option *Fan Tower* should not be used with the Tower sample part of this plugin.
 
