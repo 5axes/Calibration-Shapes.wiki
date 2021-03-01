@@ -22,7 +22,11 @@ Test part for multi measurement for calibration.
 
 Use a caliper to measure the dimensions of each block and the depth of each level.
 
-If the dimensional inaccuracy scale with the different part of the cube, then it's the steps/mm of your steppers that needs some adjustments (note: if it's the case, you should also adjust the flow, and maybe redo some calibrations if the change is important). If it doesn't scale, you can correct it by adjusting your *Horizontal Expansion*.
+If the dimensional inaccuracy scale with the different part of the cube, then it's the steps/mm of your steppers that needs some adjustments.
+
+Note: if it's the case, you should also adjust the flow, and maybe redo some calibrations if the change is important. 
+
+If it doesn't scale, you can correct it by adjusting your ***Horizontal Expansion***.
 
 
 ### Base Layer Heigh
