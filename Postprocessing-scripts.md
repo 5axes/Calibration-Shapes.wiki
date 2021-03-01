@@ -54,5 +54,5 @@ Two options :
 
 # Note
 
-<span style="color: #8B0000">**!!! After the use of the Postprocessing scripts, don't forget to remove it for your next project !!!**</span>
+<span style="color: #8B0000"> ***!!! After the use of the Postprocessing scripts, don't forget to remove it for your next project !!!*** </span>
 
