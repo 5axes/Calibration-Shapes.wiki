@@ -58,4 +58,4 @@ You can test the first change of PRinting temperature at the height of **53 = 48
 
 # Note
 
-**After the use of the Postprocessing scripts, don't forget to remove it for your next project !**
+**After the use of this Postprocessing script, don't forget to remove it for your next project !**
