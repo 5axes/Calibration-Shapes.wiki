@@ -54,4 +54,5 @@ Two options :
 
 # Note
 
-**!!! After the use of the Postprocessing scripts, don't forget to remove it for your next project !!!**
+[color=#8B0000]**!!! After the use of the Postprocessing scripts, don't forget to remove it for your next project !!!**[/color]
+
