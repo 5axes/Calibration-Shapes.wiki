@@ -26,7 +26,7 @@ Add the STL PLA Tower 220-180°C to the build plate.
 
 ![PLA Tower 220-180°C](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/platower-stl.jpg)
 
-Then add the Temp tower Script. Select in the list the **TempFanTowerScript**
+Then add the Temperature Tower Script to the list of the postprocessing list used to generate the final G-Code. Select in the list the **TempFanTower** script.
 
 ![Add script](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/add_script.jpg)
 
