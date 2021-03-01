@@ -19,7 +19,7 @@ Description:  postprocessing-script to easily define an Temptower and not use 10
 
 ![TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/tempfantower.jpg)
 
-Note : The option *Fan Tower* should not be used with the Tower sample part of this plugin.
+Note : The option *Activate Fan Tower* should not be used with the Tower sample part of this plugin.
 
 # Instructions
 Add the STL PLA Tower 220-180°C to the build plate.
