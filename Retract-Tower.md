@@ -36,6 +36,8 @@ Settings in the script for a Layer Height : 0.2
 - Starting Value : 0.25 mm
 - Value Increment : 0.25 mm
 
+![Settings Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/RetractTowerDistance.jpg)
+
 ### Settings for Speed
 
 ![Setting speed](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/retract-speed.jpg)
@@ -50,7 +52,6 @@ Settings in the script for a Layer Height : 0.2
 - Value Increment : 5 mm/s
 
 ![Settings Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/RetractTowerSpeed.jpg)
-
 
 
 ## Note
