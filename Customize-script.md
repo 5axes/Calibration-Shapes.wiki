@@ -39,22 +39,23 @@ Set the script parameter according to the Tower geometry design.
 ![TempFanTower settings](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/tempfantower.jpg)
 
 In the script you must set :
-- Starting Temperature : 220°C
-- Temperature Increment : -5°C
+- Starting Temperature : **220°C**
+- Temperature Increment : **-5°C**
 
 For a **Layer Height** of **0.16 mm**, the base of the tower will be obtain with 5 Layers :
 ![Change Layer Offset](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/TempFanLayer5.jpg)
 
 In the script you must set :
-- Change Layer Offset : 5
+- Change Layer Offset : **5**
 
 Each step will be slice with 48 Layers
 ![Change Layer](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/TempFanLayer53.jpg)
 
 In the script you must set :
-- Change Layer : 48
+- Change Layer : **48**
 
-You can test the first change of PRinting temperature at the height of **53 = 48 + 5**
+You can control the second change of Printing temperature at the height of **53 = 48 + 5**
+First value (220°C) have been set at the layer N°5.
 
 # Note
 
