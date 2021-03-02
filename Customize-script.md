@@ -54,7 +54,8 @@ Each step will be slice with 48 Layers
 In the script you must set :
 - Change Layer : **48**
 
-You can control the second change of Printing temperature at the height of **53 = 48 + 5**
+You can control the second change of Printing temperature at the height of **53 = 48 + 5**.
+
 First value (220°C) have been set at the layer N°5.
 
 # Note
