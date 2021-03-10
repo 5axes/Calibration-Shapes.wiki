@@ -1,3 +1,12 @@
+The purpose of this item is to test your settings in the case of rooms with thin walls and irregular thickness. 
+The item is designed to be printed with a 0.4 mm nozzle. The objective is to be able to refine its settings to allow the realization of model which can present geometries with problems.
+
+The smallest wall width is 0.35 mm. It is therefore necessary to activate the option "Print Thin Walls" to be able to print this test.
+
+![Print Thin Walls](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/thinwalloption.jpg)
+
+![wWith/Without Print Thin Walls](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/printthinwalloption.jpg)
+
 [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/ThinWall.stl)
 
 
