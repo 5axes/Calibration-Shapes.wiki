@@ -1,5 +1,5 @@
 The purpose of this item is to test your settings in the case of geometry with thin walls and irregular thickness. 
-The part is designed to be printed with a 0.4 mm nozzle. The objective is to be able to refine yours settings to allow the realization of model which can present geometries with issues due to an inappropriate thicknesses.
+The part is designed to be printed with a **0.4 mm nozzle**. The objective is to be able to refine yours settings to allow the realization of model which can present geometries with issues due to an inappropriate thicknesses.
 
 The smallest wall width is 0.35 mm. It is therefore necessary to activate the option **"Print Thin Walls"** to be able to print this test.
 
