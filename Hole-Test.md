@@ -7,7 +7,7 @@ Test part to analyse the best hole offset to use in the conception of your parts
 
 **Hole diameter**
 
-     - 1 mm ~ 15 mm
+     1 mm ~ 15 mm
 
 
 ### Printing Conditions
