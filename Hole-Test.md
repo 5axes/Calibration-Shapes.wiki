@@ -18,7 +18,7 @@ Test part to analyse the best hole offset to use in the conception of your parts
      - Wall Line Count : 3
      - Fill Gaps Between Walls : Nowhere
 
-**Printing Time = 30 mn**
+**Printing Time = 35 mn**
 
 
 ## Instructions
