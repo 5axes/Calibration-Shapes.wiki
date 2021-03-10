@@ -19,6 +19,7 @@ You can also load standard test  / calibration  part :
 - [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/ThinWall.stl)
 - [Overhang Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Overhang.stl)
 - [Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/FlowTest.stl)
+- [Hole Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/HoleTest.stl)
 - [Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Tolerance.stl)
 - [MultiCube Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/MultiCube.stl)
 
