@@ -14,6 +14,7 @@
 ### [Retract Tower](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Tower)
 ### [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/wiki/Thin-Wall-Test)
 ### [Tolerance Test](https://github.com/5axes/Calibration-Shapes/wiki/Tolerance)
+### [Hole Test](https://github.com/5axes/Calibration-Shapes/wiki/Hole-Test)
 ### [MultiCube Test](https://github.com/5axes/Calibration-Shapes/wiki/MultiCube)
 ### [Bed Level Calibration](https://github.com/5axes/Calibration-Shapes/wiki/ParametricBedLevel)
 ### [Cube bi-color](https://github.com/5axes/Calibration-Shapes/wiki/CubeBiColor)
