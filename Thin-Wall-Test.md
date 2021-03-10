@@ -6,7 +6,7 @@ The smallest wall width is 0.35 mm. It is therefore necessary to activate the op
 ![Print Thin Walls](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/thinwalloption.jpg)
 
 
-Two result in Cura.
+Two results in Cura.
  
 ![With/Without Print Thin Walls](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/printthinwalloption.jpg)
 
