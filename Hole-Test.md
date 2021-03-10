@@ -1,8 +1,8 @@
 Test part to analyse the best hole offset to use in the conception of your parts.
 
-[Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/HoleTest.stl)
+[Hole Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/HoleTest.stl)
 
-![Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/HoleTest.jpg)
+![Hole Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/HoleTest.jpg)
 
 
 **Hole diameter**
