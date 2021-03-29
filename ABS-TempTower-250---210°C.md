@@ -29,7 +29,7 @@ After the use of the Postprocessing Script, don't forget to remove it for your n
      - Top/Bottom Thickness : 0.8 mm
      - Enable Bridge Settings : True
 
-**Printing Time = 1h50mn**
+**Printing Time = 1h55mn**
 
 
 ## Results
