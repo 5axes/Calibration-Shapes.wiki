@@ -1,5 +1,8 @@
 Sample part and Postprocessing script to calibrate Linear/Pressure Advance.
 
+Author : [dotdash32](https://github.com/dotdash32)
+
+
 This idea was taken from Klipper's <a href="https://www.klipper3d.org/Pressure_Advance.html" rel="nofollow">Pressure Advance Tuning Guide</a>  Nero3dp's <a href="https://youtu.be/LtG--ev3-4s" rel="nofollow">video guide</a> is a good place to start to see the overall idea of the goal of this test.
 
 The goal of this test tower is to examine a much broader range of values than Marlin's generator, and to negate the effects of layers close to the bed (elephant's foot, spreading).
@@ -40,7 +43,9 @@ Printing Conditions
 From Klipper:
 
 Use a high speed (eg, 100mm/s), zero infill, and a coarse layer height (the layer height should be around 75% of the nozzle diameter). Make sure any “dynamic acceleration control” is disabled in the slicer.
+
 What's worked (personally)
+
  - Nozzle Size : 0.4
  - Layer Height : 0.2
  - Initial Layer Height : 0.2
@@ -49,5 +54,6 @@ What's worked (personally)
  - Top Thickness : 0.8 mm
  - Bottom Thickness : 0.8 mm
  - Infill Density : 0%
+ - Print Speed : 100mm/s
 
 Printing Time = 1h 30m
