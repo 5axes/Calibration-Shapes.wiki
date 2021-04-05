@@ -14,10 +14,10 @@ Marlin, RepRapFirmware, and Klipper all use different GCodes (and names) to refe
 ### Proceedure
 STL and SCAD file taken from <a href="https://github.com/KevinOConnor/klipper/tree/master/docs/prints">Klipper docs</a>.  It has merely been brought in here for ease of use.
 
-<a href="https://github.com/dotdash32/Calibration-Shapes/blob/LinearAdvance/models/PressureAdvTower.stl">Pressure Advance Tower on Repo</a></p>
-<p><img src="https://github.com/dotdash32/Calibration-Shapes/raw/LinearAdvance/images/PressureAdvanceTower.png" alt="Pressure Advance Tower"></p>
-<p><img src="https://github.com/dotdash32/Calibration-Shapes/raw/LinearAdvance/images/PressureAdvanceTowerCura.png" alt="Pressure Advance Tower Cura">
-<p><img src="https://github.com/dotdash32/Calibration-Shapes/raw/LinearAdvance/images/Reglage_Script_PressureAdvanceTower.png" alt="Settings Script Pressure Advance Tower"></p>
+<a href="https://github.com/5axes/Calibration-Shapes/blob/master/models/PressureAdvTower.stl">Pressure Advance Tower on Repo</a></p>
+<p><img src="https://github.com/5axes/Calibration-Shapes/blob/master/images/PressureAdvanceTower.png" alt="Pressure Advance Tower"></p>
+<p><img src="https://github.com/5axes/Calibration-Shapes/blob/master/images/PressureAdvanceTowerCura.png" alt="Pressure Advance Tower Cura">
+<p><img src="https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_PressureAdvanceTower.png" alt="Settings Script Pressure Advance Tower"></p>
 
 These settings worked well for an Ender 3 with stock bowden tube (gave <code>K0.99</code>).  Change the incremement as needed for your extruder setup.
 Direct drive should need much smaller values than Bowden.
