@@ -8,8 +8,9 @@ The goal of this test tower is to examine a much broader range of values than Ma
 
 Marlin, RepRapFirmware, and Klipper all use different GCodes (and names) to refer to a similar algorithm.  You need to select which version your printer runs in the dropdown.  As of now, the RRF only supports the first extruder (<code>D0</code> command)!
 
-<a href="https://marlinfw.org/docs/features/lin_advance.html" rel="nofollow">Marlin Linear Advance</a>
-<a href="https://duet3d.dozuki.com/Wiki/Pressure_advance" rel="nofollow">RepRapFirmware Pressure Advance</a>
+- <a href="https://marlinfw.org/docs/features/lin_advance.html" rel="nofollow">Marlin Linear Advance</a>
+
+- <a href="https://duet3d.dozuki.com/Wiki/Pressure_advance" rel="nofollow">RepRapFirmware Pressure Advance</a>
 
 ### Proceedure
 STL and SCAD file taken from <a href="https://github.com/KevinOConnor/klipper/tree/master/docs/prints">Klipper docs</a>.  It has merely been brought in here for ease of use.
