@@ -56,4 +56,4 @@ What's worked (personally)
  - Infill Density : 0%
  - Print Speed : 100mm/s
 
-Printing Time = 1h 30m
+**Printing Time = 1h 54mn**
