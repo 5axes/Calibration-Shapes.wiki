@@ -35,6 +35,10 @@ Three options :
 
            - Junction Deviation :  Junction Deviation variation (M205 J) 
 
+           - Marlin Linear Advance (M900 K)
+
+           - RepRap Pressure Adance (M572 D0 S)
+
 ![SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/speedtower.jpg)
 
 
