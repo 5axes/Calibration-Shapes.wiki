@@ -1,6 +1,6 @@
 Sample part and Postprocessing script to calibrate Linear/Pressure Advance.
 
-This idea was taken from Klipper's <a href="https://www.klipper3d.org/Pressure_Advance.html" rel="nofollow">Pressure Advance Tuning Guide  Nero3dp's <a href="https://youtu.be/LtG--ev3-4s" rel="nofollow">video guide</a> is a good place to start to see the overall idea of the goal of this test.
+This idea was taken from Klipper's <a href="https://www.klipper3d.org/Pressure_Advance.html" rel="nofollow">Pressure Advance Tuning Guide</a>  Nero3dp's <a href="https://youtu.be/LtG--ev3-4s" rel="nofollow">video guide</a> is a good place to start to see the overall idea of the goal of this test.
 
 The goal of this test tower is to examine a much broader range of values than Marlin's generator, and to negate the effects of layers close to the bed (elephant's foot, spreading).
 
