@@ -23,7 +23,7 @@ STL and SCAD file taken from <a href="https://github.com/KevinOConnor/klipper/tr
 <p><img src="https://github.com/5axes/Calibration-Shapes/blob/master/images/PressureAdvanceTowerCura.png" alt="Pressure Advance Tower Cura">
 
 
-Use the **SpeedTower.py** to easily define the Pressure Advance Tower.
+Use the [SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/SpeedTower.py) to easily define the Pressure Advance Tower.
 
 Two options can be used :
 
