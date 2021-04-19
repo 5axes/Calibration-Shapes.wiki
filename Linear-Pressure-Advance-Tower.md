@@ -32,7 +32,7 @@ Use calipers to measure up the side of your test print.
 
 For the settings above, <code>(distance/layer_height)*value_increment</code> will give the appropriate Linear/Pressure Advance setting.
 
-<img src="https://github.com/5axes/Calibration-Shapes/blob/master/PressureAdv_measuring.png" alt="Pressure Advance Measuring Result">
+<img src="https://github.com/5axes/Calibration-Shapes/blob/master/images/PressureAdv_measuring.png" alt="Pressure Advance Measuring Result">
 
 ### Note
 **After the use of the Postprocessing Script, don't forget to remove it for your next project !**
