@@ -21,6 +21,16 @@ STL and SCAD file taken from <a href="https://github.com/KevinOConnor/klipper/tr
 <a href="https://github.com/5axes/Calibration-Shapes/blob/master/models/PressureAdvTower.stl">Pressure Advance Tower STL Model</a></p>
 <p><img src="https://github.com/5axes/Calibration-Shapes/blob/master/images/PressureAdvanceTower.png" alt="Pressure Advance Tower"></p>
 <p><img src="https://github.com/5axes/Calibration-Shapes/blob/master/images/PressureAdvanceTowerCura.png" alt="Pressure Advance Tower Cura">
+
+
+Use the **SpeedTower.py** to easily define the Pressure Advance Tower.
+
+Two options can be used :
+
+           - Marlin Linear Advance (M900 K)
+
+           - RepRap Pressure Adance (M572 D0 S)
+
 <p><img src="https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_PressureAdvanceTower.png" alt="Settings Script Pressure Advance Tower"></p>
 
 These settings worked well for an Ender 3 with stock bowden tube (gave <code>K0.99</code>).  Change the incremement as needed for your extruder setup.
