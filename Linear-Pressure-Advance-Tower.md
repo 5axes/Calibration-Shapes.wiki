@@ -15,7 +15,7 @@ Marlin, RepRapFirmware, and Klipper all use different GCodes (and names) to refe
 
 - <a href="https://duet3d.dozuki.com/Wiki/Pressure_advance" rel="nofollow">RepRapFirmware Pressure Advance</a>
 
-### Proceedure
+### Procedure
 STL and SCAD file taken from <a href="https://github.com/KevinOConnor/klipper/tree/master/docs/prints">Klipper docs</a>.  It has merely been brought in here for ease of use.
 
 <a href="https://github.com/5axes/Calibration-Shapes/blob/master/models/PressureAdvTower.stl">Pressure Advance Tower STL Model</a></p>
