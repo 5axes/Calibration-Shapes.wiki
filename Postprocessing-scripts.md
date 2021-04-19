@@ -18,10 +18,16 @@ Description:  postprocessing-script to easily define an Temptower and not use 10
 
  The default values are set for this temptower PLA model [PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA.stl) . (With a layer height of **0.2 mm**)
 
-- Possibility to define also a Fan Tower , Fan percentage speed are indicated with semi-colon as seprator
+- Possibility to define also a Fan Tower , Fan percentage speed are indicated with semi-colon as separator.
 
 ![TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/tempfan.jpg)
 
+
+You can use the Fan Speed with a temptower. It's mainly used with PETG, with PLA fan speed is set to 100% most of the times. To use it try to find the best temperature for your filament. And then in the *Fan values* field you can define the fan speed sequence Ie: 40;35;30;25;20;15;10;5;0
+
+In some case you would try to analyse the difference between 3 different temperature and 3 Fan speed.
+
+![Activate Fan Option](https://github.com/5axes/Calibration-Shapes/blob/master/images/ActivateFanTower.png)
 
 SpeedTower.py
 -----
