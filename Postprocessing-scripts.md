@@ -35,7 +35,7 @@ SpeedTower.py
 -----
 Description:  postprocessing-script to easily define a Speed Tower.
 
-Three options :
+Five options :
 
            - Jerk   :  Speed variation (M204 S) 
 
