@@ -42,10 +42,11 @@ Five options :
            - Acceleration :  Acceleration variation (M205 X Y) 
 
            - Junction Deviation :  Junction Deviation variation (M205 J) 
+    
+           - Marlin Linear  :  Marlin Linear Advance (M900 K)
 
-           - Marlin Linear Advance (M900 K)
+           - RepRap Pressure  : RepRap Pressure Advance (M572 D0 S)
 
-           - RepRap Pressure Adance (M572 D0 S)
 
 ![SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/speedtower.jpg)
 
