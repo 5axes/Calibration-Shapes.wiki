@@ -9,8 +9,9 @@ Calibration part
 
 You can also load standard test  / calibration  part :
 - [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/blob/master/models/CalibrationCube.stl)
-- [PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA.stl)
-- [ABS TempTower 250 - 210°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerABS.stl)
+- [PLA  TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA.stl)
+- [PLA+ TempTower 230 - 200°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA+.stl)
+- [ABS  TempTower 250 - 210°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerABS.stl)
 - [PETG TempTower 260 - 230°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPETG.stl)
 - [Retract Test part](https://github.com/5axes/Calibration-Shapes/blob/master/models/RetractTest.stl)
 - [Retract Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/RetractTower.stl)
