@@ -49,7 +49,7 @@ In the script you must set :
 - Change Layer Offset : **5**
 
 Each step will be slice with 48 Layers
-![Change Layer](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/TempFanLayer53.jpg)
+![Change Layer](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/TempFanLayer57.jpg)
 
 In the script you must set :
 - Change Layer : **48**
