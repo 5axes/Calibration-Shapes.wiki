@@ -2,6 +2,10 @@ This part is used to print a tower, printed with a different temperature setting
 
 [PETG TempTower 260- 230°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPETG.stl)
 
+
+[SCAD Model PETG TempTower 260- 230°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPETG.scad)
+
+
 ![PETG TempTower 260 - 230°C](https://github.com/5axes/Calibration-Shapes/blob/master/images/TempTowerPETG.jpg)
 
 Based on a design proposed by stoempie, freely adapted by 5@xes  2020. Licence for the TempTower : [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode), [https://www.thingiverse.com/thing:2493504](https://www.thingiverse.com/thing:2493504)
