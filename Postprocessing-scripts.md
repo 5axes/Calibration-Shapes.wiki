@@ -35,7 +35,7 @@ In some case you would try to analyse the difference between 3 different tempera
 
 Check that the option **Use Adaptive Layer** is not active. Since the release 1.2.4 when a Tower Model is used, the plugin check if this parameter is not set. If the parameter is set to true then the value is changed and a message is displayed :
 
-![Message adaptive](https://github.com/5axes/Calibration-Shapes/blob/master/images/message-adaptive.jpg)
+![Message adaptive](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/message-adaptive.jpg)
 
 
 SpeedTower.py
