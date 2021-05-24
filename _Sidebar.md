@@ -4,6 +4,7 @@
 ## [Customize a Tower Script](https://github.com/5axes/Calibration-Shapes/wiki/Customize-script)
 ### [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ)
 ### [PLA  TempTower 220 180°C](https://github.com/5axes/Calibration-Shapes/wiki/PLA-TempTower-220---180°C)
+### [PLA  TempTower 220 190°C](https://github.com/5axes/Calibration-Shapes/wiki/PLA-TempTower-220---190°C)
 ### [PLA+ TempTower 230 200°C](https://github.com/5axes/Calibration-Shapes/wiki/PLA+-TempTower-230---200°C)
 ### [ABS  TempTower 250 210°C](https://github.com/5axes/Calibration-Shapes/wiki/ABS-TempTower-250---210°C)
 ### [PETG TempTower 260 230°C](https://github.com/5axes/Calibration-Shapes/wiki/PETG-TempTower-260---230°C)
