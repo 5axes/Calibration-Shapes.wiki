@@ -24,4 +24,4 @@ Licence for the Hole Test: [CC BY-SA 3.0](https://creativecommons.org/licenses/b
 
 ## Instructions
 
-Print the test part. With a Caliper controle the hole diameter. If you think these values are not correct, you can use  and the **Hole Horizontal Expansion** parameter to set the right offset on the hole.  In this case we recommend to use the [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ) or [MultiCube](https://github.com/5axes/Calibration-Shapes/wiki//MultiCube) test part to verify that the axis are well calibrated via the **Horizontal Expansion**.
+Print the test part. With a Caliper controle the hole diameter. If you think these values are not correct, you can use the **Hole Horizontal Expansion** parameter to set the right offset on the holes.  In this case we recommend to use the [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ) or [MultiCube](https://github.com/5axes/Calibration-Shapes/wiki//MultiCube) test part to verify that the axis are well calibrated via the **Horizontal Expansion**.
