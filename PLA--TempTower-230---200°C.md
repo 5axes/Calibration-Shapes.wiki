@@ -2,6 +2,8 @@ This part is used to print a tower, printed with a different temperature setting
 
 [PLA+ TempTower 230- 200°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA+.stl)
 
+[SCAD Model PLA+ TempTower 230- 200°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA+.scad)
+
 ![PLA+ TempTower 230- 200°C](https://github.com/5axes/Calibration-Shapes/blob/master/images/TempTowerPLA+.jpg)
 
 
