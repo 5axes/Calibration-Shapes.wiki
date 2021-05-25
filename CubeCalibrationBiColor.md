@@ -23,7 +23,7 @@ Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommon
 
 **Printing Time = 37mn**
 
-##Instructions
+# Instructions
 
 The plugin should normaly associate to the exterior cube the Extruder 0 and for the interior Extrudor 1 if the current machine is a Multi-Extruder machine configuration.
 
