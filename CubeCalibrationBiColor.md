@@ -30,3 +30,5 @@ The plugin should normaly associate to the exterior cube the Extruder 0 and for 
 First step associate the right extruder to the right "Cube". Then to be sure to get the inner cube in the right position, **Merge** both element ( Select the elements and use the shortcut Ctrl+Alt+G)
 
 ![Both element merged](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/CubeCalibrationBiColorMerged.jpg)
+
+![Slicing result in Cura with Bi-Color mode](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/CubeCalibrationBiColorResult.jpg)
