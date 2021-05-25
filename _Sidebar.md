@@ -21,5 +21,5 @@
 ### [MultiCube Test](https://github.com/5axes/Calibration-Shapes/wiki/MultiCube)
 ### [Bed Level Calibration](https://github.com/5axes/Calibration-Shapes/wiki/ParametricBedLevel)
 ### [Cube bi-color](https://github.com/5axes/Calibration-Shapes/wiki/CubeBiColor)
-### [Cube bi-color](https://github.com/5axes/Calibration-Shapes/wiki/CubeCalibrationBiColor)
+### [Cube calibration bi-color](https://github.com/5axes/Calibration-Shapes/wiki/CubeCalibrationBiColor)
 ### [Extruder Offset Calibration](https://github.com/5axes/Calibration-Shapes/wiki/ExtruderOffsetCalibration)
