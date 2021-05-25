@@ -19,7 +19,7 @@ Settings in the script for a Layer Height : 0.16 (Initial Layer Height : 0.2)
 
 ### Note
 
-After the use of the Postprocessing Script, don't forget to remove it for your next project !
+**After the use of the Postprocessing Script, don't forget to remove it for your next project !**
 
 ## Printing Conditions
      - Nozzle Size : 0.4
