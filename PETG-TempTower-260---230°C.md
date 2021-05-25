@@ -35,6 +35,7 @@ After the use of the Postprocessing Script, don't forget to remove it for your n
 
 **Printing Time = 1h30mn**
 
+**Note** : Take care that the option *Use adaptive layers* is not active in your profile !
 
 ## Results
 The goal is to choose the highest temperature possible that doesn't produce artifacts.
