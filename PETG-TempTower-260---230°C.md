@@ -32,6 +32,7 @@ After the use of the Postprocessing Script, don't forget to remove it for your n
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
      - Enable Bridge Settings : True
+     - Use adaptive layers : False
 
 **Printing Time = 1h30mn**
 
