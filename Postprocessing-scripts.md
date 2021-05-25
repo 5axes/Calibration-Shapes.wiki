@@ -70,5 +70,5 @@ Two options :
 
 # Note
 
-***!!! After the use of the Postprocessing script, don't forget to remove it for your next project !!!***
+***!!! After the use of the Post Processing script, don't forget to remove it for your next project !!!***
 
