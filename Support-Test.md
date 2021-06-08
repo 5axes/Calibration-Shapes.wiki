@@ -1,6 +1,7 @@
-1. Sample part to test support structures.
-
 **Author** : [dotdash32](https://github.com/dotdash32)
+
+Sample part to test support structures.
+
 
 This part is designed to allow simple testing of support structures. It has four arms, which each test a different aspect of the support structure. It is designed to help dial in support settings to save to your profile.
 
