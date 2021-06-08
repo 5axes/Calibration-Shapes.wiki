@@ -14,10 +14,11 @@ All tests are pushed away from the central support tower, and are dropped below 
 
 - Floating Sphere
 
-- A hemisphere to test supports on complex curved surfaces.
+> - A hemisphere to test supports on complex curved surfaces.
+
 - Floating Cube
 
-- A cuboid to test supports on larger flat surfaces.
+> - A cuboid to test supports on larger flat surfaces.
 
 ### Support Placements
 Two arms have a small platform below them. This aids in bed adhesion, but also allows testing of support on top of the model.
@@ -28,10 +29,9 @@ Two arms have a small platform below them. This aids in bed adhesion, but also a
 
 - Everywhere
 
-- Two arms with an enlarged shadow of below them. Support material must either come in from the sides (tree), or be built on top of the existing model. This aims to test how well the support works on top of the model, both adhesion and removal.
-
-- Underneath the cube, there is a flat section. This tests support between two flat surfaces, which is the easiest to clean up.
-- Underneath the sphere is another sphere, a complex surface above and below.
+> - Two arms with an enlarged shadow of below them. Support material must either come in from the sides (tree), or be built on top of the existing model. This aims to test how well the support works on top of the model, both adhesion and removal.
+> - Underneath the cube, there is a flat section. This tests support between two flat surfaces, which is the easiest to clean up.
+> - Underneath the sphere is another sphere, a complex surface above and below.
 
 Overall, the supports go in increasing difficulty:
 
