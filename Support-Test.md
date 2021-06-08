@@ -1,4 +1,4 @@
-Sample part to test support structures.
+1. Sample part to test support structures.
 
 **Author** : [dotdash32](https://github.com/dotdash32)
 
@@ -24,14 +24,12 @@ All tests are pushed away from the central support tower, and are dropped below 
 Two arms have a small platform below them. This aids in bed adhesion, but also allows testing of support on top of the model.
 
 - Touching Buildplate
-
-* - Two arms that have nothing below them, support material is built from the bed directly up to the structure.
+   - Two arms that have nothing below them, support material is built from the bed directly up to the structure.
 
 - Everywhere
-
-> - Two arms with an enlarged shadow of below them. Support material must either come in from the sides (tree), or be built on top of the existing model. This aims to test how well the support works on top of the model, both adhesion and removal.
-> - Underneath the cube, there is a flat section. This tests support between two flat surfaces, which is the easiest to clean up.
-> - Underneath the sphere is another sphere, a complex surface above and below.
+  - Two arms with an enlarged shadow of below them. Support material must either come in from the sides (tree), or be built on top of the existing model. This aims to test how well the support works on top of the model, both adhesion and removal.
+  - Underneath the cube, there is a flat section. This tests support between two flat surfaces, which is the easiest to clean up.
+  - Underneath the sphere is another sphere, a complex surface above and below.
 
 Overall, the supports go in increasing difficulty:
 
