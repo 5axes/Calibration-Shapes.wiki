@@ -54,6 +54,8 @@ From Klipper:
 
 Use a high speed (eg, 100mm/s), zero infill, and a coarse layer height (the layer height should be around 75% of the nozzle diameter). Make sure any “dynamic acceleration control” is disabled in the slicer.
 
+All speeds (except the first layer) should be set to the same value. It is important that <code>outer_wall_speed</code> be set high, since the default Cura settings slow it down. If you don't speed this up, the test won't work properly.
+
 What's worked (personally)
 
  - Nozzle Size : 0.4
@@ -66,4 +68,4 @@ What's worked (personally)
  - Infill Density : 0%
  - Print Speed : 100mm/s
 
-**Printing Time = 1h 54mn**
+**Printing Time = 1h 30mn**
