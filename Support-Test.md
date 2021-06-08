@@ -8,7 +8,8 @@ This part is designed to allow simple testing of support structures. It has four
 
 ![Support Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/SupportTest_SCAP.jpg)
 
-**Geometries
+### Geometries
+
 All tests are pushed away from the central support tower, and are dropped below the roof. This means that without support, the print will fail. Since the parts start printing in mid-air, bridging abilities will not affect part quality.
 
 Floating Sphere
@@ -30,13 +31,41 @@ Underneath the cube, there is a flat section. This tests support between two fla
 Underneath the sphere is another sphere, a complex surface above and below.
 Overall, the supports go in increasing difficulty:
 
-Support Attachment	Supported Model
-1	Buildplate Based	Flat Bottom
-2	Buildplate Based	Curved Bottom
-3	Flat Top	Flat Bottom
-4	Curved Top	Curved Bottom
+<table role="table">
+<thead>
+<tr>
+<th></th>
+<th>Support Attachment</th>
+<th>Supported Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Buildplate Based</td>
+<td>Flat Bottom</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Buildplate Based</td>
+<td>Curved Bottom</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Flat Top</td>
+<td>Flat Bottom</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Curved Top</td>
+<td>Curved Bottom</td>
+</tr>
+</tbody>
+</table>
 
-**Printing Conditions
+
+### Printing Conditions
+
 
 ![Cura image](https://github.com/5axes/Calibration-Shapes/blob/master/images/SupportTest_Cura.jpg)
 
