@@ -25,7 +25,7 @@ Two arms have a small platform below them. This aids in bed adhesion, but also a
 
 - Touching Buildplate
 
-- Two arms that have nothing below them, support material is built from the bed directly up to the structure.
+* - Two arms that have nothing below them, support material is built from the bed directly up to the structure.
 
 - Everywhere
 
