@@ -50,7 +50,7 @@ Several postprocessing Scripts are included into the plugin to help the user to 
 These scripts can be copied into the scripts directory via the function **Copy Scripts**. 
 **After you have copied these scripts, you must restart Cura to see the scripts in the postprocessing scripts list.**
 
-**Note :** Since Cura 4.9 don't need to use this function anymore. Have been remove from the menu.
+**Note :** Since Cura 4.9 don't need to copy the scripts in the scripts directory anymore. This function have been removed from the menu. 
 
 
 Standard test part
