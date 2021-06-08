@@ -25,9 +25,9 @@ After the use of the Postprocessing Script, don't forget to remove it for your n
      - Initial Layer Height : 0.2
      - Line Width : 0.4
      - Wall Line Count : 2
-     - Top Thickness : 0 mm
+     - **Top Thickness : 0 mm**
      - Bottom Thickness : 0.8 mm
-     - Infill Density : 0%
+     - **Infill Density : 0%**
 
 
 **Printing Time = 1h**
