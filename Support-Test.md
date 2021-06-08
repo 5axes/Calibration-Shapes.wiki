@@ -13,12 +13,10 @@ This part is designed to allow simple testing of support structures. It has four
 All tests are pushed away from the central support tower, and are dropped below the roof. This means that without support, the print will fail. Since the parts start printing in mid-air, bridging abilities will not affect part quality.
 
 - Floating Sphere
-
-> - A hemisphere to test supports on complex curved surfaces.
+ - A hemisphere to test supports on complex curved surfaces.
 
 - Floating Cube
-
-> - A cuboid to test supports on larger flat surfaces.
+ - A cuboid to test supports on larger flat surfaces.
 
 ### Support Placements
 Two arms have a small platform below them. This aids in bed adhesion, but also allows testing of support on top of the model.
