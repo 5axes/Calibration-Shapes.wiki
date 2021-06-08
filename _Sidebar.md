@@ -17,6 +17,7 @@
 ### [Overhang Test](https://github.com/5axes/Calibration-Shapes/wiki/Overhang-Test)
 ### [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/wiki/Thin-Wall-Test)
 ### [Tolerance Test](https://github.com/5axes/Calibration-Shapes/wiki/Tolerance)
+### [Support Test](https://github.com/5axes/Calibration-Shapes/wiki/Support-Test)
 ### [Hole Test](https://github.com/5axes/Calibration-Shapes/wiki/Hole-Test)
 ### [MultiCube Test](https://github.com/5axes/Calibration-Shapes/wiki/MultiCube)
 ### [Bed Level Calibration](https://github.com/5axes/Calibration-Shapes/wiki/ParametricBedLevel)
