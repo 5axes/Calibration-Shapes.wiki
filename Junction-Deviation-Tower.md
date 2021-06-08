@@ -1,4 +1,4 @@
-Sample part and Postprocessing script used to calibrate the [Junction Deviation Marlin(]https://marlinfw.org/docs/gcode/M205.html) Option.
+Sample part and Postprocessing script used to calibrate the [Junction Deviation Marlin](https://marlinfw.org/docs/gcode/M205.html) Option.
 
 [Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/JunctionDeviationTower.stl)
 
