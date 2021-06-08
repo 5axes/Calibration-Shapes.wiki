@@ -1,14 +1,14 @@
-Sample part to test support structures
+Sample part to test support structures.
 
-Author : dotdash32
+**Author** : [dotdash32](https://github.com/dotdash32)
 
 This part is designed to allow simple testing of support structures. It has four arms, which each test a different aspect of the support structure. It is designed to help dial in support settings to save to your profile.
 
-Support Test part
+[Support Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/SupportTest.stl)
 
-SCAD model
+![Support Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/SupportTest_SCAP.jpg)
 
-Geometries
+**Geometries
 All tests are pushed away from the central support tower, and are dropped below the roof. This means that without support, the print will fail. Since the parts start printing in mid-air, bridging abilities will not affect part quality.
 
 Floating Sphere
@@ -35,8 +35,10 @@ Support Attachment	Supported Model
 2	Buildplate Based	Curved Bottom
 3	Flat Top	Flat Bottom
 4	Curved Top	Curved Bottom
-Printing Conditions
-Cura image
+
+**Printing Conditions
+
+![Cura image](https://github.com/5axes/Calibration-Shapes/blob/master/images/SupportTest_Cura.jpg)
 
  - Nozzle Size : 0.4
  - Layer Height : 0.2
@@ -51,6 +53,6 @@ Beyond enable support, you must figure out what support settings work best for y
 
 This test is explicitly designed for Normal support structure, but will work for Tree supports to an extent. Tree Supports need to have a very shallow angle in order for them to test Everywhere placement. Tree placement is also slightly harder to predict, so the shadows would need to be much larger to always be on top of the model, and the support is less likely to be isolated between each test section.
 
-Printing Time = 1 hr 0 min (single extruder)
+**Printing Time = 1 hr 0 min** (single extruder)
 
-Printing Time = 40 min (dual extruder, does not include toolchanges)
+**Printing Time = 40 min** (dual extruder, does not include toolchanges)
