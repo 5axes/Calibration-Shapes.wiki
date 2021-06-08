@@ -68,7 +68,7 @@ Overall, the supports go in increasing difficulty:
 ### Printing Conditions
 
 
-![Cura image](https://github.com/5axes/Calibration-Shapes/blob/master/images/SupportTest_Cura.jpg)
+![Cura image](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/SupportTest_Cura.jpg)
 
 	- Nozzle Size : 0.4
 	- Layer Height : 0.2
