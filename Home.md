@@ -25,6 +25,7 @@ You can also load standard test  / calibration  part :
 - [Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/FlowTest.stl)
 - [Hole Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/HoleTest.stl)
 - [Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Tolerance.stl)
+- [Support Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/SupportTest.stl)
 - [MultiCube Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/MultiCube.stl)
 
 Bed Level : For this part the initial design is scaled to the bed size
