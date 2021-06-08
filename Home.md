@@ -19,6 +19,7 @@ You can also load standard test  / calibration  part :
 - [Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/JunctionDeviationTower.stl)
 - [Pressure Advance Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/PressureAdvTower.stl)
 - [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/blob/master/models/BridgeTest.stl)
+- [Support test](https://github.com/5axes/Calibration-Shapes/blob/master/models/SupportTest.stl)
 - [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/ThinWall.stl)
 - [Overhang Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Overhang.stl)
 - [Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/FlowTest.stl)
