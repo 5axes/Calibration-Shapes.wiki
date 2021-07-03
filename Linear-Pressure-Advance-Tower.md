@@ -59,13 +59,19 @@ All speeds (except the first layer) should be set to the same value. It is impor
 What's worked (personally)
 
  - Nozzle Size : 0.4
- - Layer Height : 0.2
+ - Layer Height : 0.3
  - Initial Layer Height : 0.2
  - Line Width : 0.4
  - Wall Line Count : 2
  - Top Thickness : 0.8 mm
  - Bottom Thickness : 0.8 mm
  - Infill Density : 0%
- - Print Speed : 100mm/s
+ - Print Speed : 100 mm/s
+   - Outer Wall Speed: 100 mm/s
+   - Inner Wall Speed: 100 mm/s
+ - Initial Layer Speed: (leave it as your profile defaults)
+ - Acceleration Control: **Disabled**
+ - Jerk Control: **Disabled**
+ - Coasting: **Disabled**
 
 **Printing Time = 1h 30mn**
