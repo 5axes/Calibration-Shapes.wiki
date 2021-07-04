@@ -59,7 +59,7 @@ All speeds (except the first layer) should be set to the same value. It is impor
 What's worked (personally)
 
  - Nozzle Size : 0.4
- - Layer Height : 0.3
+ - Layer Height : 0.2
  - Initial Layer Height : 0.2
  - Line Width : 0.4
  - Wall Line Count : 2
