@@ -58,8 +58,8 @@ Settings in the script for a Layer Height : 0.2
 After the use of the Postprocessing Script, **don't forget to remove it for your next project !**
 
 ## Printing Conditions
-     - **Enable Retractions : True**
-     - Retraction distance : **! Must be different from 0**
+     - Enable Retractions : True
+     - Retraction distance : ! Must be different from 0
      - Nozzle Size : 0.4
      - Layer Height : 0.2
      - Initial Layer Height : 0.2
