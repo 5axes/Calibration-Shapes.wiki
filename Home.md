@@ -9,10 +9,7 @@ Calibration part
 
 You can also load standard test  / calibration  part :
 
-|    Wiki Page    |   Stl Model  |
-|-----------------|*------------*|
-| - [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ) | [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/blob/master/models/CalibrationCube.stl) |
-
+- [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/blob/master/models/CalibrationCube.stl)
 - [PLA  TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA.stl)
 - [PLA  TempTower 220 - 190°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA190°C.stl)
 - [PLA+ TempTower 230 - 200°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA+.stl)
