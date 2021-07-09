@@ -43,45 +43,6 @@ Multi-Extruder Calibration part
 - [Calibration Cube bi-color](https://github.com/5axes/Calibration-Shapes/wiki/CubeCalibrationBiColor)
 - [Extruder Offset Calibration](https://github.com/5axes/Calibration-Shapes/wiki/ExtruderOffsetCalibration)
 
-All the parts have been designed via OpenSCAD. OpenSCAD can be downloaded [here](http://www.openscad.org/downloads.html)
-
-
-![menu Extensions Calibration Shapes](https://github.com/5axes/Calibration-Shapes/blob/master/images/menu.jpg)
-
-Calibration part
---
-
-You can also load standard test  / calibration  part :
-
-- [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/blob/master/models/CalibrationCube.stl)
-- [PLA  TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA.stl)
-- [PLA  TempTower 220 - 190°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA190°C.stl)
-- [PLA+ TempTower 230 - 200°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA+.stl)
-- [ABS  TempTower 250 - 210°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerABS.stl)
-- [PETG TempTower 260 - 230°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPETG.stl)
-- [Retract Test part](https://github.com/5axes/Calibration-Shapes/blob/master/models/RetractTest.stl)
-- [Retract Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/RetractTower.stl)
-- [Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/JunctionDeviationTower.stl)
-- [Pressure Advance Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/PressureAdvTower.stl)
-- [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/blob/master/models/BridgeTest.stl)
-- [Support test](https://github.com/5axes/Calibration-Shapes/blob/master/models/SupportTest.stl)
-- [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/ThinWall.stl)
-- [Overhang Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Overhang.stl)
-- [Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/FlowTest.stl)
-- [Hole Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/HoleTest.stl)
-- [Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Tolerance.stl)
-- [Support Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/SupportTest.stl)
-- [MultiCube Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/MultiCube.stl)
-
-Bed Level : For this part the initial design is scaled to the bed size
-
-- [Bed Level Calibration](https://github.com/5axes/Calibration-Shapes/blob/master/models/ParametricBedLevel.stl)
-
-Multi-Extruder Calibration part
-
-- Cube bi-color
-- Cube calibration bi-color
-- Extruder Offset Calibration
 
 All the parts have been designed via OpenSCAD. OpenSCAD can be downloaded [here](http://www.openscad.org/downloads.html)
 
