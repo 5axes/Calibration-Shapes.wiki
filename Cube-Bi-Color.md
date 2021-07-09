@@ -1,4 +1,4 @@
-[Cube Bi-Color Red](https://github.com/5axes/Calibration-Shapes/blob/master/models/CubeBiColorRed.stl)
+STL model parts : [Cube Bi-Color Red](https://github.com/5axes/Calibration-Shapes/blob/master/models/CubeBiColorRed.stl)  & 
 [Cube Bi-Color White](https://github.com/5axes/Calibration-Shapes/blob/master/models/CubeBiColorWhite.stl)
 
 This model allow you to print a calibration cube in Bi-Color Mode 
