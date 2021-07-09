@@ -37,6 +37,7 @@ Bed Level : For this part the initial design is scaled to the bed size
 |:-------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------:|
 | [Parametric Bed Level Calibration](https://github.com/5axes/Calibration-Shapes/wiki/ParametricBedLevel) | [Bed Level Calibration](https://github.com/5axes/Calibration-Shapes/blob/master/models/ParametricBedLevel.stl) |
 
+
 Multi-Extruder Calibration part
 
 - [Cube bi-color](https://github.com/5axes/Calibration-Shapes/wiki/Cube-Bi-Color)
@@ -46,8 +47,7 @@ Multi-Extruder Calibration part
 
 All the parts have been designed via OpenSCAD. OpenSCAD can be downloaded [here](http://www.openscad.org/downloads.html)
 
-Postprocessing Scripts
---
+## Postprocessing Scripts
 
 Several postprocessing Scripts are included into the plugin to help the user to generate automaticaly the differents Towers.
 
@@ -61,16 +61,15 @@ These scripts can be copied into the scripts directory via the function **Copy S
 **Note :** Since Cura 4.9 don't need to copy the scripts in the scripts directory anymore. This function have been removed from the menu. 
 
 
-Standard test part
---
+### Standard test part
+
 
 - A cube
 - A cylinder
 - A tube
 
 
-Define default size
---
+#### Define default size
 
 The function **Define default size** gives you the possibility to change the default size for the standard primitives (cube/cylinder/tube).
 
@@ -78,8 +77,7 @@ The function **Define default size** gives you the possibility to change the def
 
 Using [Trimesh](https://github.com/mikedh/trimesh) function for simple shapes [creation](https://github.com/mikedh/trimesh/blob/master/trimesh/creation.py).
 
-Help
---
+## Help
 
 This function should normaly redirect you on this Wiki.
 
