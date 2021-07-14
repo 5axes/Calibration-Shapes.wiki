@@ -13,6 +13,11 @@ Two results in Cura.
 [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/ThinWall.stl)
 
 
+[SCAD Thin Wall Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/ThinWall.scad)
+
+
+
+
 ![Thin Wall Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/ThinWall.jpg)
 
 
