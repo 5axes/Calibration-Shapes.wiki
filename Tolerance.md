@@ -2,6 +2,11 @@ Test part to analyse the best offset to use in the conception of your parts.
 
 [Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Tolerance.stl)
 
+
+[SCAD Tolerance Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/Tolerance.scad)
+
+
+
 ![Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/Tolerance.jpg)
 
 Pin diameter = 8 mm
