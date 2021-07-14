@@ -3,6 +3,10 @@ The initial part Size ( 100x100 ) is scaled to the current bed level size. This 
 
 [Parametric Bed Level test](https://github.com/5axes/Calibration-Shapes/blob/master/models/ParametricBedLevel.stl)
 
+[OpenScad Parametric Bed Level Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/ParametricBedLevel.scad)
+
+
+
 ![Parametric Bed Level test](https://github.com/5axes/Calibration-Shapes/blob/master/images/ParametricBedLevel.jpg)
 
 
