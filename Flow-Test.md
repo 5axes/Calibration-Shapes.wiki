@@ -4,6 +4,10 @@ This issue can be mitigated by changing the global Flow rate or specifically the
 
 [Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/FlowTest.stl)
 
+
+[SCAD Flow Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/FlowTest.scad)
+
+
 ![Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/FlowTest.jpg)
 
 ### Printing Conditions
