@@ -2,6 +2,9 @@ Sample part and Postprocessing script used to calibrate the [Junction Deviation 
 
 [Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/JunctionDeviationTower.stl)
 
+[SCAD Junction Deviation Tower Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/JunctionDeviationTower.scad)
+
+
 ![Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/images/JunctionDeviationTower.jpg)
 ![Junction Deviation Tower Cura](https://github.com/5axes/Calibration-Shapes/blob/master/images/JunctionDeviationTowerCura.jpg)
 
