@@ -7,6 +7,10 @@ This part is designed to allow simple testing of support structures. It has four
 
 [Support Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/SupportTest.stl)
 
+
+[SCAD Support  Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/SupportTest.scad)
+
+
 ![Support Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/SupportTest_SCAP.jpg)
 
 ### Geometries
