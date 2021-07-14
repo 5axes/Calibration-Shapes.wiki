@@ -2,6 +2,9 @@ Test part to analyse the best hole offset to use in the conception of your parts
 
 [Hole Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/HoleTest.stl)
 
+[OpenScad Hole Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/HoleTest.scad)
+
+
 ![Hole Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/HoleTest.jpg)
 
 Licence for the Hole Test: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode), magramo [https://www.thingiverse.com/thing:2380801](https://www.thingiverse.com/thing:2380801)
