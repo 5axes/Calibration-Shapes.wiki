@@ -15,7 +15,7 @@ Then you can tune the rectract distance.
 Associated Postprocessing Script
 --
 
-[RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/RetractTower.py)
+[RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/RetractTower.py)
 
 Settings in the script for a Layer Height : 0.2
 
