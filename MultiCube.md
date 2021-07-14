@@ -2,6 +2,11 @@ Test part for multi measurement for calibration.
 
 [MultiCube Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/MultiCube.stl)
 
+
+[OpenScad MultiCube Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/MultiCube.scad)
+
+
+
 ![MultiCube Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/MultiCube.jpg)
 
 Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode), I don't know who have used for the first time this model as test part. One 'similar' and remixes object can be found on [thingiverse](https://www.thingiverse.com/thing:24238/remixes). But if the idea is the same, it's not exactly the same design and in this case no geometry have been added to test bridging conditions.
