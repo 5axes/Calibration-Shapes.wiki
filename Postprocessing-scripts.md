@@ -29,7 +29,7 @@ You can use the Fan Speed with a temptower. It's mainly used with PETG, with PLA
 
 ![Fan Option on PETG Tower](https://github.com/5axes/Calibration-Shapes/blob/master/images/FanTower+PETG.png)
 
-In some case you would try to analyse the difference between 3 different temperature and 3 Fan speed.
+In some case you would try to analyse the difference between 3 different temperatures and 3 Fan speeds.
 
 ![Activate Fan Option](https://github.com/5axes/Calibration-Shapes/blob/master/images/ActivateFanTower.png)
 
