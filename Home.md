@@ -21,7 +21,7 @@ You can also load standard test  / calibration  part :
 | [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/wiki/Bridge-Spiral-test)          | [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/blob/master/models/BridgeTest.stl) |
 | [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/wiki/Thin-Wall-Test)          | [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/ThinWall.stl) |
 | [Overhang Test](https://github.com/5axes/Calibration-Shapes/wiki/Overhang-Test)          | [Overhang Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Overhang.stl) |
-| [FlowTower Test](https://github.com/5axes/Calibration-Shapes/wiki/FlowTower-Test)          | [Flow Test](./models/Flow-tower-04x02.stl) |
+| [FlowTower Test](https://github.com/5axes/Calibration-Shapes/wiki/FlowTower-Test)          | [Flow Tower Test](./models/Flow-tower-04x02.stl) |
 | [Flow Test](https://github.com/5axes/Calibration-Shapes/wiki/Flow-Test)          | [Flow Test](./models/FlowTest.stl) |
 | [Hole Test](https://github.com/5axes/Calibration-Shapes/wiki/Hole-Test)          | [Hole Test](./models/HoleTest.stl) |
 | [Linear/Pressure Advance Tower](https://github.com/5axes/Calibration-Shapes/wiki/Linear-Pressure-Advance-Tower)          | [Linear/Pressure Adv Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/PressureAdvTower.stl) |
