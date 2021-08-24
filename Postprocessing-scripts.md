@@ -77,7 +77,7 @@ Description:  postprocessing-script to easily create a Flow Tower
 - FlowTower from 110% to 90% 
     - Using Flow Varation   :  [Flow Varation](https://marlinfw.org/docs/gcode/M221.html) (M221 S) 
 
-![FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/flow-tower.jpg)
+![FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/flowtower.jpg)
 
 # Note
 
