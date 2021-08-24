@@ -35,6 +35,7 @@ After the use of the Postprocessing Script, **don't forget to remove it for your
      - Use adaptative layers : False
      - Support : None
      - Print Thin Walls : True
+     - Z Hop When Retracted : True
 
 
 **Printing Time = 2h55mn**
