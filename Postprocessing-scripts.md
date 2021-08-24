@@ -3,6 +3,7 @@ Several postprocessing Scripts are included into the plugin to help the user to 
 - [RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/RetractTower.py)
 - [SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/SpeedTower.py)
 - [TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/TempFanTower.py)
+- [FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/FlowTower.py)
 
 These scripts can be copied into the scripts directory via the function **Copy Scripts**
 
@@ -67,6 +68,16 @@ Two options :
 
 ![RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/retract-tower.jpg)
 
+
+FlowTower.py
+-----
+
+Description:  postprocessing-script to easily create a Flow Tower
+ The default values are defined for this temptower model : [FlowTower Nozzle 0.4 / Layer height 0.2](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow-tower-04x02.stl)
+- FlowTower from 110% to 90% 
+    - Using Flow Varation   :  [Flow Varation](https://marlinfw.org/docs/gcode/M221.html) (M221 S) 
+
+![FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/flow-tower.jpg)
 
 # Note
 
