@@ -1,0 +1,55 @@
+This part is used to print a tower, printed with a different flow percentage setting for each floor. To help you to change these flow a postprocessing script is provided in this Plugin to easily define this tower.
+
+[FlowTower](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow-tower-04x02.stl)
+
+[SCAD Model FlowTower](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow-tower-04x02.scad)
+
+
+![Flow Tower](https://github.com/5axes/Calibration-Shapes/blob/master/images/flow_tower.jpg)
+
+
+Based on a design proposed by Alexander Sudarkin, freely adapted by 5@xes  2020. Licence for the TempTower : [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode), [https://www.thingiverse.com/thing:4179047](https://www.thingiverse.com/thing:4179047)
+
+
+Associated Postprocessing Script
+--
+
+[FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/FlowTower.py)
+
+Settings in the script for a Layer Height : 0.2 (Initial Layer Height : 0.2)
+
+![Settings Script TempTower PLA](https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_FlowTower.jpg)
+
+### Note
+
+After the use of the Postprocessing Script, **don't forget to remove it for your next project !**
+
+## Printing Conditions
+     - Nozzle Size : 0.4
+     - Layer Height : 0.2
+     - Initial Layer Height : 0.2
+     - Line Width : 0.4
+     - Wall Line Count : 3
+     - Top/Bottom Thickness : 0.8 mm
+     - Enable Bridge Settings : True
+     - Use adaptative layers : False
+     - Support : None
+
+
+**Printing Time = 2h55mn**
+
+
+## Results
+The goal is to choose the right flow percentage.
+
+First, you have to analyse the tower. Each floor has the according percentage written on it.
+
+## Notes
+
+Check that the option **Use Adaptive Layer** is not active. Since the release 1.2.4 when a Tower Model is used, the plugin check if this parameter is not set. If the parameter is set to true then the value is changed and a message is displayed :
+
+![Message adaptive](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/message-adaptive.jpg)
+
+This model have been designed to be print with a 0.4 Nozzle. If you want to use the same model, with a bigger nozzle you can do it by activating the option "Remove all holes" in the Mesh fixe section. As many user are opening an issue for that, since the relase 1.2.5 this parameter is automaticaly activated for this model if your nozzle size is bigger than 0.4mm . In this case an error message is displayed in Cura :
+
+![Message ThinLayer](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/message-meshfix_union_all_remove_holes.jpg)
