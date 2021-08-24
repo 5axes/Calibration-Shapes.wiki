@@ -25,15 +25,16 @@ Settings in the script for a Layer Height : 0.2 (Initial Layer Height : 0.2)
 After the use of the Postprocessing Script, **don't forget to remove it for your next project !**
 
 ## Printing Conditions
-     - Nozzle Size : 0.4
-     - Layer Height : 0.2
-     - Initial Layer Height : 0.2
+     - **Nozzle Size : 0.4**
+     - **Layer Height : 0.2**
+     - **Initial Layer Height : 0.2**
      - Line Width : 0.4
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
      - Enable Bridge Settings : True
      - Use adaptative layers : False
      - Support : None
+     - Print Thin Walls : True
 
 
 **Printing Time = 2h55mn**
@@ -50,6 +51,6 @@ Check that the option **Use Adaptive Layer** is not active. Since the release 1.
 
 ![Message adaptive](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/message-adaptive.jpg)
 
-This model have been designed to be print with a 0.4 Nozzle. If you want to use the same model, with a bigger nozzle you can do it by activating the option "Remove all holes" in the Mesh fixe section. As many user are opening an issue for that, since the relase 1.2.5 this parameter is automaticaly activated for this model if your nozzle size is bigger than 0.4mm . In this case an error message is displayed in Cura :
+This model have been designed to be print with a 0.4 Nozzle. In order to be sure to print the support already integrated in the model the option **Print Thin Walls** must be **active**. To avoid any issue concerning this This parameter is automaticaly activated. To inform the user of this modification an error message is displayed in Cura :
 
-![Message ThinLayer](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/message-meshfix_union_all_remove_holes.jpg)
+![Message ThinLayer](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/message-fill_outline_gaps.jpg)
