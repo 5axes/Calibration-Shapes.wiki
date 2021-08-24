@@ -43,7 +43,7 @@ After the use of the Postprocessing Script, **don't forget to remove it for your
 ## Results
 The goal is to choose the right flow percentage.
 
-First, you have to analyse the tower. Each floor has the according percentage written on it.
+Print the test part. After printing test try to assemble the pins. Those that cannot be easily removed will show you that flow is the right one.
 
 ## Notes
 
