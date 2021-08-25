@@ -2,21 +2,21 @@ If your flow rate is well calibrated, your top and bottom layers should look gre
 
 This test will creates 11 parts with a specific Flow rates already associated with the part.
 
-[Flow Test 110%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow110.stl)
-[Flow Test 108%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow108.stl)
-[Flow Test 106%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow106.stl)
-[Flow Test 104%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow104.stl)
-[Flow Test 102%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow102.stl)
-[Flow Test 100%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow100.stl)
-[Flow Test 98%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow98.stl)
-[Flow Test 96%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow96.stl)
-[Flow Test 94%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow94.stl)
-[Flow Test 92%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow92.stl)
-[Flow Test 90%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow90.stl)
+- [Flow Test 110%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow110.stl)
+- [Flow Test 108%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow108.stl)
+- [Flow Test 106%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow106.stl)
+- [Flow Test 104%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow104.stl)
+- [Flow Test 102%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow102.stl)
+- [Flow Test 100%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow100.stl)
+- [Flow Test 98%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow98.stl)
+- [Flow Test 96%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow96.stl)
+- [Flow Test 94%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow94.stl)
+- [Flow Test 92%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow92.stl)
+- [Flow Test 90%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow90.stl)
 
 [SCAD Flow Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/FlowTest%.scad)
 
-![Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/FlowTest.jpg)
+![Multi Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/MultiFlowTest.jpg)
 
 ### Printing Conditions
      - Nozzle Size : 0.4
