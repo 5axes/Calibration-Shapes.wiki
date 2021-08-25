@@ -1,4 +1,4 @@
-If your flow rate is well calibrated, your top and bottom layers should look great. The small circle must be also visble
+With the right flow rate, your top and bottom layers should look great. The small circle must be also visible.
 
 This test will creates 11 parts with a specific Flow rates already associated with the part.
 
