@@ -25,9 +25,10 @@ Settings in the script for a Layer Height : 0.2 (Initial Layer Height : 0.2)
 After the use of the Postprocessing Script, **don't forget to remove it for your next project !**
 
 ## Printing Conditions
-     **- Nozzle Size : 0.4**
-     **- Layer Height : 0.2**
-     **- Initial Layer Height : 0.2**
+     - Nozzle Size : 0.4
+     - Layer Height : 0.2
+     - Initial Layer Height : 0.2
+     - Z Hop When Retracted : True
      - Line Width : 0.4
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
@@ -35,8 +36,8 @@ After the use of the Postprocessing Script, **don't forget to remove it for your
      - Use adaptative layers : False
      - Support : None
      - Print Thin Walls : True
-     - Z Hop When Retracted : True
-
+     
+Note : As a hight percentage of Flow can produce a friction between the nozzle and the part, it is recommended to use the option ***Z Hop When Retracted*** to avoid the risks of detachment of the parts during the printing of the tower.
 
 **Printing Time = 2h55mn**
 
