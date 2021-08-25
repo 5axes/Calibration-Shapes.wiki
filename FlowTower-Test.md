@@ -25,9 +25,9 @@ Settings in the script for a Layer Height : 0.2 (Initial Layer Height : 0.2)
 After the use of the Postprocessing Script, **don't forget to remove it for your next project !**
 
 ## Printing Conditions
-     - **Nozzle Size : 0.4**
-     - **Layer Height : 0.2**
-     - **Initial Layer Height : 0.2**
+     **- Nozzle Size : 0.4**
+     **- Layer Height : 0.2**
+     **- Initial Layer Height : 0.2**
      - Line Width : 0.4
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
