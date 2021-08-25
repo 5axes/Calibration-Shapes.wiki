@@ -44,7 +44,9 @@ After the use of the Postprocessing Script, **don't forget to remove it for your
 ## Results
 The goal is to choose the right flow percentage.
 
-Print the test part. After printing test try to assemble the pins. Those that cannot be easily removed will show you that flow is the right one.
+Print the test part. After printing remove every component one by one, remove the support test and try to plug the pin into every cube made at the same Flow percentage. Those that can be plug together will show you that flow is the right one.
+
+![Flow Tower Result](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/result_flow-tower.jpg)
 
 ## Notes
 
