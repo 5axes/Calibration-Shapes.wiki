@@ -36,5 +36,5 @@ Note: if it's the case, you should also adjust the flow, and maybe redo some cal
 If it doesn't scale, you can correct it by adjusting your ***Horizontal Expansion***.
 
 
-### Base Layer Heigh
+### Base Layer Height
 If your base layer is too low, then that will affect the first few layers of your print. by measuring the first level height you will be able to quantify the Z offset you must add to your bed leveling.
