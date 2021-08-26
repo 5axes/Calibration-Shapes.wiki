@@ -3,8 +3,7 @@
 
 [SCAD Model CalibrationCube](https://github.com/5axes/Calibration-Shapes/blob/master/models/CalibrationCube.scad)
 
-
-This model allow you to print a calibration cube (The name can be a source of error. More than a calibration, it's a control which is perform with this model.)  It's useful to see if your printer is accurate and calibrate some settings. 
+This is a standardized model designed to validate correctness (it does not automatically calibrate for you).  This model is focused on testing dimensional accuracy, infill/perimeter overlap settings, material flow, and ringing/ghosting.
 
 ![CalibrationCube](https://github.com/5axes/Calibration-Shapes/blob/master/images/CalibrationCube.jpg)
 
@@ -26,17 +25,22 @@ Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommon
 **Printing Time = 30mn**
 
 ### Dimensional accuracy
-Normaly, you have to print two cubes, with different sizes. If the dimensional inaccuracy scale with the size of the cubes, then it's the steps/mm of your steppers that needs some adjustments (note: if it's the case, you should also adjust the flow, and maybe redo some calibrations if the change is important). If it doesn't scale, you can correct it by adjusting your *Horizontal Expansion*.
+By printing two cubes with different sizes you will be able to diagnose dimensional inaccuracy.
+
+If the inaccuracy scales with the size of the cubes, the cause is steps/mm of your steppers. (note: you may also want to adjust the flow, and maybe redo some calibrations if the change is important).
+
+If it does not scale, you can correct it by adjusting your *Horizontal Expansion*.
 
 ### Infill/perimeter overlap
-This test is perform to see if the pattern of the infill can be seen on the perimeters. Try to reduce it as low as you can by changing *Wall Line count* and *Top/Bottom Thickness*. *Top/Bottom Thicknes*, can create artifacts if it's too low (Also knows as Pillowing). 
+Identify if the infill pattern can be seen on the perimeters. Adjust *Wall Line count* and *Top/Bottom Thickness*. *Top/Bottom Thickness*, can create artifacts if it's too low (also known as Pillowing). 
 
 ### Material Flow
-This test is about to see if a distance can be seen between Wall lines. If you don't have a good overlap of the lines , it's certainly a problem with your *Flow*. 
+Identify gaps/spacing between wall lines. There should be a good overlap. If not, look to adjust your *Flow* settings. 
 
 ### Ringing 
 Ringing (sometimes called "ghosting") is an effect where ripples appear on vertical surfaces, near small details on these surfaces. The ripples start occurring just after printing the small details. As the vibrations are caused by accelerating the print head, the improvements can be achived by reducing those accelerations.
 
 - Reducing the maximum printing speed reduces the duration of the accelerations.
 - Reducing the reduction of the acceleration speed directly reduces the acceleration and reduces the magnitude of the vibrations.
+- If *Enable Jerk Control* is on, consider reducing *Print Jerk*.
 
