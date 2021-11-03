@@ -70,6 +70,7 @@ These scripts can be copied into the scripts directory via the function **Copy S
 
 - A cube
 - A cylinder
+- A sphere
 - A tube
 
 
