@@ -34,7 +34,7 @@ Test part to analyse the Dimensional Accuracy of your print.
 
 ## Instructions
 
-Print the test part. By printing this part which is a stack of different diameters, you will be able to diagnose dimensional inaccuracy.
+Print the test part. By printing this part which is a stack of different diameters, you will be able to diagnose dimensional inaccuracy in every directions. Use a caliper to measure the dimensions of each cylinder and the height of each level.
 
 If the inaccuracy scales with the size of the diameters, the cause is steps/mm of your steppers. (note: you may also want to adjust the flow, and maybe redo some calibrations if the change is important).
 
