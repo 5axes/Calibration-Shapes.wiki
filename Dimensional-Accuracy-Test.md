@@ -34,4 +34,10 @@ Test part to analyse the Dimensional Accuracy of your print.
 
 ## Instructions
 
-Print the test part. After printing, test that the pins can be removed easily. Those that cannot be easily removed will show you how much tolerance to add to your assemblies. If you think these values are too large, you can use the **Horizontal Expansion** parameter to reduce the offset.  In this case we recommend you use the [Calibration Cube XYZ](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ) or [MultiCube](https://github.com/5axes/Calibration-Shapes/wiki//MultiCube) test piece to set this parameter.
+Print the test part. By printing this part which is a stack of different diameters, you will be able to diagnose dimensional inaccuracy.
+
+If the inaccuracy scales with the size of the diameters, the cause is steps/mm of your steppers. (note: you may also want to adjust the flow, and maybe redo some calibrations if the change is important).
+
+If it does not scale, you can correct it by adjusting your *Horizontal Expansion*.
+
+By measuring the height of the cylinders you can also control the accuracy of your Z-print.
