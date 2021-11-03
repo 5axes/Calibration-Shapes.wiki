@@ -25,11 +25,10 @@ Test part to analyse the Dimensional Accuracy of your print.
      - Line Width : 0.4
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
-     - Infill Density : 8%
-     - Fill Gaps Between Walls : Nowhere
+     - Infill Density : 8% (linear)
 
 
-**Printing Time = 1h ~ 1h15mn**
+**Printing Time = 20mn ~ 30mn**
 
 
 ## Instructions
