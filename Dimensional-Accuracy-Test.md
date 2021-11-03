@@ -23,12 +23,12 @@ Test part to analyse the Dimensional Accuracy of your print.
      - Layer Height : 0.2
      - Initial Layer Height : 0.2
      - Line Width : 0.4
-     - Wall Line Count : 3
+     - Wall Line Count : 2
      - Top/Bottom Thickness : 0.8 mm
      - Infill Density : 8% (linear)
 
 
-**Printing Time = 20mn ~ 30mn**
+**Printing Time = 30mn ~ 45mn**
 
 
 ## Instructions
