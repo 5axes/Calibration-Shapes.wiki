@@ -73,7 +73,7 @@ FlowTower.py
 -----
 
 Description:  postprocessing-script to easily create a Flow Tower
- The default values are defined for this temptower model : [FlowTower Nozzle 0.4 / Layer height 0.2](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow-tower-04x02.stl)
+ The default values are defined for this Flow Tower model : [FlowTower Nozzle 0.4 / Layer height 0.2](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow-tower-04x02.stl)
 - FlowTower from 110% to 90% 
     - Using Set Flow percentage :  [Flow percentage](https://marlinfw.org/docs/gcode/M221.html) (M221 S) 
 
