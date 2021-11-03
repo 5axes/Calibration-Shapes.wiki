@@ -39,4 +39,4 @@ If the inaccuracy scales with the size of the diameters, the cause is steps/mm o
 
 If it does not scale, you can correct it by adjusting your *Horizontal Expansion*.
 
-By measuring the height of the cylinders you can also control the accuracy of your Z-print.
+By measuring the height of the cylinders you can also control the accuracy of your steppers in Z.
