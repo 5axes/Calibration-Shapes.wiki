@@ -11,12 +11,12 @@ Test part to analyse the Dimensional Accuracy of your print.
 
 **Diameter**
 
-     - D = 25 mm h= 5 mm
-     - D = 20 mm h= 10 mm
-     - D = 15 mm h= 15 mm
-     - D = 10 mm h= 20 mm
-     - D =  5 mm h= 25 mm
-     - D =  2 mm h= 30 mm
+     - D = 30 mm h= 5 mm
+     - D = 25 mm h= 10 mm
+     - D = 20 mm h= 15 mm
+     - D = 15 mm h= 20 mm
+     - D = 10 mm h= 25 mm
+     - D =  5 mm h= 30 mm
 
 ### Printing Conditions
      - Nozzle Size : 0.4
