@@ -50,6 +50,8 @@ Print the test part. After printing remove every component one by one, remove th
 
 ![Flow Tower Result](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowTower/result003.jpg)
 
+The ability to disassemble the elements will also give you an idea of the correct flow rate setting to use. On the picture above we can see that the elements with a flow rate higher than 106% are difficult to detach. We can conclude that this setting will not be suitable for our prints.
+
 By trying to assemble the paired elements you will be able to evaluate for which flow rate you get the best setting.
 ![Flow Tower Result](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowTower/result001.jpg)
 
