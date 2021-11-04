@@ -41,13 +41,27 @@ Note : As a hight percentage of Flow can produce a friction between the nozzle a
 
 **Printing Time = 2h55mn**
 
+![Flow Tower Result](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowTower/result000.jpg)
 
 ## Results
 The goal is to choose the right flow percentage.
 
 Print the test part. After printing remove every component one by one, remove the support test and try to plug the pin into every cube made at the same Flow percentage. Those that can be plug together will show you that flow is the right one.
 
-![Flow Tower Result](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/result_flow-tower.jpg)
+![Flow Tower Result](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowTower/result003.jpg)
+
+By trying to assemble the paired elements you will be able to evaluate for which flow rate you get the best setting.
+![Flow Tower Result](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowTower/result001.jpg)
+
+You can also measure the thicknesses for the different pins and validate for which flow you get the right thickness (4mm)
+![Results table](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowTower/001.jpg)
+
+We can see on this graph that the most accurate value is obtained for a flow at 100%. The printer and the profile are therefore well adjusted.
+
+![Graphic](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowTower/002.png)
+
+
+
 
 ## Notes
 
