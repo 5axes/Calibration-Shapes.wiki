@@ -14,7 +14,7 @@ This test will creates 11 parts with a specific Flow rates already associated wi
 - [Flow Test 92%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow92.stl)
 - [Flow Test 90%](https://github.com/5axes/Calibration-Shapes/blob/master/models/Flow90.stl)
 
-[SCAD Flow Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/FlowTest%.scad)
+[SCAD Multi Flow Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/MultiFlowTest.scad)
 
 ![Multi Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/MultiFlowTest.jpg)
 
