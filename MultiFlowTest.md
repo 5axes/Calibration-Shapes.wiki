@@ -23,14 +23,13 @@ This test will creates 11 parts with a specific Flow rates already associated wi
      - Layer Height : 0.2
      - Initial Layer Height : 0.2
      - Line Width : 0.4
-     - Wall Line Count : 3
+     - Wall Line Count : 2
      - Top/Bottom Thickness : 0.8 mm
 
-
-**Printing Time = 26mn**
+**Printing Time = 45mn**
 
 ## Instructions
 
 Print the tests parts if you don't want to print every part you can remove the part with the flow rates you don't want. After the print is finished, check the quality of your top and bottom layers. Use the flow rate of best part for your print.
 
-Use the automatic reorder function to arrange every parts on the build plate.
+Use the automatic reorder function to arrange every parts on the build plate (CTRL+R).
