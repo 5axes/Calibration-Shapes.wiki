@@ -33,3 +33,10 @@ This test will creates 11 parts with a specific Flow rates already associated wi
 Print the tests parts if you don't want to print every part you can remove the part with the flow rates you don't want. After the print is finished, check the quality of your top and bottom layers. Use the flow rate of best part for your print.
 
 Use the automatic reorder function to arrange every parts on the build plate (CTRL+R).
+
+Print the test part and choose the flow with the best result :
+![Multi Flow Test Result](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/multiflow_global.jpg)
+
+On this test a flow at 92% looks like the best result :
+![Multi Flow Test detail](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/multiflow_detail.jpg)
+
