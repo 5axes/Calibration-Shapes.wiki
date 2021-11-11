@@ -37,6 +37,6 @@ Use the automatic reorder function to arrange every parts on the build plate (CT
 Print the test part and choose the flow with the best result :
 ![Multi Flow Test Result](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/multiflow_global.jpg)
 
-On this test a flow at 92% looks like the best result :
+On this test a flow at 90% looks like the best result :
 ![Multi Flow Test detail](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/multiflow_detail.jpg)
 
