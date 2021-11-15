@@ -17,12 +17,10 @@ Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommon
      - Layer Height : 0.2
      - Initial Layer Height : 0.2
      - Line Width : 0.4
-     - Wall Line Count : 3
+     - Wall Line Count : 2
      - Top/Bottom Thickness : 0.8 mm
-     - Infill Density : 8%
 
-
-**Printing Time = 30mn**
+**Printing Time = 20mn**
 
 ### Dimensional accuracy
 By printing the test part, you will be able to diagnose dimensional inaccuracy on the X and T axis of your printer.
