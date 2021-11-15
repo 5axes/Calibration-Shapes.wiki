@@ -10,6 +10,7 @@
 ### [PETG TempTower 260 230°C](https://github.com/5axes/Calibration-Shapes/wiki/PETG-TempTower-260---230°C)
 ### [Retract Tower](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Tower)
 ### [Retract Test part](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Test-part)
+### [XY Calibration Test part](https://github.com/5axes/Calibration-Shapes/wiki/XY-Calibration-Test-part)
 ### [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/wiki/Bridge-Spiral-test)
 ### [Linear Pressure Advance Tower](https://github.com/5axes/Calibration-Shapes/wiki/Linear-Pressure-Advance-Tower)
 ### [Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/wiki/Junction-Deviation-Tower)
