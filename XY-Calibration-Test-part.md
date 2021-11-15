@@ -9,6 +9,15 @@ This is a standardized model designed to validate correctness (it does not autom
 
 Default size of the test part is 150mmx150mm.
 
+[XY Calibration Part](https://github.com/5axes/Calibration-Shapes/blob/master/models/xy_calibration_limited.stl)
+
+
+[SCAD Model CalibrationCube](https://github.com/5axes/Calibration-Shapes/blob/master/models/xy_calibration_limited.scad)
+
+![XY Calibration Part](https://github.com/5axes/Calibration-Shapes/blob/master/images/xy_calibration_limited.png)
+
+Default size of the limited test part is 30mmx30mm.
+
 Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode)
 
 
