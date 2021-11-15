@@ -21,7 +21,7 @@ Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommon
      - Top/Bottom Thickness : 0.8 mm
      - Infill : 8%
 
-**Printing Time = 1h**
+**Printing Time = 1h30mn**
 
 ### Dimensional accuracy
 By printing the test part, you will be able to diagnose dimensional inaccuracy on the X and T axis of your printer.
