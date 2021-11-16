@@ -37,6 +37,7 @@ Fig 7 PrusaSlicer result
 In the case of PrusaSlicer the result is closer to what is announced in the software. But, in reality they are almost the same extrusions (0.44 under Cura) at 0.2 height.
 
 # Hauteur des couches : un paramètre important
+
 Donc comme vous avez pu le voir la notion de hauteur de couche rentre en compte dans le calcul de la largeur des cordons.  Dans PrusaSlicer par exemple en changeant la hauteur des couches l’interface du logiciel va vous indiquer le résultat sur la largeur des cordons et les épaisseurs minimales pour les parois fines.
  
  
@@ -71,18 +72,19 @@ Not convinced? let's do a little test using the Calibration Cube.
 Fig 13 Cube de calibration XYZ dans Cura
 
 Initially we will print a cubeXYZ with a 100% flow for comparison.
- 
+
+![CubeXYZ 100%](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image014.jpg)  
 Fig 14 CubeXYZ 100%
 
 We will then print a cube with a single contour and calibrate the flow with this result.
  
- 
-Fig 15 Width 0.44 to 100%.
+![Width 0.44 to 100%](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image015.svg) 
+*Fig 15 Width 0.44 to 100%.*
 
 Largeur mesurée sur une moyenne de 8 mesures = 0.44
 Largeur attendue = 0.4 
 
-![0.4/0.44=90%]()
+![0.4/0.44=90%](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image016.png)
 
 On obtient un débit à appliquer de 90% tient comme c’est bizarre ?
 Un nouveau cube avec 1 contour et cette fois à 90% de débit (Fig 16) Permet de valider la bonne prise en compte du réglage.
