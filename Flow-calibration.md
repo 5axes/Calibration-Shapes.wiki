@@ -83,8 +83,8 @@ With Cura it is the same thing. If you still do your test, but this time vary th
 # Consequence of the calibration 
 
 If you want to calibrate your flow rate on a cord width, you will have to reduce your cord width to the programmed 0.4 mm. As indicated it is likely that you will obtain :
-	1 cord => 90% flow
-	2 cords => 95% flow rate
+> 	1 cord => 90% flow
+> 	2 cords => 95% flow rate
  
 
 ![Flow rate at 90% on one cord](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image010.png) 
@@ -145,7 +145,8 @@ We will then print a cube with a single contour and calibrate the flow with this
 ![0.4/0.44=90%](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image016.png)
 
 
-We get a flow to apply of 90% holds as it is weird?
+We get a flow to apply of 90% !
+
 A new cube with 1 contour and this time at 90% flow (Fig 16).
 
 
