@@ -112,11 +112,15 @@ By calibrating your cord width to the theoretical width of Cura, the software wi
 *Fig 12 Connection between the cords after calibration on the theoretical width.*
 
 
-Not convinced? let's do a little test using the Calibration Cube. 
- 
-Fig 13 Cube de calibration XYZ dans Cura
+Not convinced? let's do a little test using the [Calibration Cube](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ). 
 
-Initially we will print a cubeXYZ with a 100% flow for comparison.
+
+![XYZ calibration cube in Cura](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image013.png)  
+
+*Fig 13 XYZ calibration cube in Cura*
+
+
+Initially we will print a [cubeXYZ](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ) with a 100% flow for comparison.
 
 ![CubeXYZ 100%](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image014.jpg) 
  
@@ -125,8 +129,10 @@ Initially we will print a cubeXYZ with a 100% flow for comparison.
 
 
 We will then print a cube with a single contour and calibrate the flow with this result.
+
  
 ![Width 0.44 to 100%](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image015.svg) 
+
 
 *Fig 15 Width 0.44 to 100%.*
 
@@ -142,18 +148,22 @@ We will then print a cube with a single contour and calibrate the flow with this
 We get a flow to apply of 90% holds as it is weird?
 A new cube with 1 contour and this time at 90% flow (Fig 16).
 
+
 ![Programming at 90% flow rate](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image016.png)
 
 ![Programming at 90% flow rate](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image016a.png) 
+
 
 *Fig 16 Programming at 90% flow rate*
 
 
 En largeur sur le cube nous obtenons effectivement une largeur de 0.4mm.
 
+
 ![Width at 0.4 mm](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image017.jpg) 
 
 *Fig 17 Width at 0.4 mm*
+
 
 The XYZ Cube is printed with the same parameters. 
 
