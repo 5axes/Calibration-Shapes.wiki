@@ -92,7 +92,9 @@ With Cura it is the same thing. If you still do your test, but this time vary th
 # Consequence of the calibration 
 
 If you want to calibrate your flow rate with just one line width, you will try by this methode to reduce your cord width to the programmed 0.4 mm. As indicated it is likely that you will obtain :
+
 > 	1 cord => 90% flow
+
 > 	2 cords => 95% flow rate
  
 
