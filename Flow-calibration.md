@@ -4,11 +4,10 @@ There are many tutorials on the web and on YouTube on the calibration of the flo
 
 Cura uses a rather simplistic modeling of the cord and considers its section as rectangular. There is no calculation of overlap between the beads. So let's take for example a classical size of width 0.4 and height 0.2. The slicer will place adjacent beads every 0.4 mm. As it is not possible to extrude a rectangular section but rather something rectangular with half discs or half ellipses on the sides (Fig 1), these half discs will merge between two beads.
 
-<center>
+
 ![Micrography of a cord](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image001.png)
 
-*Fig 1 Micrography of a cord* 
-</center>
+<center>*Fig 1 Micrography of a cord*</center>
 
 No problem so far. Where it gets more complicated is on the outer parts where we will actually have the half-disk. This one is not taken into account by Cura but we can have an estimation of its size.
 To obtain the calculation, we will consider that our rectangular section cord will turn into an oblong (this is obviously an approximation of reality where the height of extrusion, overlaps etc. will influence the exact shape of the cords). The yellow parts in the image below will "overflow" to form the blue parts (see image below).
