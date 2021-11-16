@@ -41,12 +41,18 @@ Because the flow calculation uses a more "accurate" notion of cord shape :
 
 
 In this case we can consider that the tutorial that tells you to use a single cord is correct because we already have the right information at the beginning. This is not the case with Cura.
-If you are not convinced you can do a simple test. Make the cube example nozzle 0.4, 1 contour layer thickness 0.2 and flow at 100% (preferably with your ESteps well set). And you should find a final width close to 0.44 mm
+
+
+If you are not convinced you can do a simple test. The test part can be generate with the calibration plugin by generating a sample cube :
+
+![Cube generation](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image017.png)
+
+The cube will be print with a 0.4 nozzle, with 1 contour, layer height 0.2 and flow at 100% (preferably with your ESteps well callibrated). And you should find a final wall width close to 0.44 mm.
 
 
 ![Result 100% Cura](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image006.jpg)
  
-*Fig 6 Result 100% Cura*
+*Fig 6 Result with flow 100% Cura*
 
 
 You can also download PrusaSlicer, another free software, and do the same test. In this case the default line width will be 0.45. 
