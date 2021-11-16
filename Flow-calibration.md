@@ -72,7 +72,8 @@ So as you have seen, the notion of layer height is taken into account in the cal
 
 With Cura it is the same thing. If you still do your test, but this time vary the height of the layers and without varying your flow rate, you should see a variation in the width obtained as a function of the height of the layers (Fig 9).
 
-![Experimental result bead width/layer height](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image009.png)  
+
+
 
 ![Experimental result bead width/layer height](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image009.svg)   
 
@@ -82,18 +83,18 @@ With Cura it is the same thing. If you still do your test, but this time vary th
 
 # Consequence of the calibration 
 
-If you want to calibrate your flow rate on a cord width, you will have to reduce your cord width to the programmed 0.4 mm. As indicated it is likely that you will obtain :
+If you want to calibrate your flow rate with just one line width, you will try by this methode to reduce your cord width to the programmed 0.4 mm. As indicated it is likely that you will obtain :
 > 	1 cord => 90% flow
 > 	2 cords => 95% flow rate
  
 
 ![Flow rate at 90% on one cord](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image010.png) 
 
-*Fig 10 Flow rate at 90% on one cord*
+*Fig 10 Flow rate at 90% with one line*
 
 
 
-For the width you will be good.  But what about the overlap of the contours? As we said Cura considers that the generated sections are perfect rectangles, the actual shape of the lines will naturally ensure the overlap and cohesion of the lines (Fig 11).
+For the width you will be good.  But what about the overlap of the contours ? As we said Cura considers that the generated sections are perfect rectangles, the actual shape of the lines will naturally ensure the overlap and cohesion of the lines (Fig 11).
 
  
 ![Connection between the cords.](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image011.svg)
@@ -103,16 +104,16 @@ For the width you will be good.  But what about the overlap of the contours? As 
 *Fig 11 Connection between the cords.*
 
 
-By calibrating your cord width to the theoretical width of Cura, the software will not change the line spacing, so you no longer get the connection between the cords (Fig 12). 
+By calibrating your line width to the theoretical width of Cura, the software will not change the line spacing, so you no longer get the connection between the cords (Fig 12). 
  
 ![Connection between the cords after calibration on the theoretical width](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image012.svg)
 
 ![Connection between the cords after calibration on the theoretical width](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image012b.svg)
  
-*Fig 12 Connection between the cords after calibration on the theoretical width.*
+*Fig 12 Connection between the lines after calibration on the theoretical width.*
 
 
-Not convinced? let's do a little test using the [Calibration Cube](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ). 
+Not convinced ? let's do a little test using the [Calibration Cube](https://github.com/5axes/Calibration-Shapes/wiki/Calibration-Cube-XYZ). 
 
 
 ![XYZ calibration cube in Cura](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image013.png)  
