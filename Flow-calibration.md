@@ -7,7 +7,7 @@ Cura uses a rather simplistic modeling of the cord and considers its section as 
 
 ![Micrography of a cord](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image001.png)
 
-<center>*Fig 1 Micrography of a cord*</center>
+<center>Fig 1 Micrography of a cord</center>
 
 No problem so far. Where it gets more complicated is on the outer parts where we will actually have the half-disk. This one is not taken into account by Cura but we can have an estimation of its size.
 To obtain the calculation, we will consider that our rectangular section cord will turn into an oblong (this is obviously an approximation of reality where the height of extrusion, overlaps etc. will influence the exact shape of the cords). The yellow parts in the image below will "overflow" to form the blue parts (see image below).
