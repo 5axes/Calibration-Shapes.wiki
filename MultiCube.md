@@ -1,5 +1,7 @@
 Test part for multi measurement for calibration.
 
+Obsolet since v1.6.0 (removed from the plugin menu)
+
 [MultiCube Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/MultiCube.stl)
 
 
