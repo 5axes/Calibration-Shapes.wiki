@@ -2,7 +2,7 @@ There are many tutorials on the web and on YouTube on the calibration of the flo
 
 # The Cura case
 
-Cura uses a rather simplistic modeling of the cord and considers its section as rectangular. There is no calculation of overlap between the beads. So let's take for example a classical size of width 0.4 and height 0.2. The slicer will place adjacent beads every 0.4 mm. As it is not possible to extrude a rectangular section but rather something rectangular with half discs or half ellipses on the sides (Fig 1), these half discs will merge between two beads.
+Cura uses a rather simplistic modeling of the cord and considers its section as rectangular. There is no calculation of overlap between the lines. So let's take for example a classical size of width 0.4 and height 0.2. The slicer will place adjacent lines every 0.4 mm. As it is not possible to extrude a rectangular section but rather something rectangular with half discs or half ellipses on the sides (Fig 1), these half discs will merge between two lines.
 
 
 ![Micrography of a cord](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image001.png)
@@ -16,7 +16,7 @@ To obtain the calculation, we will consider that our rectangular section cord wi
  
 *Fig 2 Theoretical/real cord*
 
-Let's skip the detail of the calculation, so the final thickness of a print should be pretty close to the following formula: **nxl+hx(1-π/4)**, with n the number of beads. So for a modeled layer of 0.4 (with l 0.4, h 0.2), we should expect a width at the end of the print of 0.44; for 0.8, 0.84. 
+Let's skip the detail of the calculation, so the final thickness of a print should be pretty close to the following formula: **nxl+hx(1-π/4)**, with n the number of lines. So for a modeled layer of 0.4 (with l 0.4, h 0.2), we should expect a width at the end of the print of 0.44; for 0.8, 0.84. 
 This is why the flow calibration tutorials are completely wrong. For example, when trying to reduce the cord width to 0.4 from the actual 0.44, using one cord will result in a 90% throughput, with two cords a 95% throughput. While there is no reason to be far from 100% if the calibration of the Esteps has been well done (another point of contention) and very rarely a reason to be at anything other than 100%.
  
 ![Formula for calculating cord widths](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image003.svg)
@@ -61,7 +61,7 @@ In the case of PrusaSlicer the result is closer to what is announced in the soft
 
 # Layer height: an important parameter
 
-So as you have seen, the notion of layer height is taken into account in the calculation of the width of the beads.  In PrusaSlicer, for example, by changing the height of the layers, the interface of the software will show you the result on the width of the beads and the minimum thicknesses for the thin walls.
+So as you have seen, the notion of layer height is taken into account in the calculation of the width of the lines.  In PrusaSlicer, for example, by changing the height of the layers, the interface of the software will show you the result on the width of the lines and the minimum thicknesses for the thin walls.
  
 ![Indication in PrusaSlicer](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image008.png)
 
@@ -93,7 +93,7 @@ If you want to calibrate your flow rate on a cord width, you will have to reduce
 
 
 
-For the width you will be good.  But what about the overlap of the contours? As we said Cura considers that the generated sections are perfect rectangles, the actual shape of the beads will naturally ensure the overlap and cohesion of the beads (Fig 11).
+For the width you will be good.  But what about the overlap of the contours? As we said Cura considers that the generated sections are perfect rectangles, the actual shape of the lines will naturally ensure the overlap and cohesion of the lines (Fig 11).
 
  
 ![Connection between the cords.](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image011.svg)
