@@ -148,6 +148,7 @@ We will then print a cube with a single contour and calibrate the flow with this
 
 
 > Width measured on an average of 8 measurements = 0.44
+
 > Expected width = 0.4 
 
 
