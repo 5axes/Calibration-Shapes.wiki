@@ -34,6 +34,6 @@ If the inaccuracy scales with the size of the test part, the cause is steps/mm o
 
 note: you may also want to adjust the flow or the xy expansion , and maybe redo some calibrations if the change is important. 
 
-
+![Dimmension controle](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/xy_calibration/001.jpg)
 
 
