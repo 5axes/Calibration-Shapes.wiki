@@ -16,8 +16,8 @@ To obtain the calculation, we will consider that our rectangular section cord wi
  
 *Fig 2 Theoretical/real cord*
 
-Let's skip the detail of the calculation, so the final thickness of a print should be pretty close to the following formula: **nxl+hx(1-π/4)**, with n the number of lines. So for a modeled layer of 0.4 (with l 0.4, h 0.2), we should expect a width at the end of the print of 0.44; for 0.8, 0.84. 
-This is why the flow calibration tutorials are completely wrong. For example, when trying to reduce the cord width to 0.4 from the actual 0.44, using one cord will result in a 90% throughput, with two cords a 95% throughput. While there is no reason to be far from 100% if the calibration of the Esteps has been well done (another point of contention) and very rarely a reason to be at anything other than 100%.
+Let's skip the detail of the calculation, so the final thickness of a print should be pretty close to the following formula: **w x l + h x (1-π/4)**, with n the number of lines. So for a modeled layer of 0.4 (with w 0.4, h 0.2), we should expect a width at the end of the print of 0.44; for 0.8, 0.84. 
+This is why the flow calibration tutorials are completely wrong. For example, when trying to reduce the cord width to 0.4 from the actual 0.44, using one cord will result to 90% the flow, with two cords a 95% flow. While there is no reason to be far from 100% if the calibration of the Esteps has been well done (another point of contention) and very rarely a reason to be at anything other than 100%.
  
 ![Formula for calculating cord widths](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image003.svg)
 
