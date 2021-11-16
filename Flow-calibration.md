@@ -56,7 +56,7 @@ The cube will be print with a 0.4 nozzle, with 1 contour, layer height 0.2 and f
 
 ![Result 100% Cura](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image006.jpg)
  
-*Fig 6 Result with flow 100% Cura*
+*Fig 6 Result with a 100% flow by Cura*
 
 
 You can also download PrusaSlicer, another free software, and do the same test. In this case the default line width will be 0.45. 
