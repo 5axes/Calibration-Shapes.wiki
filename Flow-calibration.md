@@ -34,9 +34,10 @@ The other Slicers use different methods, for example in the case of PrusaSlicer 
 Because the flow calculation uses a more "accurate" notion of cord shape :
 
 
-![Image PrusaSlicer or Slic3](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image005.jpg)
+![Image PrusaSlicer or Slic3](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image005.png)
  
 *Fig 5 Image PrusaSlicer or Slic3r*
+
 
 In this case we can consider that the tutorial that tells you to use a single cord is correct because we already have the right information at the beginning. This is not the case with Cura.
 If you are not convinced you can do a simple test. Make the cube example nozzle 0.4, 1 contour layer thickness 0.2 and flow at 100% (preferably with your ESteps well set). And you should find a final width close to 0.44 mm
@@ -46,12 +47,14 @@ If you are not convinced you can do a simple test. Make the cube example nozzle 
  
 *Fig 6 Result 100% Cura*
 
+
 You can also download PrusaSlicer, another free software, and do the same test. In this case the default line width will be 0.45. 
 
 
 ![PrusaSlicer result](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image007.jpg)
  
 *Fig 7 PrusaSlicer result*
+
 
 In the case of PrusaSlicer the result is closer to what is announced in the software. But, in reality they are almost the same extrusions (0.44 under Cura) at 0.2 height.
 
@@ -65,6 +68,7 @@ So as you have seen, the notion of layer height is taken into account in the cal
  
 *Fig 8 Indication in PrusaSlicer*
 
+
 With Cura it is the same thing. If you still do your test, but this time vary the height of the layers and without varying your flow rate, you should see a variation in the width obtained as a function of the height of the layers (Fig 9).
 
 ![Experimental result bead width/layer height](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image009.png)  
@@ -72,6 +76,7 @@ With Cura it is the same thing. If you still do your test, but this time vary th
 ![Experimental result bead width/layer height](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image009.svg)   
 
 *Fig 9 Experimental result bead width/layer height*
+
 
 
 # Consequence of the calibration 
@@ -86,6 +91,7 @@ If you want to calibrate your flow rate on a cord width, you will have to reduce
 *Fig 10 Flow rate at 90% on one cord*
 
 
+
 For the width you will be good.  But what about the overlap of the contours? As we said Cura considers that the generated sections are perfect rectangles, the actual shape of the beads will naturally ensure the overlap and cohesion of the beads (Fig 11).
 
  
@@ -95,6 +101,7 @@ For the width you will be good.  But what about the overlap of the contours? As 
  
 *Fig 11 Connection between the cords.*
 
+
 By calibrating your cord width to the theoretical width of Cura, the software will not change the line spacing, so you no longer get the connection between the cords (Fig 12). 
  
 ![Connection between the cords after calibration on the theoretical width](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image012.svg)
@@ -102,6 +109,7 @@ By calibrating your cord width to the theoretical width of Cura, the software wi
 ![Connection between the cords after calibration on the theoretical width](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image012b.svg)
  
 *Fig 12 Connection between the cords after calibration on the theoretical width.*
+
 
 Not convinced? let's do a little test using the Calibration Cube. 
  
@@ -113,14 +121,18 @@ Initially we will print a cubeXYZ with a 100% flow for comparison.
  
 *Fig 14 CubeXYZ 100%*
 
+
+
 We will then print a cube with a single contour and calibrate the flow with this result.
  
 ![Width 0.44 to 100%](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image015.svg) 
 
 *Fig 15 Width 0.44 to 100%.*
 
-Largeur mesurée sur une moyenne de 8 mesures = 0.44
-Largeur attendue = 0.4 
+
+
+> Width measured on an average of 8 measurements = 0.44
+> Expected width = 0.4 
 
 
 ![0.4/0.44=90%](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image016.png)
@@ -135,6 +147,7 @@ A new cube with 1 contour and this time at 90% flow (Fig 16).
 
 *Fig 16 Programming at 90% flow rate*
 
+
 En largeur sur le cube nous obtenons effectivement une largeur de 0.4mm.
 
 ![Width at 0.4 mm](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image017.jpg) 
@@ -146,6 +159,7 @@ The XYZ Cube is printed with the same parameters.
 ![Cube XYZ 90](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image018.svg) 
 
 *Fig 18 Cube XYZ 90*
+
 
 It can be seen that the connections between the contours are no longer as good. Gaps appear between each bead (Fig 18).
 
