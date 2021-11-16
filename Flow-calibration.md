@@ -168,19 +168,19 @@ A new cube with 1 contour and this time at 90% flow (Fig 16).
 *Fig 16 Programming at 90% flow rate*
 
 
-En largeur sur le cube nous obtenons effectivement une largeur de 0.4mm.
+In wall width on the cube we get indeed a dimension of 0.4mm.
 
 
-![Width at 0.4 mm](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image017.jpg) 
+![Line  Width 0.4 mm](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image017.jpg) 
 
-*Fig 17 Width at 0.4 mm*
+*Fig 17 Line Width = 0.4 mm*
 
 
 The XYZ Cube is printed with the same parameters. 
 
-![Cube XYZ 90](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image018.svg) 
+![Cube XYZ 90%](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image018.svg) 
 
-*Fig 18 Cube XYZ 90*
+*Fig 18 Cube XYZ flow 90%*
 
 
 It can be seen that the connections between the contours are no longer as good. Gaps appear between each bead (Fig 18).
