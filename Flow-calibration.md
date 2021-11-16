@@ -7,9 +7,9 @@ Cura uses a rather simplistic modeling of the cord and considers its section as 
 
 ![Micrography of a cord](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image001.png)
 
-<center>Fig 1 Micrography of a cord</center>
+Fig 1 Micrography of a cord
 
-No problem so far. Where it gets more complicated is on the outer parts where we will actually have the half-disk. This one is not taken into account by Cura but we can have an estimation of its size.
+No problem so far. Where it's more complicated it's on the outer parts where we will have the half-disk. This one is not taken into account by Cura but we can have an estimation of its size.
 To obtain the calculation, we will consider that our rectangular section cord will turn into an oblong (this is obviously an approximation of reality where the height of extrusion, overlaps etc. will influence the exact shape of the cords). The yellow parts in the image below will "overflow" to form the blue parts (see image below).
 
 ![Theoretical/real cord](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image002.png)
@@ -59,7 +59,7 @@ You can also download PrusaSlicer, another free software, and do the same test. 
 
 In the case of PrusaSlicer the result is closer to what is announced in the software. But, in reality they are almost the same extrusions (0.44 under Cura) at 0.2 height.
 
-# Hauteur des couches : un paramètre important
+# Layer height: an important parameter
 
 So as you have seen, the notion of layer height is taken into account in the calculation of the width of the beads.  In PrusaSlicer, for example, by changing the height of the layers, the interface of the software will show you the result on the width of the beads and the minimum thicknesses for the thin walls.
  
