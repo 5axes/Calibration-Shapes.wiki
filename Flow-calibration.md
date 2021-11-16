@@ -162,8 +162,6 @@ We get a flow to apply of 90% !
 A new cube with 1 contour and this time at 90% flow (Fig 16).
 
 
-![Programming at 90% flow rate](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image016.png)
-
 ![Programming at 90% flow rate](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image016a.png) 
 
 
