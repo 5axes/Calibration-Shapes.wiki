@@ -28,16 +28,20 @@ This is why the flow calibration tutorials are completely wrong. For example, wh
 
 The other Slicers use different methods, for example in the case of PrusaSlicer the indicated extrusion width is based on a more accurate bead shape and by default you will not have 0.4 but 0.45 as default width.
 
+
 ![Extrusion width in PrusaSlicer](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image004.png)
  
 *Fig 4 Extrusion width in PrusaSlicer*
 
+
 Because the flow calculation uses a more "accurate" notion of cord shape :
+
 
 
 ![Image PrusaSlicer or Slic3](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image005.png)
  
 *Fig 5 Image PrusaSlicer or Slic3r*
+
 
 
 In this case we can consider that the tutorial that tells you to use a single cord is correct because we already have the right information at the beginning. This is not the case with Cura.
