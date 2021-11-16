@@ -22,6 +22,9 @@ This is why the flow calibration tutorials are completely wrong. For example, wh
 
 *Fig 3 Formula for calculating cord widths*
 
+
+![Other Slicers use different methods](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image004.svg)
+
 The other Slicers use different methods, for example in the case of PrusaSlicer the indicated extrusion width is based on a more accurate bead shape and by default you will not have 0.4 but 0.45 as default width.
 
 ![Extrusion width in PrusaSlicer](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image004.png)
