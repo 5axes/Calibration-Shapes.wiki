@@ -83,9 +83,9 @@ With Cura it is the same thing. If you still do your test, but this time vary th
 
 
 
-![Experimental result bead width/layer height](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image009.svg)   
+![Experimental result according to width/layer height](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/FlowCalibration/Image009.svg)   
 
-*Fig 9 Experimental result bead width/layer height*
+*Fig 9 Experimental result according to width/layer height*
 
 
 
