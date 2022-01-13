@@ -22,22 +22,20 @@ Settings in the script for a Layer Height : 0.2
 - Display Details on LCD : True (Will add some M117 intsruction to dispaly the current modified value)
 
 
-### Setting for Acceleration
+### Setting for Jerk
 
-![Setting distance](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/retract-distance.jpg)
+![Setting distance](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/Reglage_Script_AccelerationTower_Jerk.jpg)
 
-- Starting Value : 1 mm
-- Value Increment : 1 mm
+- Starting Value : 5 mm/s
+- Value Increment : 5 mm/s
 
 
-![Settings Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/RetractTowerDistance.jpg)
+### Settings for Acceleration
 
-### Settings for Speed
+![Setting speed](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/Reglage_Script_AccelerationTower_Jerk.jpg)
 
-![Setting speed](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/retract-speed.jpg)
-
-- Starting Value : 10 mm/s
-- Value Increment : 10 mm/s
+- Starting Value : 400 mm/s²
+- Value Increment : 50 mm/s²
 
 
 ### Note
