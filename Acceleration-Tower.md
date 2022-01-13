@@ -17,8 +17,8 @@ Associated Postprocessing Script
 
 Settings in the script for a Layer Height : 0.2
 
-- Change Layer Offset : 4
-- Change Layer : 38
+- Change Layer Offset : 0
+- Change Layer : 25  (25x0.2 = 5mm)
 - Display Details on LCD : True (Will add some M117 intsruction to dispaly the current modified value)
 
 
@@ -43,16 +43,21 @@ Settings in the script for a Layer Height : 0.2
 After the use of the Postprocessing Script, **don't forget to remove it for your next project !**
 
 ## Printing Conditions
+     - Enable Acceleration Control : True
+     - Enable Jerk Control : True
+
      - Nozzle Size : 0.4
      - Layer Height : 0.2
      - Initial Layer Height : 0.2
      - Line Width : 0.4
      - Wall Line Count : 1
+     - Wall Speed : 80 mm/s
+     - Infill Density : 0 %
      - Top Thickness : 0 mm
      - Bottom Thickness : 0.2 mm
      - Use Adaptive Layers : False
 
-**Printing Time = 50mn**
+**Printing Time = 1h**
 
 ## Notes
 
