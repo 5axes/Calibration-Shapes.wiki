@@ -1,5 +1,9 @@
 Sample part to properly acceleration and jerk parameter. It’s important to do this step after calibrating the filament temperature to ensure consistent results. The Acceleration and Jerk values can change according to temperature so it’s better to do this at the end. To set the acceleration & Jerk calibration you can use the associated Postprocessing script. 
 
+This test model is based on the Klipper Documentation articles concerning the ***Resonance Compensation***
+[https://www.klipper3d.org/Resonance_Compensation.html](https://www.klipper3d.org/Resonance_Compensation.html)
+
+
 [Acceleration Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/AccelerationTower.stl)
 
 
