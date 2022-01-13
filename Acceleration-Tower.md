@@ -32,7 +32,7 @@ Settings in the script for a Layer Height : 0.2
 
 ### Settings for Acceleration
 
-![Setting speed](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/Reglage_Script_AccelerationTower_Jerk.jpg)
+![Setting speed](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/Reglage_Script_AccelerationTower_Acceleration.jpg)
 
 - Starting Value : 400 mm/s²
 - Value Increment : 50 mm/s²
