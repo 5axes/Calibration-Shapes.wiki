@@ -10,7 +10,7 @@
 ### [ABS TempTower 250 210°C](https://github.com/5axes/Calibration-Shapes/wiki/ABS-TempTower-250---210°C)
 ### [PETG TempTower 260 230°C](https://github.com/5axes/Calibration-Shapes/wiki/PETG-TempTower-260---230°C)
 ### [Retract Tower](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Tower)
-### [Acceleration & Ringing Tower](https://github.com/5axes/Calibration-Shapes/wiki/Acceleration-Tower)
+### [Acceleration & Ringing Tower](https://github.com/5axes/Calibration-Shapes/wiki/Acceleration-&-Ringing-Tower)
 ### [Retract Test part](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Test-part)
 ### [XY Calibration Test part](https://github.com/5axes/Calibration-Shapes/wiki/XY-Calibration-Test-part)
 ### [Bridge Spiral test](https://github.com/5axes/Calibration-Shapes/wiki/Bridge-Spiral-test)
