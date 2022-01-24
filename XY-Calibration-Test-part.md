@@ -28,7 +28,7 @@ Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommon
 
 ### Dimensional accuracy
 
-By printing the test part, you will be able to diagnose dimensional inaccuracy on the X and T axis of your printer.
+By printing the test part, you will be able to diagnose dimensional inaccuracy on the X and Y axis of your printer.
 
 If the inaccuracy scales with the size of the test part, the cause is steps/mm of your steppers. 
 
