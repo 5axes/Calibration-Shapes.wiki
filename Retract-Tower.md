@@ -29,7 +29,7 @@ Settings in the script for a Layer Height : 0.2
 - Display Details on LCD : True (Will add some M117 intsruction to dispaly the current modified value)
 
 
-### Setting for Distance (retract)
+### Setting for Distance (Parameter Retraction Distance in Cura)
 
 ![Setting distance](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/retract-distance.jpg)
 
@@ -43,7 +43,7 @@ Settings in the script for a Layer Height : 0.2
 
 ![Settings Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/RetractTowerDistance.jpg)
 
-### Settings for Speed
+### Settings for Speed (Parameter Retraction Speed in Cura)
 
 ![Setting speed](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/retract-speed.jpg)
 
