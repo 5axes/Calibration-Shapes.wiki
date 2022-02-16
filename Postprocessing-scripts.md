@@ -40,7 +40,8 @@ SpeedTower.py
 Description:  postprocessing-script to easily define a Speed Tower.
 
 Five options :
-           - Speed  :  Speed variation (M220 S) 
+           
+           - Speed  :  Speed variation (M220 S)  Note the values for the parameter variation are percentage ie from 100 (%) increase by 10 (%)
 
            - Jerk   :  Jerk variation (M204 S) 
 
