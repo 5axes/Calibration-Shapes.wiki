@@ -51,7 +51,7 @@ After the use of the Postprocessing Script, **don't forget to remove it for your
      - Enable Jerk Control : False
 
 
-! Make sure these settings are not active to prevent Cura commands from overwriting the changes made by the Postprocessing Script !
+**! Make sure these settings are not active to prevent Cura commands from overwriting the changes made by the Postprocessing Script !**
 
      - Nozzle Size : 0.4
      - Layer Height : 0.2
