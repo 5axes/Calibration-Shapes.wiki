@@ -83,6 +83,12 @@ The function **Define default size** gives you the possibility to change the def
 
 Using [Trimesh](https://github.com/mikedh/trimesh) function for simple shapes [creation](https://github.com/mikedh/trimesh/blob/master/trimesh/creation.py).
 
+## Add Mark
+
+New Function to add a mark in front of each part to identify every part. Before to use this function you must select every model on the build plate. The selecting order will also give the number used to identify the Model.
+
+![Add Mark](https://github.com/5axes/Calibration-Shapes/blob/master/images/AddMark.jpg)
+
 ## Help
 
 This function should normaly redirect you on this Wiki.
