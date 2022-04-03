@@ -29,6 +29,7 @@ You can also load standard test  / calibration  part :
 | [Linear/Pressure Advance Tower](https://github.com/5axes/Calibration-Shapes/wiki/Linear-Pressure-Advance-Tower)          | [Linear/Pressure Adv Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/PressureAdvTower.stl) |
 | [Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/wiki/Junction-Deviation-Tower)          | [Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/JunctionDeviationTower.stl) |
 | [Tolerance Test](https://github.com/5axes/Calibration-Shapes/wiki/Tolerance)          | [Tolerance Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Tolerance.stl) |
+| [Lithophane Test](https://github.com/5axes/Calibration-Shapes/wiki/Lithophane-Test)          | [Lithophane Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Lithophane.stl) |
 | [Support Test](https://github.com/5axes/Calibration-Shapes/wiki/Support-Test)          | [Support Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/SupportTest.stl) |
 | [Dimensional Accuracy Test](https://github.com/5axes/Calibration-Shapes/wiki/Dimensional-Accuracy-Test)          | [Dimensional Accuracy Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/DimensionalAccuracyTest.stl) |
 | [MultiCube Test](https://github.com/5axes/Calibration-Shapes/wiki/MultiCube)          | [MultiCube Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/MultiCube.stl) |
