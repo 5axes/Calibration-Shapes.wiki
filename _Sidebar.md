@@ -23,6 +23,7 @@
 ### [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/wiki/Thin-Wall-Test)
 ### [Tolerance Test](https://github.com/5axes/Calibration-Shapes/wiki/Tolerance)
 ### [Support Test](https://github.com/5axes/Calibration-Shapes/wiki/Support-Test)
+### [Lithophane Test](https://github.com/5axes/Calibration-Shapes/wiki/Lithophane-Test)
 ### [Dimensional Accuracy Test](https://github.com/5axes/Calibration-Shapes/wiki/Dimensional-Accuracy-Test)
 ### [Hole Test](https://github.com/5axes/Calibration-Shapes/wiki/Hole-Test)
 ### [MultiCube Test](https://github.com/5axes/Calibration-Shapes/wiki/MultiCube)
