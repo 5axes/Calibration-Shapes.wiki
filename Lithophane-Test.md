@@ -23,6 +23,7 @@ Based on a design proposed by [Litho3D](https://www.thingiverse.com/litho3d/desi
      - Layer Height : 0.12
      - Line Width : 0.4
      - Wall Line Count : 9999
+     - Infill : 0%
      - Top/Bottom Layers: 0
 
 **Printing Time = 1h30 mn**
