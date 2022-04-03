@@ -26,7 +26,7 @@ Based on a design proposed by [Litho3D](https://www.thingiverse.com/litho3d/desi
      - Infill : 0%
      - Top/Bottom Layers: 0
 
-**Printing Time = 2h30 mn**
+**Printing Time = 2h00**
 
 
 ## Results
