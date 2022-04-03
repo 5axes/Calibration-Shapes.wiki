@@ -25,7 +25,7 @@ Based on a design proposed by [Litho3D](https://www.thingiverse.com/litho3d/desi
      - Wall Line Count : 9999
      - Top/Bottom Layers: 0
 
-**Printing Time = 51 mn**
+**Printing Time = 1h30 mn**
 
 
 ## Results
