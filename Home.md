@@ -76,6 +76,9 @@ These scripts can be copied into the scripts directory via the function **Copy S
 - A tube
 
 
+![Simple shapes](https://github.com/5axes/Calibration-Shapes/blob/master/images/simple-shape.jpg)
+
+
 #### Define default size
 
 The function **Define default size** gives you the possibility to change the default size for the standard primitives (cube/cylinder/tube).
