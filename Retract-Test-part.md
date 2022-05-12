@@ -9,7 +9,7 @@ Test part used to test the retract settings.
 
 
 ### Printing Conditions
-     - **Enable Retraction : True**
+     - Enable Retraction : True
      - Nozzle Size : 0.4
      - Layer Height : 0.2
      - Initial Layer Height : 0.2
