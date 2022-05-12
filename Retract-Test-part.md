@@ -34,6 +34,6 @@ Temperature is a vital factor and probably one of the 5 most important settings 
 If you are already using a very low temperature and still have stringing, check the following points :
 
  
-> * While it is not possible to “suck” plastic out of the nozzle, as no negative pressure can be created, it is possible to minimize the pressure on the nozzle by pulling the filament out of the hot zone of our hotend. The shrinkage distance is very dependent on our printer, as both the melter and extruder and the type of extrusion (direct or bowden) must be considered. Most bowden printers perform well with a shrinkage value between **3 mm and 6 mm**, and direct extrusion printers between **0.5 mm and 2 mm**.
+     - While it is not possible to “suck” plastic out of the nozzle, as no negative pressure can be created, it is possible to minimize the pressure on the nozzle by pulling the filament out of the hot zone of our hotend. The shrinkage distance is very dependent on our printer, as both the melter and extruder and the type of extrusion (direct or bowden) must be considered. Most bowden printers perform well with a shrinkage value between **3 mm and 6 mm**, and direct extrusion printers between **0.5 mm and 2 mm**.
 
-> * The speed of retraction is another important factor, as the higher the speed the lower the stringing. This speed will depend on the motor of our extruder and also on the type of extrusion. Generally values between **40 mm/s and 60 mm/s** usually works fine.
+     - The speed of retraction is another important factor, as the higher the speed the lower the stringing. This speed will depend on the motor of our extruder and also on the type of extrusion. Generally values between **40 mm/s and 60 mm/s** usually works fine.
