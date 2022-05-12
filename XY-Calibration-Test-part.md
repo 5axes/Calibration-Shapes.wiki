@@ -22,9 +22,10 @@ Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommon
      - Line Width : 0.4
      - Wall Line Count : 2
      - Top/Bottom Thickness : 0.8 mm
-     - Infill : 8%
+     - Infill : 5%
+     - Infill Pattern : Lines
 
-**Printing Time = 1h30mn**
+**Printing Time = 1h20 mn**
 
 ### Dimensional accuracy
 
