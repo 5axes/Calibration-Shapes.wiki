@@ -6,7 +6,7 @@ The smallest wall width is 0.35 mm. It is therefore necessary to activate the op
 ![Print Thin Walls](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/thinwalloption.jpg)
 
 
-Two results in Cura.
+Two results in Cura 4.X.
  
 ![With/Without Print Thin Walls](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/printthinwalloption.jpg)
 
@@ -44,3 +44,22 @@ Thickness of the 4 thin walls
 **Printing Time = 7mn**
 
 Check the result, you should obtain a complete geometry. With a calliper control the  4 walls width.
+
+## Cura 5.0
+
+Cura 5.0 offer some new settings to manage such part. This part have been updated to test these settings
+
+![Thin Wall Test Cura 5.0](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/ThinWall5-0.jpg)
+
+*Wall Transition Length
+*Wall Distribution Count
+*Wall Transitioning Threshold Angle
+*Wall Transitioning Filter Distance
+*Wall Transitioning Filter Margin
+*Minimum Wall Line Width
+*Minimum Even Wall Line Width
+*Minimum Odd Wall Line Width
+*Add Middle Line Threshold
+*Minimum Feature Size
+*Minimum Thin Wall Line Width
+*Split Middle Line Threshold
