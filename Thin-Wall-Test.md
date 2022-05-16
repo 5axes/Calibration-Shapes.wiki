@@ -51,26 +51,15 @@ Cura 5.0 offer some new settings to manage such part. This part have been update
 
 ![Thin Wall Test Cura 5.0](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/ThinWall5-0.jpg)
 
-*Wall Transition Length
-
-*Wall Distribution Count
-
-*Wall Transitioning Threshold Angle
-
-*Wall Transitioning Filter Distance
-
-*Wall Transitioning Filter Margin
-
-*Minimum Wall Line Width
-
-*Minimum Even Wall Line Width
-
-*Minimum Odd Wall Line Width
-
-*Add Middle Line Threshold
-
-*Minimum Feature Size
-
-*Minimum Thin Wall Line Width
-
-*Split Middle Line Threshold
+* Wall Transition Length
+* Wall Distribution Count
+* Wall Transitioning Threshold Angle
+* Wall Transitioning Filter Distance
+* Wall Transitioning Filter Margin
+* Minimum Wall Line Width
+* Minimum Even Wall Line Width
+* Minimum Odd Wall Line Width
+* Add Middle Line Threshold
+* Minimum Feature Size
+* Minimum Thin Wall Line Width
+* Split Middle Line Threshold
