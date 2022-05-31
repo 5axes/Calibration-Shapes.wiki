@@ -51,16 +51,16 @@ Cura 5.0 offer some new settings to manage such part. This part have been update
 
 ![Thin Wall Test Cura 5.0](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/ThinWall5-0.jpg)
 
-* [Wall Transition Length](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_transition_length.md]
-* [Wall Distribution Count](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_distribution_count.md]
-* [Wall Transitioning Threshold Angle](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_transition_angle.md]
-* [Wall Transitioning Filter Distance](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_transition_filter_distance.md]
-* [Wall Transitioning Filter Margin](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_transition_filter_deviation.md]
-* [Minimum Wall Line Width](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/min_wall_line_width.md]
-* [Minimum Even Wall Line Width](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/min_even_wall_line_width.md]
-* [Minimum Odd Wall Line Width](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/min_odd_wall_line_width.md]
-* [Add Middle Line Threshold](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_add_middle_threshold.md]
-* [Minimum Feature Size](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/min_feature_size.md]
-* [Minimum Thin Wall Line Width](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/min_bead_width.md]
-* [Split Middle Line Threshold](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_split_middle_threshold.md]
+* [Wall Transition Length](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_transition_length.md)
+* [Wall Distribution Count](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_distribution_count.md)
+* [Wall Transitioning Threshold Angle](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_transition_angle.md)
+* [Wall Transitioning Filter Distance](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_transition_filter_distance.md)
+* [Wall Transitioning Filter Margin](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_transition_filter_deviation.md)
+* [Minimum Wall Line Width](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/min_wall_line_width.md)
+* [Minimum Even Wall Line Width](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/min_even_wall_line_width.md)
+* [Minimum Odd Wall Line Width](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/min_odd_wall_line_width.md)
+* [Add Middle Line Threshold](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_add_middle_threshold.md)
+* [Minimum Feature Size](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/min_feature_size.md)
+* [Minimum Thin Wall Line Width](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/min_bead_width.md)
+* [Split Middle Line Threshold](https://github.com/Ghostkeeper/SettingsGuide/tree/master/resources/articles/shell/wall_split_middle_threshold.md)
 
