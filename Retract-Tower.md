@@ -77,6 +77,8 @@ After the use of the Postprocessing Script, **don't forget to remove it for your
 
 ## Notes
 
+To work the script must be able to modify the values of the retraction defined by Cura. **You must therefore enable the Retractions** and have set a _**Retraction distance greater than 0 mm**_.
+
 **After the use of the Postprocessing Script, don't forget to remove it for your next project !**
 
 Check that the option **Use Adaptive Layer** is not active. Since the release 1.2.4 when a Tower Model is used, the plugin check if this parameter is not set. If the parameter is set to true then the value is changed and a message is displayed :
