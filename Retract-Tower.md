@@ -77,7 +77,7 @@ After the use of the Postprocessing Script, **don't forget to remove it for your
 
 ## Notes
 
-To work the script must be able to modify the values of the retraction defined by Cura. **You must therefore enable the Retractions** and have set a _**Retraction distance greater than 0 mm**_.
+To work the script must be able to modify the values of the retraction defined by Cura. **So, you must therefore enable the Retractions** in the Cura project and have set a _**Retraction distance greater than 0 mm**_.
 
 **After the use of the Postprocessing Script, don't forget to remove it for your next project !**
 
