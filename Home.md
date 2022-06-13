@@ -89,9 +89,7 @@ Using [Trimesh](https://github.com/mikedh/trimesh) function for simple shapes [c
 
 ## Add Mark
 
-New Function to add a mark in front of each part to identify every part. Before to use this function you must select every model on the build plate. The selecting order will also give the number used to identify the Model.
-
-![Add Mark](https://github.com/5axes/Calibration-Shapes/blob/master/images/AddMark.jpg)
+This function has been removed from the last versions and is now the subject of a specific plugin with many more possibilities. You can find the plugin at the following address: [Name It!](https://github.com/5axes/NameIt))
 
 ## Help
 
