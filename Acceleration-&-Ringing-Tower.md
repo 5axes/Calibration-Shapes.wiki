@@ -23,7 +23,7 @@ Settings in the script for a Layer Height : 0.2
 
 - Change Layer Offset : 0
 - Change Layer : 25  (25x0.2 = 5mm)
-- Display Details on LCD : True (Will add some M117 intsruction to dispaly the current modified value)
+- Display Details on LCD : True (Will add some M117 intsruction to display the current modified value)
 
 
 ### Setting for Jerk
