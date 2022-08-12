@@ -26,7 +26,7 @@ Pin diameter = 8 mm
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
      - Infill Density : 8%
-     - Fill Gaps Between Walls : Nowhere
+     - Fill Gaps Between Walls (Only For Version of Cura previous to V5): Nowhere
 
 
 **Printing Time = 1h ~ 1h15mn**
