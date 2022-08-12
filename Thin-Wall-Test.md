@@ -37,7 +37,7 @@ Thickness of the 4 thin walls
      - Line Width : 0.4
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
-     - Fill Gaps Between Walls : Everywhere
+     - Fill Gaps Between Walls (Only for release of Cura previous to V5) : Everywhere
      - Print Thin Walls : True
 
 
