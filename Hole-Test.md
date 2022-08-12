@@ -20,7 +20,7 @@ Licence for the Hole Test: [CC BY-SA 3.0](https://creativecommons.org/licenses/b
      - Initial Layer Height : 0.2
      - Line Width : 0.4
      - Wall Line Count : 3
-     - Fill Gaps Between Walls : Nowhere
+     - Fill Gaps Between Walls (Only for release of Cura previous to V5) : Nowhere
 
 **Printing Time = 35 mn**
 
