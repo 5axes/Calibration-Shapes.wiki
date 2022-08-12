@@ -22,7 +22,7 @@ Licence for the standard calibration cube: [CC BY-SA 3.0](https://creativecommon
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
      - Infill Density : 8%
-     - Fill Gaps Between Walls : Nowhere
+     - Fill Gaps Between Walls (Only for release of Cura previous to V5) : Nowhere
 
 
 **Printing Time = 1h30 mn**
