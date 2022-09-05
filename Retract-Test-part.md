@@ -43,3 +43,10 @@ If you are already using a very low temperature and still have stringing, check 
 The Minimum Layer Time configures the shortest duration of printing a layer that is allowed. The printer is not allowed to print layers any faster than this.
 
 This is necessary in order to allow the previous layer to cool down before the next layer gets put on top of it. This ensures that the previous layer has completely solidified, to prevent sagging. Insufficient cooling of the layers can also produce stringing by the material that can stick to the nozzle. It may therefore be necessary to adjust this parameter to reduce your problems with stringing despite a good retraction parameters adjustment.
+
+### Ultimate test
+
+If you want to use a more difficult test we recommend the **Retraction/string test** : [https://www.thingiverse.com/thing:3518195](https://www.thingiverse.com/thing:3518195)
+This part is much harder to manage and often if you have managed to eliminate all the wires on this test part, this new test case will push you a little further in your settings.
+
+![Utltimate Retract Test part](https://github.com/5axes/Calibration-Shapes/blob/master/images/ultimate-test.jpg)
