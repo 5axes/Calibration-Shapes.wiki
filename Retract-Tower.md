@@ -22,7 +22,7 @@ Associated Postprocessing Script
 
 [RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/RetractTower.py)
 
-Settings in the script for a Layer Height : 0.2
+Settings in the script for a **Layer Height : 0.2**
 
 - Change Layer Offset : 4
 - Change Layer : 38
