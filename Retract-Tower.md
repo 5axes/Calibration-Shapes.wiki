@@ -1,4 +1,4 @@
-Sample part to properly calibrate the retraction. It’s important to do this step after calibrating the filament temperature to ensure consistent results. The retraction values can change according to temperature so it’s better to do this at the end. To set the retract calibration you can use the associated Postprocessing script. 
+Sample part to properly calibrate the retraction. It’s important to do this step after calibrating the filament temperature to ensure consistent results. The retraction values can change according to temperature so it’s better to do this at the end. To set the retract calibration you can use the associated [Postprocessing script](https://github.com/5axes/Calibration-Shapes/wiki/Postprocessing-scripts#retracttowerpy). 
 
 You need to calibrate first the speed extruder retraction. For the distance you can start from a medium value adapted to your extruder type : 
 - **Bowden technology** : Distance 1 - 5 mm,     Speed 10-50 mm/s
