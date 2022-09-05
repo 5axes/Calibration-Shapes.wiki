@@ -49,4 +49,4 @@ This is necessary in order to allow the previous layer to cool down before the n
 If you want to use a more difficult test we recommend the **Retraction/string test** : [https://www.thingiverse.com/thing:3518195](https://www.thingiverse.com/thing:3518195)
 This part is much harder to manage and often if you have managed to eliminate all the wires on this test part, this new test case will push you a little further in your settings.
 
-![Utltimate Retract Test part](https://github.com/5axes/Calibration-Shapes/blob/master/images/ultimate-test.jpg)
+![Utltimate Retract Test part](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/ultimate-test.jpg)
