@@ -23,7 +23,7 @@ Test part used to test the retract settings.
 
 ## Instructions
 
-Print the part and check if you have some strings on your part. If it's the case try to use the retract tower to find the right settings. You could also try to change in CURA directly the parameters to find the best settings to suppress this strings. The most important parameters you should check in your slicer to minimize the stringing are the following:
+Print the part and check if you have some strings on your part. If it's the case try to use the [retract tower](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Tower) to find the right settings. You could also try to change in CURA directly the parameters to find the best settings to suppress this strings. The most important parameters you should check in your slicer to minimize the stringing are the following:
 
 - Temperature
 - Retraction distance
