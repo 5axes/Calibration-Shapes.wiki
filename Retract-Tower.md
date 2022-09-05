@@ -44,6 +44,12 @@ Settings in the script for a **Layer Height : 0.2**
 
 ![Settings Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/RetractTowerSpeed.jpg)
 
+#### Note
+Be careful, the increase in speed must be consistent with the settings in the firmware of your printer. For example, on a machine such as the Ender3, the default value for the maximum speed of the extruder is set at 25mm/s (Vmax E Figure below).
+In these conditions it is useless to set the speed in Cura to 45mm/s. Change the maximum speed limit on the machine by setting a maximum value of about 50mm/s.  
+
+![EMax Speed on Ender 3](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/EMax.png)
+
 
 ### Setting for Distance (Parameter Retraction Distance in Cura)
 
