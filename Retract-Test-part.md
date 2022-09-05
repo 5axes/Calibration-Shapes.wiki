@@ -38,8 +38,8 @@ If you are already using a very low temperature and still have stringing, check 
 
 * The speed of retraction is another important factor, as the higher the speed the lower the stringing. This speed will depend on the motor of our extruder and also on the type of extrusion. Generally values between **40 mm/s and 60 mm/s** usually works fine.
 
-### Minimum Layer Time
-====
+#### Minimum Layer Time
+
 The Minimum Layer Time configures the shortest duration of printing a layer that is allowed. The printer is not allowed to print layers any faster than this.
 
 This is necessary in order to allow the previous layer to cool down before the next layer gets put on top of it. This ensures that the previous layer has completely solidified, to prevent sagging. Insufficient cooling of the layers can also produce stringing by the material that can stick to the nozzle. It may therefore be necessary to adjust this parameter to reduce your problems with stringing despite a good retraction parameters adjustment.
