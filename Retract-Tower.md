@@ -4,7 +4,7 @@ You need to **calibrate first** the speed extruder retraction. For the distance 
 - **Bowden technology** : Distance 1 - 5 mm,     Speed 10-50 mm/s
 - **Direct drive**     : Distance 0.25 - 1 mm,  Speed 5-25 mm/s  
 
-Then you can tune the rectract distance.
+Then you can tune the retract distance.
 
 
 [Retract Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/RetractTower.stl)
@@ -29,20 +29,6 @@ Settings in the script for a **Layer Height : 0.2**
 - Display Details on LCD : True (Will add some M117 intsruction to dispaly the current modified value)
 
 
-### Setting for Distance (Parameter Retraction Distance in Cura)
-
-![Setting distance](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/retract-distance.jpg)
-
-#### Bowden Extruder type
-- Starting Value : 1 mm
-- Value Increment : 1 mm
-
-#### Direct drive Extruder type
-- Starting Value : 0.25 mm
-- Value Increment : 0.25 mm
-
-![Settings Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/RetractTowerDistance.jpg)
-
 ### Settings for Speed (Parameter Retraction Speed in Cura)
 
 ![Setting speed](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/retract-speed.jpg)
@@ -57,6 +43,21 @@ Settings in the script for a **Layer Height : 0.2**
 - Value Increment : 5 mm/s
 
 ![Settings Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/RetractTowerSpeed.jpg)
+
+
+### Setting for Distance (Parameter Retraction Distance in Cura)
+
+![Setting distance](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/retract-distance.jpg)
+
+#### Bowden Extruder type
+- Starting Value : 1 mm
+- Value Increment : 1 mm
+
+#### Direct drive Extruder type
+- Starting Value : 0.25 mm
+- Value Increment : 0.25 mm
+
+![Settings Script RetractTower](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/RetractTowerDistance.jpg)
 
 ### Note
 
