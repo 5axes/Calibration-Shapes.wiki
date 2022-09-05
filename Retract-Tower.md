@@ -28,6 +28,10 @@ Settings in the script for a **Layer Height : 0.2**
 - Change Layer : 38
 - Display Details on LCD : True (Will add some M117 intsruction to dispaly the current modified value)
 
+## Retraction speed
+
+If your material is viscous, increasing the retraction speed will generally reduce the stringiness for short displacement by exerting a vacuum on the nozzle chamber. This reduced pressure keeps the material being drawn in, so it does not ooze out.
+
 
 ### Settings for Speed (Parameter Retraction Speed in Cura)
 
@@ -49,6 +53,11 @@ Be careful, the increase in speed must be consistent with the settings in the fi
 In these conditions it is useless to set the speed in Cura to 45mm/s. Change the maximum speed limit on the machine by setting a maximum value of about 50mm/s.  
 
 ![EMax Speed on Ender 3](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/EMax.png)
+
+## Retraction distance
+
+For long travels, increasing the Retraction distance keeps the material in a cooler place during travel, reducing material oozing from the nozzle.
+Be careful not to increase either the speed or distance values too much. If you increase the speed too much you risk wearing out your wire more during the retraction phases and by increasing the distance too much the hot wire will go up in your heating system at the risk of clogging your nozzle. Generally, values of 6 mm and 60 mm/s are extreme values of adjustment for a Bowden type extruder.
 
 
 ### Setting for Distance (Parameter Retraction Distance in Cura)
