@@ -37,3 +37,9 @@ If you are already using a very low temperature and still have stringing, check 
 * While it is not possible to “suck” plastic out of the nozzle, as no negative pressure can be created, it is possible to minimize the pressure on the nozzle by pulling the filament out of the hot zone of our hotend. The shrinkage distance is very dependent on our printer, as both the melter and extruder and the type of extrusion (direct or bowden) must be considered. Most bowden printers perform well with a shrinkage value between **3 mm and 6 mm**, and direct extrusion printers between **0.5 mm and 2 mm**.
 
 * The speed of retraction is another important factor, as the higher the speed the lower the stringing. This speed will depend on the motor of our extruder and also on the type of extrusion. Generally values between **40 mm/s and 60 mm/s** usually works fine.
+
+### Minimum Layer Time
+====
+The Minimum Layer Time configures the shortest duration of printing a layer that is allowed. The printer is not allowed to print layers any faster than this.
+
+This is necessary in order to allow the previous layer to cool down before the next layer gets put on top of it. This ensures that the previous layer has completely solidified, to prevent sagging. Insufficient cooling of the layers can also produce stringing by the material that can stick to the nozzle. It may therefore be necessary to adjust this parameter to reduce your problems with stringing despite a good retraction parameters adjustment.
