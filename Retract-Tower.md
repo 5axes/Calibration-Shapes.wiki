@@ -111,4 +111,4 @@ This model have been designed to be print with a 0.4 Nozzle. If you want to use 
 
 ## Next step
 
-Once you have tested and found the right settings you can test your treats using the [test part](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Test-part) included in this plugin.
+Once you have tested and found the right settings you can test your profile using the [test part](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Test-part) included in this plugin.
