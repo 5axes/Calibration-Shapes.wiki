@@ -27,7 +27,7 @@ Example of Gcode with G10/G11 control
 
 ![GCode with G10/G11](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/g10g11.png)
 
-This problem may affect machines that have the Flavor GCode set to **RepRap (Volumetric)** or ***UltiGCode (Ultimaker2)** or **Bites form Bytes***
+This problem may affect machines that have the Flavor GCode set to **RepRap (Volumetric)** or ***UltiGCode (Ultimaker2)** or **Bites from Bytes***
 
 
 Associated Postprocessing Script
