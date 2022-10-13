@@ -17,7 +17,7 @@ Then you can tune the retract distance.
 ![Retract Tower](https://github.com/5axes/Calibration-Shapes/blob/master/images/RetractTower.jpg)
 
 
-Note : 
+Note  
 ---
 Take Care ! on some machines like for example the Ultimaker 2 the control of the Retraction is done with the codes G10 and G11 with the use of the parameters of the **Firmware Retraction**. In this case the script for setting the Retraction does not work because it is not possible to set the parameters from the GCode. If you want to use this test you have to disable the option to control the Retraction from the GCode.
 
