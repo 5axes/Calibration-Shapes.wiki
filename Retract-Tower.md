@@ -39,7 +39,7 @@ Settings in the script for a **Layer Height : 0.2**
 
 - Change Layer Offset : 4
 - Change Layer : 38
-- Display Details on LCD : True (Will add some M117 intsruction to dispaly the current modified value)
+- Display Details on LCD : True (Will add some M117 instructions to display the current modified value)
 
 ## Retraction speed
 
