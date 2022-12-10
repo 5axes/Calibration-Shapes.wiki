@@ -15,7 +15,7 @@ The initial part Size ( 100x100 ) is scaled to the current bed level size. This 
      - Initial Layer Height : 0.2
      - Line Width : 0.4
      - Wall Line Count : 3
-     - Fill Gaps Between Walls : Nowhere
+     - Fill Gaps Between Walls (Only for release of Cura previous to V5) : Nowhere
      - Build Plate Adhesion Type : None
      - Initial Layer Speed : 20 mm/s
      - Outer Before Inner Walls: True
