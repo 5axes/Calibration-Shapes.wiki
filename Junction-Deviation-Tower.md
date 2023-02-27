@@ -11,7 +11,7 @@ Sample part and Postprocessing script used to calibrate the [Junction Deviation 
 Associated Postprocessing Script
 --
 
-[SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/SpeedTower.py)
+[SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/scripts/SpeedTower.py)
 
 Settings in the script for a Layer Height : 0.2
 
