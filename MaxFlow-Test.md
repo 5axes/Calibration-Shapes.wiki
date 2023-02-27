@@ -7,7 +7,7 @@ Test the maximum printing speed of your extrusion system. The model can be scale
 [SCAD MaxFlow Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/MaxFlow.scad)
 
 
-![Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/MaxFlowTest.jpg)
+![Flow Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/MaxFlow.jpg)
 
 ### Printing Conditions
      - Nozzle Size : 0.4
