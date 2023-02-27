@@ -82,7 +82,7 @@ Description:  postprocessing-script to easily create a Flow Tower
 
 ![FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/flowtower.jpg)
 
-Max.py
+MaxFlow.py
 -----
 
 Description:  postprocessing-script to easily create a Maximum Flow Test.
@@ -90,7 +90,7 @@ Description:  postprocessing-script to easily create a Maximum Flow Test.
 - FlowTower from 100% to 200% 
     - Using Set Speed percentage :  [Speed percentage](https://marlinfw.org/docs/gcode/M220.html) (M220 S) 
 
-![FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/maxflowscript.jpg)
+![MaxFlow.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/maxflowscript.jpg)
 
 # Note
 
