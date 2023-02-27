@@ -17,7 +17,7 @@ Test the maximum printing speed of your extrusion system. The model can be scale
      - Print Speed : 100 mm/s
 
 
-**Printing Time = 23 minutes**
+**Printing Time = 25 minutes**
 
 ## Instructions
 
