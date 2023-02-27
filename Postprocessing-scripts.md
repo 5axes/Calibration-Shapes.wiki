@@ -4,6 +4,7 @@ Several postprocessing Scripts are included into the plugin to help the user to 
 - [SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/SpeedTower.py)
 - [TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/TempFanTower.py)
 - [FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/FlowTower.py)
+- [MaxFlow.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/MaxFlow.py)
 
 These scripts can be copied into the scripts directory via the function **Copy Scripts**
 
@@ -80,6 +81,16 @@ Description:  postprocessing-script to easily create a Flow Tower
     - Using Set Flow percentage :  [Flow percentage](https://marlinfw.org/docs/gcode/M221.html) (M221 S) 
 
 ![FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/flowtower.jpg)
+
+Max.py
+-----
+
+Description:  postprocessing-script to easily create a Maximum Flow Test.
+ The default values are defined for this Max Flow model : [FlowTower Nozzle 0.4 / Layer height 0.2](https://github.com/5axes/Calibration-Shapes/blob/master/models/MaxFlow.stl)
+- FlowTower from 100% to 200% 
+    - Using Set Speed percentage :  [Speed percentage](https://marlinfw.org/docs/gcode/M220.html) (M220 S) 
+
+![FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/images/maxflowscript.jpg)
 
 # Note
 
