@@ -19,6 +19,7 @@
 ### [Junction Deviation Tower](https://github.com/5axes/Calibration-Shapes/wiki/Junction-Deviation-Tower)
 ### [FlowTower Test](https://github.com/5axes/Calibration-Shapes/wiki/FlowTower-Test)
 ### [Flow Test](https://github.com/5axes/Calibration-Shapes/wiki/Flow-Test)
+### [Max Flow Test](https://github.com/5axes/Calibration-Shapes/wiki/MaxFlow-Test)
 ### [Multi Flow Test](https://github.com/5axes/Calibration-Shapes/wiki/MultiFlowTest)
 ### [Overhang Test](https://github.com/5axes/Calibration-Shapes/wiki/Overhang-Test)
 ### [Thin Wall Test](https://github.com/5axes/Calibration-Shapes/wiki/Thin-Wall-Test)
