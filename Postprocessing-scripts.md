@@ -86,7 +86,7 @@ MaxFlow.py
 -----
 
 Description:  postprocessing-script to easily create a Maximum Flow Test.
- The default values are defined for this Max Flow model : [FlowTower Nozzle 0.4 / Layer height 0.2](https://github.com/5axes/Calibration-Shapes/blob/master/models/MaxFlow.stl)
+ The default values are defined for this Max Flow model : [MaxFlow Test Nozzle 0.4 / Layer height 0.2](https://github.com/5axes/Calibration-Shapes/blob/master/models/MaxFlow.stl)
 - FlowTower from 100% to 200% 
     - Using Set Speed percentage :  [Speed percentage](https://marlinfw.org/docs/gcode/M220.html) (M220 S) 
 
