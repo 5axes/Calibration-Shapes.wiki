@@ -22,8 +22,8 @@ Settings in the script for a Layer Height : 0.25
      - Nozzle Size          : 0.4
      - Line Width           : 0.5
      - Layer Height         : 0.2
-     - Initial Layer Height : 0.2
-     - Part Adhesion        : Brim
+     - Minimum Layer Time   : 10 s
+     - Build Plate Adhesion : Brim
      - Print Speed          : 100 mm/s
 
 **Printing Time = 20 minutes**
