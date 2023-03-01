@@ -20,8 +20,8 @@ Settings in the script for a Layer Height : 0.25
 
 ### Printing Conditions
      - Nozzle Size          : 0.4
-     - Line Width           : 0.5
-     - Layer Height         : 0.2
+     - Line Width           : 0.4
+     - Layer Height         : 0.25
      - Minimum Layer Time   : 10 s
      - Build Plate Adhesion : Brim
      - Print Speed          : 100 mm/s
