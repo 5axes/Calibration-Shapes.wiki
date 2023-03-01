@@ -14,20 +14,25 @@ Associated Postprocessing Script
 
 [MaxFlow.py](https://github.com/5axes/Calibration-Shapes/blob/master/scripts/MaxFlow.py)
 
-Settings in the script for a Layer Height : 0.2
+Settings in the script for a Layer Height : 0.25
 
 ![Settings Script MaxFlow Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/Reglage_Script_MaxFlow.jpg)
 
 ### Printing Conditions
      - Nozzle Size          : 0.4
-     - Line Width           : 0.6
+     - Line Width           : 0.4
      - Layer Height         : 0.25
      - Initial Layer Height : 0.25
+     - Part Adhesion        : Brim
      - Print Speed          : 100 mm/s
-
 
 **Printing Time = 20 minutes**
 
 ## Instructions
+
+- Enable brim
+- Set the layer height to 0.25 mm
+- Set the extrusion width to 0.4 mm  
+- Set the speed for external perimeters to 100 mm/s (These settings should normaly produce a Flow of 10 mm³/s, which is nice to factorize)
 
 Print the test part. After the print is finished, check the quality of your wall. when they are under-extruded you have reach the maximum Flow Rate
