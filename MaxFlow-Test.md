@@ -41,6 +41,6 @@ Sur l'exemple ci-après on peut voir que la qualité des surfaces se dégrade à
 
 ![Result](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/MaxFlowGlobal.jpg)
 
-On this ender 3 machine the first level where we see the under-extrusion is at level 9 -> with a start at 50% this gives a limit flow on this machine at 130% -> 13 mm3/s : 
+On this ender 3 machine the first level where we see the under-extrusion is at level 9 -> with a start at 50% this gives a limit flow on this machine at **130% -> 13 mm3/s** : 
  
 ![Result Detail](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/MaxFlowDetail.jpg)
