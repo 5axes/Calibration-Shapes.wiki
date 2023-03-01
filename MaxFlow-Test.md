@@ -20,9 +20,9 @@ Settings in the script for a Layer Height : 0.25
 
 ### Printing Conditions
      - Nozzle Size          : 0.4
-     - Line Width           : 0.4
-     - Layer Height         : 0.25
-     - Initial Layer Height : 0.25
+     - Line Width           : 0.5
+     - Layer Height         : 0.2
+     - Initial Layer Height : 0.2
      - Part Adhesion        : Brim
      - Print Speed          : 100 mm/s
 
