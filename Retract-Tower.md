@@ -33,7 +33,7 @@ This problem may affect machines that have the Flavor GCode set to **RepRap (Vol
 Associated Postprocessing Script
 --
 
-[RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/scripts/RetractTower.py)
+[RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/RetractTower.py)
 
 Settings in the script for a **Layer Height : 0.2**
 
