@@ -1,10 +1,10 @@
 Several postprocessing Scripts are included into the plugin to help the user to generate automaticaly the differents Towers.
 
-- [RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/scripts/RetractTower.py)
-- [SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/scripts/SpeedTower.py)
-- [TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/scripts/TempFanTower.py)
-- [FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/scripts/FlowTower.py)
-- [MaxFlow.py](https://github.com/5axes/Calibration-Shapes/blob/master/scripts/MaxFlow.py)
+- [RetractTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/RetractTower.py)
+- [SpeedTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/SpeedTower.py)
+- [TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/TempFanTower.py)
+- [FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/FlowTower.py)
+- [MaxFlow.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/MaxFlow.py)
 
 These scripts can be copied into the scripts directory via the function **Copy Scripts**
 
