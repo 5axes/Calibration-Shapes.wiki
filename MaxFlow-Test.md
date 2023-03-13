@@ -12,7 +12,7 @@ Test the maximum printing speed of your extrusion system. The model can be scale
 Associated Postprocessing Script
 --
 
-[MaxFlow.py](https://github.com/5axes/Calibration-Shapes/blob/master/scripts/MaxFlow.py)
+[MaxFlow.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/MaxFlow.py)
 
 Settings in the script for a Layer Height : 0.25
 
