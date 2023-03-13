@@ -13,7 +13,7 @@ Based on a design proposed by stoempie, freely adapted by 5@xes  2020. Licence f
 Associated Postprocessing Script
 --
 
-[TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/scripts/TempFanTower.py)
+[TempFanTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/TempFanTower.py)
 
 Settings in the script for a Layer Height : 0.16 (Initial Layer Height : 0.2)
 
