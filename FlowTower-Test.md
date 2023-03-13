@@ -14,7 +14,7 @@ Based on a design proposed by Alexander Sudarkin, freely adapted by 5@xes  2020.
 Associated Postprocessing Script
 --
 
-[FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/scripts/FlowTower.py)
+[FlowTower.py](https://github.com/5axes/Calibration-Shapes/blob/master/resources/scripts/FlowTower.py)
 
 Settings in the script for a Layer Height : 0.2 (Initial Layer Height : 0.2)
 
