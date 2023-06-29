@@ -4,7 +4,7 @@ You just zero out the backlash compensation in the software. Then print the obje
 
 The files should work for all 3D printers of the Cartesian type. It will not work for delta printers.
 
-## Instruction.
+## Instruction
 Before getting started on this, you need to make sure your print bed is clean and very well
 calibrated. The print is just a single layer and it needs to be printed just right across the entire surface. You can find more information about bed leveling below.
 
