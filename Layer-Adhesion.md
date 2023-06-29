@@ -5,7 +5,7 @@ Test piece to test adhesion between layers. Once you've determined the right tem
 [SCAD Model Layer Adhesion Test part](https://github.com/5axes/Calibration-Shapes/blob/master/models/LayerAdhesion.scad)
 
 
-![Layer Adhesion Test  part](https://github.com/5axes/Calibration-Shapes/blob/master/images/LayerAdhesion.jpg)
+![Layer Adhesion Test  part](https://github.com/5axes/Calibration-Shapes/blob/master/images/LayerAdhesion.png)
 
 
 ### Printing Conditions
