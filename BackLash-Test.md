@@ -16,9 +16,8 @@ The files should work for all 3D printers of the Cartesian type. It will not wor
      - Layer Height : 0.2
      - Initial Layer Height : 0.2
      - Line Width : 0.4
-     - Wall Line Count : 3
-     - Top/Bottom Thickness : 0.8 mm
 
+Print times : 10 min
 
 ## Instruction
 Before getting started on this, you need to make sure your print bed is clean and very well
