@@ -16,6 +16,7 @@ You can also load standard test  / calibration  part :
 | [PLA+ TempTower 230 - 200°C](https://github.com/5axes/Calibration-Shapes/wiki/PLA+-TempTower-230---200°C)          | [PLA+ TempTower 230 - 200°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA+.stl) |
 | [ABS  TempTower 250 - 210°C](https://github.com/5axes/Calibration-Shapes/wiki/ABS-TempTower-250---210°C)          | [ABS  TempTower 250 - 210°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerABS.stl) |
 | [PETG TempTower 260 - 230°C](https://github.com/5axes/Calibration-Shapes/wiki/PETG-TempTower-260---230°C)          | [PETG TempTower 260 - 230°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPETG.stl) |
+| [Layer Adhesion](https://github.com/5axes/Calibration-Shapes/wiki/Layer-Adhesion)          | [Layer Adhesion](https://github.com/5axes/Calibration-Shapes/blob/master/models/LayerAdhesion.stl) |
 | [Retract Tower](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Tower)          | [Retract Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/RetractTower.stl) |
 | [AccelerationTower](https://github.com/5axes/Calibration-Shapes/wiki/Acceleration-&-Ringing-Tower)          | [Acceleration Tower](https://github.com/5axes/Calibration-Shapes/blob/master/models/AccelerationTower.stl) |
 | [Retract Test part](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Test-part)          | [Retract Test part](https://github.com/5axes/Calibration-Shapes/blob/master/models/RetractTest.stl) |
