@@ -1,4 +1,4 @@
-## Introduction.
+## Introduction
 This is a method for quickly getting a good backlash calibration on your 3D printer.
 You just zero out the backlash compensation in the software. Then print the objects, Read the correct value and enter it as your new backlash compensation and be done with it.
 
