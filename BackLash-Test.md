@@ -1,3 +1,18 @@
+[Backlash Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Backlash.stl)
+
+[SCAD Backlash Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/Backlash.scad)
+
+![Backlash Test](https://github.com/5axes/Calibration-Shapes/blob/master/images/Backlash.png)
+
+
+### Printing Conditions
+     - Nozzle Size : 0.4
+     - Layer Height : 0.2
+     - Initial Layer Height : 0.2
+     - Line Width : 0.4
+     - Wall Line Count : 3
+     - Top/Bottom Thickness : 0.8 mm
+
 ## Introduction
 This is a method for quickly getting a good backlash calibration on your 3D printer.
 You just zero out the backlash compensation in the software. Then print the objects, Read the correct value and enter it as your new backlash compensation and be done with it.
