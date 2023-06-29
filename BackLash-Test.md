@@ -1,3 +1,9 @@
+## Introduction
+This is a method for quickly getting a good backlash calibration on your 3D printer.
+You just zero out the backlash compensation in the software. Then print the objects, Read the correct value and enter it as your new backlash compensation and be done with it.
+
+The files should work for all 3D printers of the Cartesian type. It will not work for delta printers.
+
 [Backlash Test](https://github.com/5axes/Calibration-Shapes/blob/master/models/Backlash.stl)
 
 [SCAD Backlash Test Model](https://github.com/5axes/Calibration-Shapes/blob/master/models/Backlash.scad)
@@ -13,11 +19,6 @@
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
 
-## Introduction
-This is a method for quickly getting a good backlash calibration on your 3D printer.
-You just zero out the backlash compensation in the software. Then print the objects, Read the correct value and enter it as your new backlash compensation and be done with it.
-
-The files should work for all 3D printers of the Cartesian type. It will not work for delta printers.
 
 ## Instruction
 Before getting started on this, you need to make sure your print bed is clean and very well
