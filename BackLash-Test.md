@@ -26,4 +26,6 @@ Backlash is the sum of both, e.g. 0.06 + 0.3 = 0.36mm backlash.
 Maximum adjusted backlash with this pattern is 0.99mm.
 If your backlash is higher, you can easily adjust the Backlashstartvalue in the SCAD script.
 
-.
+## Note
+
+Very important notice: In order for this print to work you print bed must be very precisely calibrated. Otherwise the print will come off the bed
