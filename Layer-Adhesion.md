@@ -1,6 +1,6 @@
-Test part used to test the retract settings. This model is different from the test part : [Retract-Tower](https://github.com/5axes/Calibration-Shapes/wiki/Retract-Tower). It is faster to print but allows to test only one set of parameters. With a thin and conical part the printing time will decrease with each layer. This test should therefore also allow you to test the influence of the parameters related to the **Minimum Layer Time**. 
+Test piece to test adhesion between layers. Once you've determined the right temperature and flow rate for a filament, you can print the part. Once printed, try detaching the tail from the part. 
 
-[Retract Test part](https://github.com/5axes/Calibration-Shapes/blob/master/models/RetractTest.stl)
+[Layer Adhesion Test part](https://github.com/5axes/Calibration-Shapes/blob/master/models/LayerAdhesion.stl)
 
 [SCAD Model Layer Adhesion Test part](https://github.com/5axes/Calibration-Shapes/blob/master/models/LayerAdhesion.scad)
 
@@ -9,12 +9,12 @@ Test part used to test the retract settings. This model is different from the te
 
 
 ### Printing Conditions
-     - Enable Retraction : True
      - Nozzle Size : 0.4
      - Layer Height : 0.2
      - Initial Layer Height : 0.2
      - Line Width : 0.4
      - Wall Line Count : 3
+     - Infill Density : 8%
      - Top/Bottom Thickness : 0.8 mm
 
-**Printing Time = 7 mn**
+**Printing Time = 15 mn**
