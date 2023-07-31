@@ -37,7 +37,7 @@ Settings in the script for a Layer Height : 0.25
 
 Print the test part. After the print is finished, check the quality of your wall. when they are under-extruded you have reach the maximum Flow Rate.
 
-Sur l'exemple ci-après on peut voir que la qualité des surfaces se dégrade à partir du niveau 9.
+In the example below you can see that the surface quality starts degrading at level 9.
 
 ![Result](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/MaxFlowGlobal.jpg)
 
