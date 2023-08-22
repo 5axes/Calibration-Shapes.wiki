@@ -72,6 +72,6 @@ After the use of the Postprocessing Script, **don't forget to remove it for your
 
 **After the use of the Postprocessing Script, don't forget to remove it for your next project !**
 
-Check that the option **Use Adaptive Layer** is not active. Since the release 1.2.4 when a Tower Model is used, the plugin check if this parameter is not set. If the parameter is set to true then the value is changed and a message is displayed :
+Check that the option **Use Adaptive Layer** is not active. Since release 1.2.4 when a Tower Model is used, the plugin checks if this parameter is not set. If the parameter is set to true then the value is changed and a message is displayed :
 
 ![Message adaptive](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/message-adaptive.jpg)
