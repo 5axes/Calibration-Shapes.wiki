@@ -67,10 +67,10 @@ We can see on this graph that the most accurate value is obtained for a flow at 
 
 ## Notes
 
-Check that the option **Use Adaptive Layer** is not active. Since the release 1.2.4 when a Tower Model is used, the plugin check if this parameter is not set. If the parameter is set to true then the value is changed and a message is displayed :
+Check that the option **Use Adaptive Layer** is not active. Since release 1.2.4 when a Tower Model is used, the plugin checks if this parameter is not set. If the parameter is set to true then the value is changed and a message is displayed :
 
 ![Message adaptive](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/message-adaptive.jpg)
 
-This model have been designed to be print with a 0.4 Nozzle. In order to be sure to print the support already integrated in the model the option **Print Thin Walls** must be **active**. To avoid any issue concerning this This parameter is automaticaly activated. To inform the user of this modification an error message is displayed in Cura :
+This model has been designed to be printed with a 0.4 Nozzle. In order to be sure to print the support already integrated in the model the option **Print Thin Walls** must be **active**. To avoid any issue concerning this This parameter is automaticaly activated. To inform the user of this modification an error message is displayed in Cura :
 
 ![Message ThinLayer](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/message-fill_outline_gaps.jpg)
