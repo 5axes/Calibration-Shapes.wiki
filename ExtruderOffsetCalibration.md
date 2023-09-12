@@ -20,7 +20,6 @@ Licence for the Calibration Multi Extruder: [CC BY-SA 3.0](https://creativecommo
      - Line Width : 0.4 mm
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
-     - Infill Density : 8%
 
 
 **Printing Time = 7mn**
