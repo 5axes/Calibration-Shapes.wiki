@@ -50,6 +50,7 @@ As noted by [rubienr](https://github.com/rubienr) in [this discussion](https://g
 
 Under these conditions, the print parameters would be (on both Extruder) : 
 
+### Printing Conditions
      - Nozzle Size : 0.4 mm
      - Layer Height : 0.2 mm
      - Initial Layer Height : 0.2 mm
