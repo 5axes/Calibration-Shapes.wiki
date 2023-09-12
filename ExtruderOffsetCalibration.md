@@ -62,6 +62,6 @@ Under these conditions, the print parameters would be (on both Extruder) :
 
 **Printing Time = 3mn**
 
-![nozzle optimized offset parameter](https://github.com/5axes/Calibration-Shapes/blob/master/images_Result/optimized_offset_parameter.png)
+![nozzle optimized offset parameter](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/optimized_offset_parameter.png)
 
 ![nozzle optimized offset parameter result](https://user-images.githubusercontent.com/7566204/267142796-0c343ad7-bf57-43bd-8d63-507edf0b215d.png)
