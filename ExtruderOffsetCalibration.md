@@ -49,6 +49,7 @@ Two neighbouring paratmetrize-able combs where the center teeth are aligned. The
 As noted by [rubienr](https://github.com/rubienr) in [this discussion](https://github.com/5axes/Calibration-Shapes/discussions/145). Printing time can be reduced by printing only the outer walls. It is also interesting to create a Skirt close to the parts so that the parts can be removed at once. 
 
 Under these conditions, the print parameters would be (on both Extruder) : 
+
      - Nozzle Size : 0.4 mm
      - Layer Height : 0.2 mm
      - Initial Layer Height : 0.2 mm
