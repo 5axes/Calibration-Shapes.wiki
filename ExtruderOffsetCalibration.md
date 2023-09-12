@@ -1,7 +1,6 @@
 STL Model parts : [Calibration Multi Extruder N°1](https://github.com/5axes/Calibration-Shapes/blob/master/models/nozzle-to-nozzle-xy-offset-calibration-pattern-a.stl) & [Calibration Multi Extruder N°2](https://github.com/5axes/Calibration-Shapes/blob/master/models/nozzle-to-nozzle-xy-offset-calibration-pattern-b.stl)
 
 ### Note : 
-
 When importing parts, be sure to deactivate the option **Ensure models are kept apart**.
 
 This model allow you to print a Calibration Multi Extruder part used to calibrate the X & Y Offset between 2 Extruder.
