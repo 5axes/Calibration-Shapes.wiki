@@ -3,6 +3,7 @@ STL Model parts : [Calibration Multi Extruder N°1](https://github.com/5axes/Cal
 ### Note : 
 When importing parts, be sure to deactivate the option **Ensure models are kept apart**.
 
+![Ensure models are kept apart](https://github.com/5axes/Calibration-Shapes/blob/master/images/option_ensure.png)
 
 This model allow you to print a Calibration Multi Extruder part used to calibrate the X & Y Offset between 2 Extruder.
 
