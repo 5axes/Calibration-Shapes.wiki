@@ -64,7 +64,7 @@ Under these conditions, the print parameters would be (on both Extruder) :
      - Infill Density : 0%
 
      - Build Plate Adhesion Type : Skirt
-     - Skirt Distance : 0.2 mm
+     - Skirt Distance : **0 mm**
 
 **Printing Time = 3mn**
 
