@@ -32,12 +32,12 @@ Two options can be used :
 
            - Marlin Linear Advance (M900 K)
 
-           - RepRap Pressure Adance (M572 D0 S)
+           - RepRap Pressure Advance (M572 D0 S)
 
 <p><img src="https://github.com/5axes/Calibration-Shapes/blob/master/images_result/Reglage_Script_PressureAdvanceTower.png" alt="Settings Script Pressure Advance Tower"></p>
 
-These settings worked well for an Ender 3 with stock bowden tube (gave <code>K0.99</code>).  Change the incremement as needed for your extruder setup.
-Direct drive should need much smaller values than Bowden.
+These settings worked well for an Ender 3 with stock bowden tube (gave <code>K0.99</code>).  Change the increment as needed for your extruder setup.
+Direct drive should need much smaller values than Bowden. A good starting incrementation for Bowden systems is 0.02, and 0.005 for direct drive systems
 Please see your firmware's guidance on appropriate values (units inconsistent across firmware).
 
 ### Calculating Value
@@ -55,14 +55,14 @@ For the settings above, <code>(distance/layer_height)*value_increment</code> wil
 Printing Conditions
 From Klipper:
 
-Use a high speed (eg, 100mm/s), zero infill, and a coarse layer height (the layer height should be around 75% of the nozzle diameter). Make sure any “dynamic acceleration control” is disabled in the slicer.
+Use a high speed (eg, 100mm/s), zero infill, and a coarse layer height (the layer height should be around 75% of the nozzle diameter.. for a 0.4 nozzle you would use a layer height of 0.3). Make sure any “dynamic acceleration control” is disabled in the slicer.
 
 All speeds (except the first layer) should be set to the same value. It is important that <code>outer_wall_speed</code> be set high, since the default Cura settings slow it down. If you don't speed this up, the test won't work properly.
 
 What's worked (personally)
 
  - Nozzle Size : 0.4
- - Layer Height : 0.2
+ - Layer Height : 0.3
  - Initial Layer Height : 0.2
  - Line Width : 0.4
  - Wall Line Count : 2
